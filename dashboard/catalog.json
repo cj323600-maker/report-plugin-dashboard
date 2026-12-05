@@ -3315,6 +3315,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "9b632a8",
+      "author": "Claude",
+      "subject": "큰 세션 전체 사용 기록 반영(누적 218건 · 43종), 쓰임 설명 보강"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "d00671f",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
@@ -3386,6 +3392,9 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 49,
+    "failed": 0
+  },
   "registry_orphans": []
 }
