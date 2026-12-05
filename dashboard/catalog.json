@@ -2257,7 +2257,7 @@
     }
   ],
   "top_skills": [],
-  "generated": "2026.12.05 16:41",
+  "generated": "2026.12.05 16:42",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -2434,8 +2434,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "대기 스킬 끄기(로컬)",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)",
       "path": "plugins/kaa-report/commands/skill-off.md",
       "uses": 0,
       "last_used": ""
@@ -2455,8 +2455,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "대기 스킬 켜기(로컬) · 사용 기록",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)",
       "path": "plugins/kaa-report/commands/skill-on.md",
       "uses": 0,
       "last_used": ""
@@ -2545,7 +2545,7 @@
       "overdue": false,
       "memo": "v1.3 켜 둠 · 대기 · 불필요 안내, 대기 자동 켜기 규칙",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)",
       "path": "plugins/kaa-report/skills/kaa-skill-guide/SKILL.md",
       "uses": 0,
       "last_used": ""
@@ -2630,8 +2630,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "claude plugin enable/disable --scope local 실행",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)",
       "path": "plugins/kaa-report/scripts/skill_switch.py",
       "uses": 0,
       "last_used": ""
@@ -2719,6 +2719,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "bfe276d",
+      "author": "Claude",
+      "subject": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "5c5f630",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신"
@@ -2736,6 +2742,9 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 37,
+    "failed": 0
+  },
   "registry_orphans": []
 }
