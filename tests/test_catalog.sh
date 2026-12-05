@@ -4,6 +4,7 @@ set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 T="$(mktemp -d)"; trap 'cd /; rm -rf "$T"' EXIT
 cp -r "$ROOT" "$T/hub"; H="$T/hub"
+echo '{"skills": {}, "seen": []}' > "$H/usage/usage.json"   # 실제 기록과 무관하게 빈 상태에서 시험
 fail=0; ok(){ echo "통과  $1"; }; ng(){ echo "실패  $1"; fail=$((fail+1)); }
 today=$(TZ=Asia/Seoul date +%Y-%m-%d)
 cat > "$T/u.jsonl" <<J

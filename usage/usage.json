@@ -14,6 +14,20 @@
         "2026.12.05": 1
       }
     },
+    "kaa-report:daily": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
     "mcp:Google_Drive": {
       "count": 5,
       "first_used": "2026.12.05",
@@ -57,32 +71,33 @@
       }
     },
     "mcp:claude-code-remote": {
-      "count": 27,
+      "count": 48,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
       "monthly": {
-        "2026-12": 27
+        "2026-12": 48
       },
       "repos": {
         "report-plugin-dashboard": 20,
-        "KAA_ClaudeCode": 2
+        "KAA_ClaudeCode": 23
       },
       "daily": {
-        "2026.12.05": 27
+        "2026.12.05": 48
       }
     },
     "mcp:human-in-the-loop": {
-      "count": 2,
+      "count": 3,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
       "monthly": {
-        "2026-12": 2
+        "2026-12": 3
       },
       "repos": {
-        "report-plugin-dashboard": 2
+        "report-plugin-dashboard": 2,
+        "KAA_ClaudeCode": 1
       },
       "daily": {
-        "2026.12.05": 2
+        "2026.12.05": 3
       }
     },
     "model-builder:audit-xls": {
@@ -125,6 +140,20 @@
         "2026.12.05": 1
       }
     },
+    "작업도구:build": {
+      "count": 4,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 4
+      },
+      "repos": {
+        "KAA_ClaudeCode": 4
+      },
+      "daily": {
+        "2026.12.05": 4
+      }
+    },
     "작업도구:build_auc26": {
       "count": 1,
       "first_used": "2026.12.05",
@@ -154,6 +183,21 @@
       }
     },
     "작업도구:cell_audit": {
+      "count": 4,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 4
+      },
+      "repos": {
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 3
+      },
+      "daily": {
+        "2026.12.05": 4
+      }
+    },
+    "작업도구:chk_cross": {
       "count": 1,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
@@ -161,27 +205,43 @@
         "2026-12": 1
       },
       "repos": {
-        "report-plugin-dashboard": 1
+        "KAA_ClaudeCode": 1
       },
       "daily": {
         "2026.12.05": 1
       }
     },
     "작업도구:chk_daily": {
-      "count": 1,
+      "count": 3,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
       "monthly": {
-        "2026-12": 1
+        "2026-12": 3
       },
       "repos": {
-        "report-plugin-dashboard": 1
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 2
       },
       "daily": {
-        "2026.12.05": 1
+        "2026.12.05": 3
       }
     },
     "작업도구:chk_dash": {
+      "count": 3,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 3
+      },
+      "repos": {
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 2
+      },
+      "daily": {
+        "2026.12.05": 3
+      }
+    },
+    "작업도구:chk_exp": {
       "count": 1,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
@@ -189,13 +249,13 @@
         "2026-12": 1
       },
       "repos": {
-        "report-plugin-dashboard": 1
+        "KAA_ClaudeCode": 1
       },
       "daily": {
         "2026.12.05": 1
       }
     },
-    "작업도구:chk_mt_full": {
+    "작업도구:chk_local": {
       "count": 2,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
@@ -207,6 +267,34 @@
       },
       "daily": {
         "2026.12.05": 2
+      }
+    },
+    "작업도구:chk_mt_data": {
+      "count": 4,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 4
+      },
+      "repos": {
+        "KAA_ClaudeCode": 4
+      },
+      "daily": {
+        "2026.12.05": 4
+      }
+    },
+    "작업도구:chk_mt_full": {
+      "count": 3,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 3
+      },
+      "repos": {
+        "KAA_ClaudeCode": 3
+      },
+      "daily": {
+        "2026.12.05": 3
       }
     },
     "작업도구:connect_repo": {
@@ -251,22 +339,7 @@
         "2026.12.05": 3
       }
     },
-    "작업도구:kaa_check": {
-      "count": 7,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
-      "monthly": {
-        "2026-12": 7
-      },
-      "repos": {
-        "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 6
-      },
-      "daily": {
-        "2026.12.05": 7
-      }
-    },
-    "작업도구:layout_check": {
+    "작업도구:inv_patch": {
       "count": 1,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
@@ -274,13 +347,113 @@
         "2026-12": 1
       },
       "repos": {
-        "report-plugin-dashboard": 1
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
+    "작업도구:kaa_check": {
+      "count": 11,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 11
+      },
+      "repos": {
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 10
+      },
+      "daily": {
+        "2026.12.05": 11
+      }
+    },
+    "작업도구:laptop_check": {
+      "count": 12,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 12
+      },
+      "repos": {
+        "KAA_ClaudeCode": 12
+      },
+      "daily": {
+        "2026.12.05": 12
+      }
+    },
+    "작업도구:layout_check": {
+      "count": 8,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 8
+      },
+      "repos": {
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 7
+      },
+      "daily": {
+        "2026.12.05": 8
+      }
+    },
+    "작업도구:live_build": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
+    "작업도구:live_buyer": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
+    "작업도구:live_data": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
       },
       "daily": {
         "2026.12.05": 1
       }
     },
     "작업도구:mt_yuchal": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
+    "작업도구:range_param": {
       "count": 1,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
@@ -338,6 +511,20 @@
         "2026.12.05": 1
       }
     },
+    "작업도구:skin_audit": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
+      }
+    },
     "작업도구:source_check": {
       "count": 2,
       "first_used": "2026.12.05",
@@ -367,17 +554,32 @@
       }
     },
     "작업도구:text_lint": {
-      "count": 3,
+      "count": 7,
       "first_used": "2026.12.05",
       "last_used": "2026.12.05",
       "monthly": {
-        "2026-12": 3
+        "2026-12": 7
       },
       "repos": {
-        "report-plugin-dashboard": 3
+        "report-plugin-dashboard": 3,
+        "KAA_ClaudeCode": 4
       },
       "daily": {
-        "2026.12.05": 3
+        "2026.12.05": 7
+      }
+    },
+    "작업도구:verify_mon": {
+      "count": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.05": 1
       }
     },
     "작업도구:vis_audit": {
@@ -413,61 +615,92 @@
     "0015c7dc721f",
     "01c65d65fb59",
     "046ee3a25d4d",
+    "06a48aa39465",
     "074b060d551a",
+    "0a0105a2dafa",
+    "0b36e9819534",
+    "0b5f6c1504b7",
     "0be17b3787e2",
     "0be643e63244",
+    "0d42b1de6e71",
+    "0d6ddc4bb7ea",
     "0d7bd02e1371",
     "115ec6be73db",
     "1259af708c4f",
     "1280a213b9f6",
+    "144e72c5058d",
     "145f35bb6805",
     "1770cb61beb2",
     "17b2ea9dbde1",
+    "17b9f3f82326",
     "1930e8c859f6",
     "1b38ee72c81e",
     "1c8dd8e28288",
+    "1c8e2fc05b90",
+    "1f948d21a6c5",
     "1fbae2859bec",
     "22a31ac8d907",
+    "24e4ab157ae5",
     "24eb06d326d5",
+    "25a84b50977f",
+    "27fc5a54cd62",
     "281e4deca637",
+    "2a0a3a57cd33",
     "2bf0476b202d",
     "2c20a3ac1ad9",
     "2cb6bd33b328",
     "30a6765751d2",
+    "30b69346684d",
     "31cf3a88c357",
     "31df4dc4bab3",
     "3225447787e8",
     "33ed5766c8d5",
+    "36d1f689c8ee",
     "37adc5ca27a4",
     "3926aa695cfd",
+    "3b236c4a6f86",
+    "3b50866736b7",
+    "40ebb2746d44",
     "41a413d894ce",
     "429a95678852",
     "439992eb6ed3",
+    "4400071955fb",
     "460334cbb753",
     "474ffebe9b0d",
+    "48bf595fb3aa",
     "48fc08dc884a",
     "49792a96368f",
     "497cfed6ee26",
     "4c17095bb17b",
+    "4cc8117f52c6",
     "5030d2f235a8",
     "51cbde0460f2",
+    "52931dd21b3c",
+    "52f9ea7570a0",
     "54ad6893adbb",
     "5518da4e4dba",
+    "5563ac36ac06",
     "57a22419cf93",
+    "58c5e5b2c2f7",
     "598a8a2925fe",
+    "5a50ca52936b",
     "5a8f6818cd81",
     "5d1acc915973",
     "61d0c23b3f95",
+    "6353a5507aba",
     "6394117f5366",
     "657be2c468ee",
     "65c3f857e8e1",
     "67fa97959b7c",
+    "685338b11a0b",
     "6b5f1bad82ed",
     "6dcc380b424d",
     "7075541e8039",
     "70d7bf0cc98d",
+    "714e93cc2ca0",
     "744dee010cb8",
     "75a431ffb690",
+    "773771aaac37",
     "786892e0bd3a",
     "79151a2eb60e",
     "791561c30a48",
@@ -475,22 +708,35 @@
     "7b2406cec80d",
     "7b9592bd0a75",
     "7d07533ae5bd",
+    "7d3f2fcea5ff",
     "7d899cf52e7d",
     "816155d2a7c0",
+    "81a50c535afe",
+    "8211e027d5a6",
     "8297ad7c275c",
+    "82bbf20eac9b",
+    "837fba5b469c",
     "84977ca6cbd0",
     "84c573e43af5",
+    "8536d63c6ef1",
     "85be97d7d43e",
     "88f7a654429c",
+    "8afbe386bc3b",
     "8ce8f9e8539b",
     "8e3752c8d3c9",
     "8e6ed314eee0",
+    "90ba99cfafa4",
+    "90e3d80a13e3",
     "926c50c2e8d8",
     "928d7db087e7",
     "92c609478121",
     "92d64672affb",
+    "9380b4c4984e",
+    "975ac0fd51c1",
+    "9bb3569b43ab",
     "9bcd39a99526",
     "9c77d7b92b7e",
+    "9cbd1e4ea06f",
     "9db8baffce42",
     "9e91368b65eb",
     "9ed66845b9a7",
@@ -499,10 +745,16 @@
     "a38ec3b27f96",
     "a5f310c3fe41",
     "a76f4f603904",
+    "aa8f4d082eb9",
+    "ab9f8c2fb7c4",
     "ac90f88ef9da",
     "ad3b02251eaf",
+    "ae2dc1d10781",
+    "ae4729adb6a1",
     "b0253985e6a0",
     "b06b0a4acb08",
+    "b2e40af07286",
+    "b2e9c0360b81",
     "b3e2608698bf",
     "b43ecc4c1069",
     "b4f85cfd4d27",
@@ -510,12 +762,18 @@
     "b9b45670e627",
     "ba27e4701b0d",
     "ba63a0407328",
+    "bc83abf1f49d",
+    "beaf6828d202",
+    "bf5780684169",
+    "c163eab478fb",
     "c1efbe301ea4",
     "c4aa82ac88d9",
     "c5a6e0ab23bc",
     "c5d3d1eec0ae",
     "c784c6b22802",
     "c8047a631510",
+    "c9c869c8ef2f",
+    "cabb443802ed",
     "cb0ce60deddc",
     "cb420a044358",
     "cc191871c9df",
@@ -525,33 +783,54 @@
     "ceef3d86f4fe",
     "cef3daf2536e",
     "d094c41f6bf7",
+    "d2a4ee20856e",
+    "d306acb6f7bf",
     "d3559ce300c8",
     "d4765919231c",
     "d58ea4863b35",
     "d6a2ca625601",
     "d75676bba5a4",
+    "d770922a6dfd",
     "d857a0a9b28c",
+    "d87724aaa144",
+    "d8e83f4f3ea8",
     "d90d60273bce",
     "da9d4910f8c6",
+    "dbd9027ad8a6",
     "dc48ac3f534e",
     "dd259f7476b7",
     "dd7d85a64e80",
     "de8377cb2dad",
     "e2e71a164755",
+    "e396bf18a16e",
+    "e3b82520b4b8",
+    "e4834b0d248f",
+    "e572f8ed0daf",
     "e7b93e60d2bf",
+    "e7f45a43dedc",
     "e802b8bae4f5",
+    "e80af40d4e4c",
+    "e84c5d387fbc",
+    "e9384474a305",
     "ea6f2fc13add",
+    "ec350dd34a6e",
     "ee312d235981",
+    "f22ee3dcd9e4",
     "f3a4d9b2ac8f",
+    "f4468f5ef7f8",
     "f4cffb89396d",
     "f55451c63093",
     "f626919b6ac6",
+    "f88423d3f4cd",
     "f96ae2c0b7db",
+    "fb05a3f96bc9",
     "fcf50d0f3015",
     "fd20cbf5062e",
     "fda0c26056dc",
+    "fef646629d40",
+    "ff96e0a3f806",
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.05 17:58"
+  "updated": "2026.12.05 22:26"
 }
