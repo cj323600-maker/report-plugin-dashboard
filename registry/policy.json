@@ -1,0 +1,7 @@
+{
+  "_설명": "분류 규칙. 숫자를 바꾸면 다음 build_catalog 실행부터 적용된다.",
+  "used_window_days": 60,
+  "used_min_count": 1,
+  "stale_need_days": 180,
+  "unused_hub_days": 180
+}

@@ -1,0 +1,750 @@
+{
+ "_설명": "조직 플러그인 카탈로그 분류 초기값(2026.12.05). 실제 사용 기록이 쌓이면 tools/classify.py 규칙으로 자동 재분류된다. 사람이 판단을 바꾸려면 class와 reason을 고친다.",
+ "seeded": "2026.12.05",
+ "plugins": {
+  "Notion": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "adobe-for-creativity": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "adspirer-ads-agent": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "adspirer-analytics": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "agentic-council": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "ai-video-editor": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "airtable": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "anthropic-skills": {
+   "class": "필요",
+   "reason": "엑셀 · 워드 · PPT · PDF 보고서 작성(기본 제공)"
+  },
+  "apollo": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "apptweak-api": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "aws-startup-advisor": {
+   "class": "불필요",
+   "reason": "AWS 창업 지원(사내 미사용)"
+  },
+  "base44": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "bigdata-com": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "bio-research": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "box": {
+   "class": "필요",
+   "reason": "파일 공유(연결 시)"
+  },
+  "brand-voice": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "brightdata-plugin": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "browser-use": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "canva": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "carta-crm": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "carta-investors": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "caveman": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "chrome-extension-builder": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "claude-code-setup": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "claude-for-financial-advisors": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "claude-for-manufacturing": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "claude-for-msft-365-install": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "claude-jira-skill": {
+   "class": "필요",
+   "reason": "과제 관리(사용 시)"
+  },
+  "claude-md-management": {
+   "class": "필요",
+   "reason": "CLAUDE.md 규칙 관리"
+  },
+  "claude-memory": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "claude-opus-4-5-migration": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "claude-security": {
+   "class": "필요",
+   "reason": "코드 보안 점검"
+  },
+  "code-modernization": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "code-review": {
+   "class": "필요",
+   "reason": "스크립트 변경 검토"
+  },
+  "codesign": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "cognee-memory": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "commercial-legal": {
+   "class": "필요",
+   "reason": "계약 검토 참고(미국 법 기준)"
+  },
+  "commit-commands": {
+   "class": "필요",
+   "reason": "커밋 · 푸시"
+  },
+  "common-room": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "context-handoff": {
+   "class": "필요",
+   "reason": "세션 인계"
+  },
+  "corporate-legal": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "cowork-plugin-management": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "creative-claw": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "creparser-deals": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "customer-support": {
+   "class": "필요",
+   "reason": "회원사 문의 응대 초안"
+  },
+  "daloopa": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "data": {
+   "class": "필요",
+   "reason": "원천 데이터 분석 · 검증 · 차트"
+  },
+  "databricks": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "datadog": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "datarobot-agent-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design": {
+   "class": "필요",
+   "reason": "화면 설계 검토"
+  },
+  "design-council": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-dev-bridge": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "design-drift": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-is-code": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-skills": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "design-steward": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-superpowers": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-system-by-blue": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "design-with-blocks": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "desktop-commander": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "dropbox": {
+   "class": "필요",
+   "reason": "파일 공유(연결 시)"
+  },
+  "earnings-reviewer": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "employment-legal": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "engineering": {
+   "class": "필요",
+   "reason": "대시보드 스크립트 개발 · 장애 대응"
+  },
+  "enterprise-search": {
+   "class": "필요",
+   "reason": "사내 자료 검색"
+  },
+  "equibles": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "equity-research": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "exa": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "fastly-agent-toolkit": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "feature-dev": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "figma": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "finance": {
+   "class": "필요",
+   "reason": "마감 · 대사 · 차이 분석"
+  },
+  "findaffiliates": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "firecrawl": {
+   "class": "필요",
+   "reason": "공개 웹 시장 자료 수집"
+  },
+  "frontdeskchat": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "frontend-design": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "frontier-simplify": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "ghost-writer": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "github": {
+   "class": "필요",
+   "reason": "저장소 작업"
+  },
+  "gitkraken": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "hookify": {
+   "class": "필요",
+   "reason": "반복 실수 방지 훅 작성"
+  },
+  "hostinger": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "human-in-the-loop": {
+   "class": "필요",
+   "reason": "확인 요청 관리"
+  },
+  "human-resources": {
+   "class": "필요",
+   "reason": "경영지원 인사 업무"
+  },
+  "humanize-kit": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "humanize-writing": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "humanizer": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "hzblj-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "image-generation": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "investment-banking": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "ip-legal": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "it-reelsmaker": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "kling-ai": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "koalafix": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "law-student": {
+   "class": "불필요",
+   "reason": "학습용"
+  },
+  "learn-with-coursera": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "learning-framework": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "learning-planner": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "legal": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "legal-builder-hub": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "legal-clinic": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "linkedin-sales-navigator": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "litigation-legal": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "lseg": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "lucid": {
+   "class": "필요",
+   "reason": "업무 흐름도 · 구조도"
+  },
+  "market-researcher": {
+   "class": "필요",
+   "reason": "수출시장 · 경쟁 경매장 조사"
+  },
+  "marketing": {
+   "class": "필요",
+   "reason": "홍보 자료"
+  },
+  "matematic-humanizer": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "math-olympiad": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "mattpocock-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "mcp-server-dev": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "meshy-3d-agent": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "mindmap": {
+   "class": "필요",
+   "reason": "기획 정리"
+  },
+  "miro": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "model-builder": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "modern-web-guidance": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "mongodb": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "month-end-closer": {
+   "class": "필요",
+   "reason": "월 마감 · 차이 설명 · 엑셀 수식 점검"
+  },
+  "motion-reel": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "motley": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "nimble": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "nvidia-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "obsidian-notes": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "operations": {
+   "class": "필요",
+   "reason": "절차서 · 운영 매뉴얼 · 현황 보고"
+  },
+  "paperswithcode": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "pdf-viewer": {
+   "class": "필요",
+   "reason": "PDF 보고서 확인"
+  },
+  "pinecone": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "pitch-agent": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "planning-skills": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "playground": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "playwright": {
+   "class": "필요",
+   "reason": "대시보드 화면 점검 자동화"
+  },
+  "plugin-dev": {
+   "class": "필요",
+   "reason": "플러그인 개발 · 검증"
+  },
+  "postiz": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "prisma": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "privacy-legal": {
+   "class": "필요",
+   "reason": "개인정보 처리 검토 참고(미국 법 기준)"
+  },
+  "private-equity": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "product-legal": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "product-management": {
+   "class": "필요",
+   "reason": "기획서 · 로드맵"
+  },
+  "product-tracking-skills": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "productivity": {
+   "class": "필요",
+   "reason": "할 일 · 업무 기억 관리"
+  },
+  "project-artifact": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "ralph-loop": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "regulatory-legal": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "remotion": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "roblox-dev": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "sales": {
+   "class": "필요",
+   "reason": "경매영업 거래처 · 파이프라인"
+  },
+  "sanity": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "searchfit-seo": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "security-guidance": {
+   "class": "필요",
+   "reason": "보안 점검"
+  },
+  "sentry": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "seo-audit": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "server4agent": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "skill-creator": {
+   "class": "필요",
+   "reason": "새 스킬 개발"
+  },
+  "skills-updater": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "slack-by-salesforce": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "slidely": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "slideworks": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "small-business": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "smartbear": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "social-media-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "sp-global": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "study-desk": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "study-planner": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "superdesign": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "superpowers": {
+   "class": "필요",
+   "reason": "개발 절차(계획 · 디버깅 · 시험)"
+  },
+  "taskaid": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "togetherai-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "twilio-developer-kit": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "ui-design-review": {
+   "class": "필요",
+   "reason": "대시보드 화면 품질"
+  },
+  "ui-ux-behaves": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "unity": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "unreal-engine-skills-for-claude-code": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "vectorlab-ux-skills": {
+   "class": "필요",
+   "reason": "대시보드 반응형 · 표 · 폼 규칙"
+  },
+  "vercel": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "veriacta": {
+   "class": "불필요",
+   "reason": "유럽 법령 전용"
+  },
+  "vpai": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "watch-video": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "website-design": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "wix": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "workos": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "youtube-transcriber": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "zapier": {
+   "class": "검토",
+   "reason": "업무 적용 여부 판단 전"
+  },
+  "zizi-skills": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "zoom-plugin": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  },
+  "zoominfo": {
+   "class": "불필요",
+   "reason": "업무 관련성 낮음"
+  }
+ }
+}

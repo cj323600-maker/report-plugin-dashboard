@@ -1,1 +1,64 @@
 # report-plugin-dashboard
+
+코오롱오토옥션 전략기획팀 **스킬 허브**. 사내에서 쓰는 Claude Code 스킬을 이 저장소 하나에서 설치 · 개발 · 관리한다.
+
+- 설치: 이 저장소가 플러그인 마켓플레이스(kaa-tools)다.
+- 동기화: 업무 저장소들의 main(master)에서 스킬이 바뀌면 이 허브로 자동으로 모인다.
+- 분류: 실제 사용 기록으로 스킬을 사용중 · 필요 · 검토 · 불필요로 자동 분류한다.
+- 자동 설치: 필요한 허브 플러그인은 업무 저장소를 여는 순간 자동으로 설치된다.
+- 관리: `dashboard/index.html` 스킬 관리 대시보드(관리대장 · 분류 보드 · 사용 순위 · 변경 이력).
+
+## 구조
+| 경로 | 내용 |
+|---|---|
+| .claude-plugin/marketplace.json | 마켓플레이스 정의(kaa-tools) |
+| plugins/kaa-report/ | 보고 작업 플러그인 v1.2.0 (명령 10개 · 스킬 2개 · 훅 2개 · 스크립트 2개) |
+| plugins/*-skills/ | 업무 저장소의 낱개 스킬을 자동으로 묶은 플러그인(동기화가 만듦) |
+| registry/skills.json | 허브 스킬 관리대장(담당 · 상태 · 사용처 · 점검일) |
+| registry/org_plugins.json | 조직 플러그인 카탈로그 분류 지정값 |
+| registry/policy.json | 분류 기준 숫자(사용 판단 기간 등) |
+| usage/usage.json | 스킬 사용 집계(이름 · 횟수 · 날짜만) |
+| sync/sources.json | 스킬을 가져올 업무 저장소 목록 |
+| dashboard/ | 대시보드 템플릿과 생성 결과, 관리자 권고안 |
+| tools/ | 동기화 · 사용 집계 · 분류 · 대시보드 생성 · 저장소 연결 도구 |
+| templates/source-repo/ | 업무 저장소에 넣을 자동 설치 설정 · 변경 알림 워크플로 |
+| tests/ | 자체 시험 3종(스크립트 · 훅, 동기화, 분류 · 대시보드) |
+| .github/workflows/ | 점검(CI) · 동기화 · 대시보드 갱신 자동화 |
+
+## 처음 설정 (한 번만)
+1. **설치**: Claude Code에서
+   ```
+   /plugin marketplace add cj323600-maker/report-plugin-dashboard
+   /plugin install kaa-report@kaa-tools
+   ```
+2. **동기화 토큰**: 업무 저장소가 비공개이므로 읽기 권한 토큰이 필요하다.
+   GitHub → Settings → Developer settings → Fine-grained token 생성(대상: sync/sources.json의 저장소, 권한: Contents 읽기) →
+   이 저장소 Settings → Secrets and variables → Actions → `SYNC_TOKEN`으로 등록.
+3. **업무 저장소 연결**(저장소마다): 허브 루트에서 `python3 tools/connect_repo.py <업무 저장소 폴더>` 실행 후 그 저장소에서 커밋 · 푸시.
+   - `.claude/settings.json`: 그 저장소를 여는 세션이 필요한 허브 플러그인을 자동 설치
+   - `.github/workflows/notify-plugin-hub.yml`: 그 저장소 main에서 스킬이 바뀌면 허브에 즉시 동기화 요청
+     (그 저장소 비밀값 `HUB_DISPATCH_TOKEN`: 이 허브에 대한 Contents 쓰기 권한 토큰. 없으면 매일 06:13 정기 동기화로만 반영)
+
+## 자동으로 돌아가는 것
+| 시점 | 작업 |
+|---|---|
+| main에 변경이 들어올 때 | 시험 3종 → 실패하면 표시 (스킬 점검) |
+| 매일 06:13 · 업무 저장소 알림 · 수동 | 업무 저장소 main(master)에서 스킬 수집 → 시험 → main 반영 (스킬 동기화) |
+| main 변경 · 동기화 완료 · 매일 06:43 | 분류 재계산 → 대시보드 · 자동 설치 설정 · 관리자 권고안 갱신 → 커밋 (대시보드 갱신) |
+
+## 사용중 · 필요 · 불필요 분류
+1. 각 세션에서 kaa-report 훅이 **스킬 이름 · 시각 · 저장소 폴더 이름만** 기록한다(프롬프트 내용 · 사용자 정보 없음).
+2. 세션 끝에 `/kaa-report:usage-sync`로 허브 usage/usage.json에 합친다.
+3. 규칙(registry/policy.json): 최근 60일 사용 → 사용중, 과거 사용 → 필요, 사용 기록 없음 → 지정값, 필요 지정 뒤 180일 미사용 → 재검토 표시, 카탈로그에 없던 플러그인이 쓰이면 자동 편입.
+4. 결과 반영: 허브 플러그인은 자동 설치 설정의 켜기 · 끄기, 조직 카탈로그 플러그인은 `dashboard/org-plugin-recommendations.md` 권고안(관리자가 조직 설정에서 켜고 끔).
+
+## 스킬 개발 절차
+1. `plugins/<플러그인>/`에서 명령 · 스킬 · 스크립트를 고치거나 `skill-creator` · `plugin-dev` 스킬로 새로 만든다.
+2. registry/skills.json에 관리 항목을 추가한다(담당 · 상태 · 사용처).
+3. `bash tests/run_tests.sh && bash tests/test_sync.sh && bash tests/test_catalog.sh` 실패 0건.
+4. plugin.json과 marketplace.json 버전을 함께 올린다. 버전이 같으면 설치된 곳에 업데이트가 전달되지 않는다.
+5. 원본 규칙은 KAA_ClaudeCode CLAUDE.md이며 충돌하면 그쪽을 따른다.
+
+## 보안
+- 원천 엑셀 · CSV · pii_hash.json · .env는 .gitignore, 동기화 제외 규칙, 커밋 차단 훅으로 삼중 차단한다.
+- 이 저장소에는 실적 숫자 · 회원사 정보 · 개인정보를 넣지 않는다. 토큰은 GitHub 비밀값으로만 관리한다.

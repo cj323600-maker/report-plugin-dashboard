@@ -1,0 +1,32 @@
+# 스킬 허브 점검: main에 들어오는 모든 변경(직접 푸시 · PR · 자동 동기화)을 시험한다.
+name: 스킬 점검
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 자체 시험 (스크립트 · 훅 · JSON)
+        run: bash tests/run_tests.sh
+      - name: 동기화 엔진 시험
+        run: bash tests/test_sync.sh
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Claude Code 플러그인 형식 검사
+        # CLI 설치 · 실행 환경 문제로 실패할 수 있어 경고로만 남긴다
+        continue-on-error: true
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin validate .
+          for d in plugins/*/; do claude plugin validate "$d"; done

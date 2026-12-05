@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "kaa-tools": {
+      "source": {
+        "source": "github",
+        "repo": "cj323600-maker/report-plugin-dashboard"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "kaa-report@kaa-tools": true
+  }
+}

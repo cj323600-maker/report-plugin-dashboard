@@ -1,0 +1,45 @@
+# 원본 저장소 main(master) → 스킬 허브 자동 동기화
+# 실행 시점: 매일 한국 시각 06:13, 원본 저장소의 알림(repository_dispatch), 수동 실행
+name: 스킬 동기화
+on:
+  schedule:
+    - cron: "13 21 * * *"   # UTC 21:13 = 한국 06:13
+  repository_dispatch:
+    types: [source-updated]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: skill-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 토큰 확인
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: |
+          if [ -z "$SYNC_TOKEN" ]; then
+            echo "::warning::SYNC_TOKEN 비밀값이 없어 비공개 원본 저장소를 읽을 수 없습니다. README의 설정 절차를 따르십시오."
+          fi
+      - name: 원본 저장소에서 스킬 가져오기
+        id: sync
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: python3 tools/sync_sources.py
+      - name: 바뀐 결과 시험
+        if: steps.sync.outputs.changed == 'true'
+        run: bash tests/run_tests.sh && bash tests/test_sync.sh
+      - name: main에 반영
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "kaa-skill-sync[bot]"
+          git config user.email "kaa-skill-sync@users.noreply.github.com"
+          git add -A plugins .claude-plugin/marketplace.json
+          git commit -m "원본 저장소 스킬 자동 동기화 (${{ github.event_name }})"
+          git push origin HEAD:main

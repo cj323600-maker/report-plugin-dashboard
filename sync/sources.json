@@ -1,0 +1,12 @@
+{
+  "_설명": "스킬을 가져올 원본 저장소 목록. ref는 따라갈 기본 브랜치. 저장소를 늘리면 여기에 한 줄 추가한다. 이름 · 브랜치는 실제 저장소와 맞는지 확인 필요.",
+  "sources": [
+    { "repo": "cj323600-maker/KAA_ClaudeCode", "ref": "master", "note": "kaa-report 원본 · 보고 작업 규칙(CLAUDE.md)" },
+    { "repo": "cj323600-maker/Daily-dashboard", "ref": "main", "note": "일보 게시 저장소" },
+    { "repo": "cj323600-maker/week-dashboard", "ref": "main", "note": "주보 게시 저장소" },
+    { "repo": "cj323600-maker/month-dashboard", "ref": "main", "note": "월보 게시 저장소" },
+    { "repo": "cj323600-maker/the-other-dashboard", "ref": "main", "note": "포털 · 보관본" }
+  ],
+  "exclude_globs": ["*.xlsx", "*.xlsm", "*.xls", "*.csv", "**/pii_hash.json", "*.env", "**/.env*"],
+  "max_file_kb": 1024
+}

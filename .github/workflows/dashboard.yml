@@ -1,0 +1,44 @@
+# 스킬 관리 대시보드 자동 갱신: main 변경 · 동기화 완료 · 매일 아침에 시험 → 분류 → 대시보드 재생성 → 커밋
+name: 대시보드 갱신
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["dashboard/index.html", "dashboard/catalog.json", "dashboard/org-plugin-recommendations.md"]
+  workflow_run:
+    workflows: ["스킬 동기화"]
+    types: [completed]
+  schedule:
+    - cron: "43 21 * * *"   # 한국 06:43 (동기화 30분 뒤, 점검 지연 · 분류 기간 갱신)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dashboard
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50   # 변경 이력 표시용
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 시험
+        run: |
+          bash tests/run_tests.sh | tee /tmp/t1.txt
+          bash tests/test_sync.sh | tee /tmp/t2.txt
+          bash tests/test_catalog.sh | tee /tmp/t3.txt
+      - name: 분류 · 대시보드 생성
+        if: always()
+        run: python3 tools/build_catalog.py --tests /tmp/t1.txt /tmp/t2.txt /tmp/t3.txt
+      - name: 바뀐 결과 커밋
+        if: always()
+        run: |
+          git config user.name "kaa-skill-dashboard[bot]"
+          git config user.email "kaa-skill-dashboard@users.noreply.github.com"
+          git add dashboard templates/source-repo/.claude/settings.json .claude/settings.json
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "스킬 관리 대시보드 자동 갱신"
+          git push origin HEAD:main
