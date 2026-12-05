@@ -42,10 +42,22 @@ def d(s):
     return dt.date(y, m, dd)
 
 
+def category(skill):
+    if skill.startswith("작업도구:"):
+        return "작업 도구(스크립트)"
+    if skill.startswith("mcp:"):
+        return "연결 도구"
+    if skill.startswith("agent:"):
+        return "에이전트"
+    return "스킬 · 명령"
+
+
 def usage_by_plugin(usage):
     """스킬 이름 'plugin:skill' → 플러그인별 합계."""
     out = {}
     for skill, u in usage.get("skills", {}).items():
+        if category(skill) != "스킬 · 명령":  # 작업 도구 · 연결 도구 · 에이전트는 플러그인 분류에 넣지 않음
+            continue
         plugin = skill.split(":", 1)[0]
         p = out.setdefault(plugin, {"count": 0, "last_used": "", "skills": {}})
         p["count"] += u["count"]
@@ -100,8 +112,15 @@ def classify(hub_plugins, today=None):
                          "reason": "사용 기록에서 처음 발견", "basis": why, "review": False,
                          "uses": use["count"], "last_used": use["last_used"]})
     rows.sort(key=lambda r: (CLASSES.index(r["class"]), -r["uses"], r["plugin"]))
-    top = sorted(usage.get("skills", {}).items(), key=lambda kv: -kv[1]["count"])[:20]
-    return rows, [{"skill": k, **v} for k, v in top]
+    top = sorted(usage.get("skills", {}).items(), key=lambda kv: (-kv[1]["count"], kv[0]))
+    out = []
+    for k, v in top:
+        recent = sum(n for day, n in v.get("daily", {}).items() if (today - d(day)).days < 7)
+        repos = sorted(v.get("repos", {}).items(), key=lambda kv: -kv[1])
+        out.append({"skill": k, "category": category(k), "count": v["count"], "recent7": recent,
+                    "first_used": v.get("first_used", ""), "last_used": v.get("last_used", ""),
+                    "repos": [r for r, _ in repos[:3]]})
+    return rows, out
 
 
 def write_outputs(rows, hub_marketplace="kaa-tools", hub_repo="cj323600-maker/report-plugin-dashboard"):
@@ -114,7 +133,15 @@ def write_outputs(rows, hub_marketplace="kaa-tools", hub_repo="cj323600-maker/re
             # 조직 플러그인: 사용중 · 필요 켜기, 대기 · 불필요 끄기 (검토는 건드리지 않음)
             enabled[f"{r['plugin']}@synced"] = r["class"] in ON
     settings = {"extraKnownMarketplaces": {hub_marketplace: {"source": {"source": "github", "repo": hub_repo}}},
-                "enabledPlugins": dict(sorted(enabled.items()))}
+                "enabledPlugins": dict(sorted(enabled.items())),
+                # 사용 기록 훅: 답을 마칠 때마다 스킬 · 작업 도구 이름만 기록 → 사용 순위 실시간 반영
+                "hooks": {"Stop": [{"hooks": [{"type": "command", "timeout": 20,
+                                               "command": 'python3 "$CLAUDE_PROJECT_DIR/.claude/hooks/kaa_usage.py"'}]}]}}
+    hook_src = os.path.join(ROOT, "templates", "source-repo", ".claude", "hooks", "kaa_usage.py")
+    if os.path.exists(hook_src):  # 허브 자신도 같은 훅으로 기록
+        os.makedirs(os.path.join(ROOT, ".claude", "hooks"), exist_ok=True)
+        with open(hook_src, encoding="utf-8") as a, open(os.path.join(ROOT, ".claude", "hooks", "kaa_usage.py"), "w", encoding="utf-8") as b:
+            b.write(a.read())
     for p in ("templates/source-repo/.claude/settings.json", ".claude/settings.json"):
         full = os.path.join(ROOT, p)
         os.makedirs(os.path.dirname(full), exist_ok=True)

@@ -3,7 +3,8 @@
 이 저장소는 코오롱오토옥션 스킬 허브다. 구조와 자동화는 README.md를 본다.
 
 - 문구는 kaa-report 스킬 kaa-writing-rules를 따른다(평이한 문어체, 질문형 제목 · 과장어 금지, 날짜 YYYY.MM.DD).
-- 스킬을 고치면 registry/skills.json 관리 항목과 plugin.json · marketplace.json 버전을 함께 고친다.
+- 스킬을 고치면 registry/skills.json 관리 항목을 함께 고친다. 버전은 계속 올린다(2026.12.05 사용자 지시): 내용이 바뀐 플러그인은 `python3 tools/auto_version.py`가 끝자리를 자동으로 올리고(plugin.json · marketplace.json · registry/versions.json), 대시보드 갱신 워크플로도 매번 같은 검사를 돌린다. 명령 · 스킬을 더하거나 뺀 큰 변경은 사람이 가운데 자리를 올린다.
+- 사용 순위는 실시간으로 쌓는다(2026.12.05 사용자 지시): 업무 저장소 · 허브의 Stop 훅(.claude/hooks/kaa_usage.py)이 답을 마칠 때마다 스킬 · 명령 · 작업 도구 · 연결 도구 이름과 시각만 .kaa-usage/에 기록한다. 허브가 함께 열린 세션은 10분 안에 usage/usage.json에 합쳐 푸시하고, 그 밖에는 업무 저장소 푸시 → 동기화가 모은다. 훅 원본은 templates/source-repo/.claude/hooks/kaa_usage.py이고 업무 저장소에는 connect_repo.py로 넣는다.
 - 커밋 전 `bash tests/run_tests.sh && bash tests/test_sync.sh && bash tests/test_catalog.sh` 실패 0건을 확인한다.
 - dashboard/index.html · catalog.json · org-plugin-recommendations.md는 생성물이다. 손으로 고치지 말고 template.html과 tools/를 고친 뒤 `python3 tools/build_catalog.py`로 다시 만든다.
 - 원천 엑셀 · CSV · pii_hash.json · 실적 숫자 · 회원사 정보 · 개인정보 · 토큰은 저장소에 넣지 않는다.

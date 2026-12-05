@@ -124,7 +124,7 @@
     "meshy-3d-agent@synced": false,
     "mindmap@synced": false,
     "miro@synced": false,
-    "model-builder@synced": false,
+    "model-builder@synced": true,
     "modern-web-guidance@synced": true,
     "mongodb@synced": false,
     "month-end-closer@synced": true,
@@ -195,5 +195,18 @@
     "zizi-skills@synced": false,
     "zoom-plugin@synced": false,
     "zoominfo@synced": false
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 20,
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/kaa_usage.py\""
+          }
+        ]
+      }
+    ]
   }
 }

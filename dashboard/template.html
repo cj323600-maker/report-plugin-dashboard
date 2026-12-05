@@ -200,13 +200,26 @@ if (!D) {
   };
   ["#lq", "#lp", "#lk", "#ls"].forEach(id => $(id).addEventListener(id === "#lq" ? "input" : "change", drawLedger)); drawLedger();
 
-  // 4) 사용 순위
-  const max = Math.max(1, ...D.top_skills.map(s => s.count));
-  $("#usage").innerHTML = `<h2>많이 쓰인 스킬 상위 20개</h2><div class="panel">${
-    D.top_skills.map(s => `<div class="bar"><span class="nm" title="${esc(s.skill)}">${esc(s.skill)}</span>
-      <span class="tr"><span class="fl" style="width:${(s.count / max * 100).toFixed(1)}%;display:block"></span></span><span class="v">${num(s.count)}회</span></div>`).join("")
-    || `<div class="empty">아직 사용 기록이 없습니다. 각 세션 끝에 /kaa-report:usage-sync 를 실행하면 쌓인다.</div>`}</div>
-    <p class="note">기록 항목은 시각 · 스킬 이름 · 저장소 폴더 이름뿐이며 프롬프트 내용과 사용자 정보는 저장하지 않는다.</p>`;
+  // 4) 사용 순위 (스킬 · 명령 / 작업 도구 / 연결 도구 · 에이전트로 나눔)
+  const CATS = ["스킬 · 명령", "작업 도구(스크립트)", "연결 도구", "에이전트"];
+  const tot = D.top_skills.reduce((a, s) => a + s.count, 0), r7 = D.top_skills.reduce((a, s) => a + (s.recent7 || 0), 0);
+  const rankBlock = c => {
+    const part = D.top_skills.filter(s => (s.category || "스킬 · 명령") === c);
+    if (!part.length) return "";
+    const mx = Math.max(1, ...part.map(s => s.count));
+    return `<h2>${c} 사용 순위 · ${num(part.length)}개 · 사용 ${num(part.reduce((a, s) => a + s.count, 0))}회</h2><div class="tbl"><table>
+      <thead><tr><th>순위</th><th>이름</th><th>누적 사용 (회)</th><th>최근 7일 (회)</th><th>마지막 사용일</th><th>쓰인 저장소</th></tr></thead><tbody>
+      ${part.map((s, k) => `<tr><td>${k + 1}</td><td><code>${esc(s.skill.replace(/^(작업도구|mcp|agent):/, ""))}</code></td>
+        <td><div class="bar" style="grid-template-columns:1fr 64px;margin:0"><span class="tr"><span class="fl" style="width:${(s.count / mx * 100).toFixed(1)}%;display:block"></span></span><span class="v">${num(s.count)}회</span></div></td>
+        <td>${num(s.recent7 || 0)}회</td><td>${esc(s.last_used || "-")}</td><td>${esc((s.repos || []).join(" · ") || "-")}</td></tr>`).join("")}
+      </tbody></table></div>`;
+  };
+  $("#usage").innerHTML = `<div class="kpis">
+      <div class="kpi use"><div class="l">누적 사용 기록</div><div class="v">${num(tot)}건</div><div class="s">이름 ${num(D.top_skills.length)}개</div></div>
+      <div class="kpi need"><div class="l">최근 7일 사용</div><div class="v">${num(r7)}건</div><div class="s">한국 시각 기준</div></div>
+      <div class="kpi wait"><div class="l">마지막 반영</div><div class="v" style="font-size:18px">${esc(D.usage_updated || "-")}</div><div class="s">답을 마칠 때마다 자동 기록</div></div></div>
+    ${CATS.map(rankBlock).join("") || `<h2>사용 순위</h2><div class="empty">아직 사용 기록이 없습니다.</div>`}
+    <p class="note">업무 저장소 훅(.claude/hooks/kaa_usage.py)이 Claude가 답을 마칠 때마다 스킬 · 명령 · 작업 도구(python3 · node tools/이름) · 연결 도구 이름과 시각만 기록한다. 허브가 함께 열린 세션은 10분 안에 바로 반영되고, 그 밖의 세션은 업무 저장소를 푸시하면 동기화로 반영된다. 프롬프트 · 명령 인자 · 파일 내용 · 사용자 정보는 저장하지 않는다.</p>`;
 
   // 5) 원본 저장소 · 변경 이력
   $("#sync").innerHTML = `

@@ -1,7 +1,11 @@
 {
   "name": "kaa-tools",
-  "owner": { "name": "코오롱오토옥션 전략기획팀" },
-  "metadata": { "description": "코오롱오토옥션 전략기획팀 Claude Code 플러그인 모음" },
+  "owner": {
+    "name": "코오롱오토옥션 전략기획팀"
+  },
+  "metadata": {
+    "description": "코오롱오토옥션 전략기획팀 Claude Code 플러그인 모음"
+  },
   "plugins": [
     {
       "name": "kaa-report",

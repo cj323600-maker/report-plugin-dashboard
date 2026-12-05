@@ -6,6 +6,7 @@ on:
     branches: [main, master]
     paths:
       - ".claude/**"
+      - ".kaa-usage/**"
       - "**/.claude-plugin/**"
       - "**/skills/**"
       - "**/commands/**"

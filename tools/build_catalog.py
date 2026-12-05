@@ -184,6 +184,7 @@ def main(argv):
         it["uses"], it["last_used"] = u.get("count", 0), u.get("last_used", "")
     data = {
         "classes": classes, "top_skills": top_skills,
+        "usage_updated": classify.load("usage/usage.json", {}).get("updated", ""),
         "generated": dt.datetime.now(KST).strftime("%Y.%m.%d %H:%M"),
         "repo": "cj323600-maker/report-plugin-dashboard",
         "items": items, "plugins": plugins, "sources": sources,

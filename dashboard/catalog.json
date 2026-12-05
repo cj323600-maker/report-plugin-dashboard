@@ -1,6 +1,18 @@
 {
   "classes": [
     {
+      "plugin": "model-builder",
+      "scope": "조직 카탈로그",
+      "class": "사용중",
+      "seed": "대기",
+      "toggle": true,
+      "reason": "사업계획 엑셀 모델(DCF · 3표) 검토 시",
+      "basis": "최근 60일 안에 사용(누적 1회, 마지막 2026.12.05)",
+      "review": false,
+      "uses": 1,
+      "last_used": "2026.12.05"
+    },
+    {
       "plugin": "anthropic-skills",
       "scope": "조직 카탈로그",
       "class": "필요",
@@ -630,18 +642,6 @@
       "seed": "대기",
       "toggle": true,
       "reason": "기획 정리 요청 시",
-      "basis": "지정값(사용 기록 없음)",
-      "review": false,
-      "uses": 0,
-      "last_used": ""
-    },
-    {
-      "plugin": "model-builder",
-      "scope": "조직 카탈로그",
-      "class": "대기",
-      "seed": "대기",
-      "toggle": true,
-      "reason": "사업계획 엑셀 모델(DCF · 3표) 검토 시",
       "basis": "지정값(사용 기록 없음)",
       "review": false,
       "uses": 0,
@@ -2256,8 +2256,331 @@
       "last_used": ""
     }
   ],
-  "top_skills": [],
-  "generated": "2026.12.05 16:43",
+  "top_skills": [
+    {
+      "skill": "mcp:Google_Sheets",
+      "category": "연결 도구",
+      "count": 33,
+      "recent7": 33,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "mcp:claude-code-remote",
+      "category": "연결 도구",
+      "count": 27,
+      "recent7": 27,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard",
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:vis_audit",
+      "category": "작업 도구(스크립트)",
+      "count": 11,
+      "recent7": 11,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:build_catalog",
+      "category": "작업 도구(스크립트)",
+      "count": 10,
+      "recent7": 10,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:data_sync",
+      "category": "작업 도구(스크립트)",
+      "count": 7,
+      "recent7": 7,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:kaa_check",
+      "category": "작업 도구(스크립트)",
+      "count": 7,
+      "recent7": 7,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:shot2",
+      "category": "작업 도구(스크립트)",
+      "count": 6,
+      "recent7": 6,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "mcp:Google_Drive",
+      "category": "연결 도구",
+      "count": 5,
+      "recent7": 5,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:vis_floor",
+      "category": "작업 도구(스크립트)",
+      "count": 4,
+      "recent7": 4,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:ingest_usage",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:shot",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard",
+        "the-other-dashboard",
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:text_lint",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "mcp:human-in-the-loop",
+      "category": "연결 도구",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:auto_version",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:chk_mt_full",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:connect_repo",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:source_check",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "agent:general-purpose",
+      "category": "에이전트",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "mcp:claude-artifacts",
+      "category": "연결 도구",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "model-builder:audit-xls",
+      "category": "스킬 · 명령",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": []
+    },
+    {
+      "skill": "작업도구:bt_demand",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:build_auc26",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:cell_audit",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:chk_daily",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:chk_dash",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:layout_check",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:mt_yuchal",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "KAA_ClaudeCode"
+      ]
+    },
+    {
+      "skill": "작업도구:skill_switch",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    },
+    {
+      "skill": "작업도구:sync_sources",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.05",
+      "repos": [
+        "report-plugin-dashboard"
+      ]
+    }
+  ],
+  "usage_updated": "2026.12.05 17:58",
+  "generated": "2026.12.05 17:58",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -2789,6 +3112,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "ea49a6d",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "ef2adea",
       "author": "Claude",
       "subject": "대시보드 다시 생성"
@@ -2830,9 +3159,6 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": {
-    "passed": 37,
-    "failed": 0
-  },
+  "tests": null,
   "registry_orphans": []
 }

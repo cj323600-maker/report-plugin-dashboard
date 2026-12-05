@@ -42,6 +42,9 @@ SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv"}
 
 
 # ---------- 공통 도구 ----------
+USAGE = os.path.join(ROOT, "usage", "usage.json")
+
+
 def load_json(p):
     with open(p, encoding="utf-8") as f:
         return json.load(f)
@@ -217,6 +220,7 @@ def main(argv):
     if local:  # 시험 모드: --local 로 준 저장소만
         sources = [{"repo": k, "ref": "local"} for k in local]
 
+    usage_files = []
     with tempfile.TemporaryDirectory() as work:
         for s in sources:
             repo, ref = s["repo"], s.get("ref", "main")
@@ -228,6 +232,20 @@ def main(argv):
                 report["rows"].append((repo, "-", f"받기 실패: {err}"))
                 continue
             sync_one(repo, ref, src, sha, market, cfg, dry, report)
+            # 업무 저장소 훅이 남긴 사용 기록(.kaa-usage/*.jsonl, 이름 · 시각만)을 모은다
+            ud = os.path.join(src, ".kaa-usage")
+            if os.path.isdir(ud):
+                fs = sorted(os.path.join(ud, f) for f in os.listdir(ud) if f.endswith(".jsonl"))
+                usage_files += fs
+                report["rows"].append((repo, "사용 기록", f"파일 {len(fs)}개"))
+        if usage_files and not dry:
+            before = open(USAGE, "rb").read() if os.path.exists(USAGE) else b""
+            sys.path.insert(0, os.path.join(ROOT, "tools"))
+            import ingest_usage
+            ingest_usage.main(usage_files)
+            if (open(USAGE, "rb").read() if os.path.exists(USAGE) else b"") != before:
+                report["changed"] = True
+                report["rows"].append(("전체", "사용 순위", "usage/usage.json 갱신"))
 
     if report["changed"] and not dry:
         save_json(MARKET, market)

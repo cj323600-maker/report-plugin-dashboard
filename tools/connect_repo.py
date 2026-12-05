@@ -10,6 +10,7 @@
   1. <대상>/.claude/settings.json 에 허브 마켓플레이스(kaa-tools)와 플러그인 켜기 · 끄기를 합친다.
      enabledPlugins 중 허브가 관리하는 항목(@kaa-tools · @synced)은 허브 분류값으로 덮어쓰고,
      그 밖의 설정은 지우지 않는다. 재분류 뒤 다시 실행하면 최신 분류가 반영된다.
+     .claude/hooks/kaa_usage.py(사용 기록 훅)도 넣는다 → 답을 마칠 때마다 .kaa-usage/에 이름 · 시각만 기록.
   2. <대상>/.github/workflows/notify-plugin-hub.yml 을 넣는다(--no-notify 면 생략).
      → 그 저장소 main에서 스킬이 바뀌면 허브 동기화가 바로 돌도록 알린다.
 커밋 · 푸시는 하지 않는다. 결과를 확인한 뒤 그 저장소 규칙대로 올린다.
@@ -50,7 +51,15 @@ def main(argv):
     ep = cur.setdefault("enabledPlugins", {})
     for k, v in tpl.get("enabledPlugins", {}).items():
         ep[k] = v
+    # 허브 사용 기록 훅은 교체(같은 훅이 두 번 들어가지 않게), 다른 훅은 유지
+    hooks = cur.setdefault("hooks", {})
+    for ev, groups in tpl.get("hooks", {}).items():
+        keep = [g for g in hooks.get(ev, []) if "kaa_usage.py" not in json.dumps(g)]
+        hooks[ev] = keep + groups
     merged = merge(cur, tpl)
+    hd = os.path.join(target, ".claude", "hooks")
+    os.makedirs(hd, exist_ok=True)
+    shutil.copy2(os.path.join(TPL, ".claude", "hooks", "kaa_usage.py"), hd)
     os.makedirs(os.path.dirname(sp), exist_ok=True)
     with open(sp, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)

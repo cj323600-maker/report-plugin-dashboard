@@ -3,7 +3,7 @@ name: 대시보드 갱신
 on:
   push:
     branches: [main]
-    paths-ignore: ["dashboard/index.html", "dashboard/catalog.json", "dashboard/org-plugin-recommendations.md"]
+    paths-ignore: ["dashboard/index.html", "dashboard/catalog.json", "dashboard/org-plugin-recommendations.md", "registry/versions.json"]
   workflow_run:
     workflows: ["스킬 동기화"]
     types: [completed]
@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 버전 자동 올림(내용이 바뀐 플러그인)
+        run: python3 tools/auto_version.py
       - name: 시험
         run: |
           bash tests/run_tests.sh | tee /tmp/t1.txt
@@ -38,7 +40,7 @@ jobs:
         run: |
           git config user.name "kaa-skill-dashboard[bot]"
           git config user.email "kaa-skill-dashboard@users.noreply.github.com"
-          git add dashboard templates/source-repo/.claude/settings.json .claude/settings.json
+          git add dashboard templates/source-repo/.claude .claude plugins/*/.claude-plugin/plugin.json .claude-plugin/marketplace.json registry/versions.json
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
-          git commit -m "스킬 관리 대시보드 자동 갱신"
+          git commit -m "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
           git push origin HEAD:main
