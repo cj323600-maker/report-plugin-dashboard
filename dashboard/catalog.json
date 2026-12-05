@@ -2257,7 +2257,7 @@
     }
   ],
   "top_skills": [],
-  "generated": "2026.12.05 16:42",
+  "generated": "2026.12.05 16:43",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -2266,8 +2266,8 @@
       "kind": "command",
       "name": "check",
       "invoke": "/kaa-report:check",
-      "description": "배포 전 전체 점검(숫자 대조 · 화면 규격 · 금지 표현 · 회차 빠짐)",
-      "version": "1.3.0",
+      "description": "배포 전 전체 점검(숫자 대조 · 문구 · 화면 규격 · 노트북 · 회차 빠짐)을 한 번에 돌리고 표로 보고",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2276,7 +2276,7 @@
       "last_review": "2026.12.05",
       "next_review": "2027.03.05",
       "overdue": false,
-      "memo": "v1.1 문구 자동 점검 추가",
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
       "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
       "path": "plugins/kaa-report/commands/check.md",
@@ -2290,7 +2290,7 @@
       "name": "cloud-setup",
       "invoke": "/kaa-report:cloud-setup",
       "description": "클라우드 세션 준비(저장소 · 도구 · 한국 시각 · 원천 파일 업로드 · 보안 가드 확인)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2311,7 +2311,7 @@
       "name": "daily",
       "invoke": "/kaa-report:daily",
       "description": "일간보고 만들기(원천 파일 확인 → 백업 → 실행 → 검증 → 배포 준비)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2321,7 +2321,7 @@
       "last_review": "2026.12.05",
       "next_review": "2027.03.05",
       "overdue": false,
-      "memo": "v1.1 원천 점검 스크립트 연결",
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
       "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
       "path": "plugins/kaa-report/commands/daily.md",
@@ -2335,7 +2335,7 @@
       "name": "deploy",
       "invoke": "/kaa-report:deploy",
       "description": "게시 · 보관 · 커밋 · 푸시 규칙대로 배포",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2353,13 +2353,36 @@
       "last_used": ""
     },
     {
+      "key": "kaa-report/command/fix",
+      "plugin": "kaa-report",
+      "kind": "command",
+      "name": "fix",
+      "invoke": "/kaa-report:fix",
+      "description": "지적받았거나 직접 찾은 오류를 고치고 같은 종류를 자동으로 잡게 만드는 네 단계",
+      "version": "1.4.0",
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.05",
+      "next_review": "2027.03.05",
+      "overdue": false,
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
+      "updated": "",
+      "last_change": "",
+      "path": "plugins/kaa-report/commands/fix.md",
+      "uses": 0,
+      "last_used": ""
+    },
+    {
       "key": "kaa-report/command/handoff",
       "plugin": "kaa-report",
       "kind": "command",
       "name": "handoff",
       "invoke": "/kaa-report:handoff",
       "description": "작업 끝 인계 기록 작성(.handoff/handoff.md) · 다음 세션이 /kaa-report:start 로 이어받게 함",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2374,25 +2397,72 @@
       "last_used": ""
     },
     {
+      "key": "kaa-report/command/live",
+      "plugin": "kaa-report",
+      "kind": "command",
+      "name": "live",
+      "invoke": "/kaa-report:live",
+      "description": "KAI 라이브 옥션 재고 선별 화면 갱신(매주 수요일 경매 뒤)",
+      "version": "1.4.0",
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.05",
+      "next_review": "2027.03.05",
+      "overdue": false,
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
+      "updated": "",
+      "last_change": "",
+      "path": "plugins/kaa-report/commands/live.md",
+      "uses": 0,
+      "last_used": ""
+    },
+    {
       "key": "kaa-report/command/monthly",
       "plugin": "kaa-report",
       "kind": "command",
       "name": "monthly",
       "invoke": "/kaa-report:monthly",
-      "description": "월간보고 만들기(월보 CLAUDE.md 절차 · verify_mon 검증 · 배포 준비)",
-      "version": "1.3.0",
+      "description": "월간보고(월 마감본) 만들기와 배포 직전 후처리 순서",
+      "version": "1.4.0",
       "owner": "전략기획팀",
-      "status": "개발중",
+      "status": "운영",
       "used_by": [
         "month-dashboard"
       ],
       "last_review": "2026.12.05",
       "next_review": "2027.03.05",
       "overdue": false,
-      "memo": "월보/CLAUDE.md 절차와 대조 필요",
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
       "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
       "path": "plugins/kaa-report/commands/monthly.md",
+      "uses": 0,
+      "last_used": ""
+    },
+    {
+      "key": "kaa-report/command/predict",
+      "plugin": "kaa-report",
+      "kind": "command",
+      "name": "predict",
+      "invoke": "/kaa-report:predict",
+      "description": "화요일 일보 예측 점검과 경매 뒤 오차 보고(낙찰대수 · 매출이익 3% 미만 목표)",
+      "version": "1.4.0",
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode",
+        "Daily-dashboard"
+      ],
+      "last_review": "2026.12.05",
+      "next_review": "2027.03.05",
+      "overdue": false,
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
+      "updated": "",
+      "last_change": "",
+      "path": "plugins/kaa-report/commands/predict.md",
       "uses": 0,
       "last_used": ""
     },
@@ -2403,7 +2473,7 @@
       "name": "round-update",
       "invoke": "/kaa-report:round-update",
       "description": "경매 회차 결과 반영(출품 및 낙찰 추이 · 회원사 분석 · 수출시장 환경모니터 · 수요공급 분석 테이블)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2426,7 +2496,7 @@
       "name": "skill-off",
       "invoke": "/kaa-report:skill-off",
       "description": "켜 둔 대기 스킬을 이 PC · 이 저장소에서 다시 끈다",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2447,7 +2517,7 @@
       "name": "skill-on",
       "invoke": "/kaa-report:skill-on",
       "description": "꺼 둔 대기 스킬을 이 PC · 이 저장소에서만 켠다(예 /kaa-report:skill-on frontend-design)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2468,7 +2538,7 @@
       "name": "start",
       "invoke": "/kaa-report:start",
       "description": "세션 시작 · 오늘 날짜 확인 · 규칙과 인계 기록 읽기 · 남은 작업 정리",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2491,7 +2561,7 @@
       "name": "usage-sync",
       "invoke": "/kaa-report:usage-sync",
       "description": "스킬 사용 기록을 집계해 스킬 허브(report-plugin-dashboard)에 반영 · 사용중 · 필요 · 불필요 자동 재분류",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2512,7 +2582,7 @@
       "name": "weekly",
       "invoke": "/kaa-report:weekly",
       "description": "주간보고 만들기와 배포 직전 후처리 순서",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2522,7 +2592,7 @@
       "last_review": "2026.12.05",
       "next_review": "2027.03.05",
       "overdue": false,
-      "memo": "",
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
       "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
       "path": "plugins/kaa-report/commands/weekly.md",
@@ -2536,7 +2606,7 @@
       "name": "kaa-skill-guide",
       "invoke": "kaa-report:kaa-skill-guide",
       "description": "코오롱오토옥션 전략기획팀 보고 작업에서 다른 설치 스킬을 함께 쓸 때 사용. 엑셀 원천 정리 · 데이터 검증 · 예산 대비 차이 설명 · PPT 장표 · 경쟁사 · 수출시장 동향 조사 · 계약 검토처럼 kaa-report 명령에 없는 일을 할 때 어떤 스킬을 어떤 순서로 쓰는지 정한다.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2557,7 +2627,7 @@
       "name": "kaa-writing-rules",
       "invoke": "kaa-report:kaa-writing-rules",
       "description": "코오롱오토옥션 보고서 · 대시보드 · PPT · 장표의 글이나 숫자를 쓰거나 고칠 때 사용. 일보 · 주보 · 월보 · 회원사 분석 · 수요공급 분석 테이블 화면 문구, 총평, 시사점, 표 머리글을 만들 때 적용한다.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "운영",
       "used_by": [
@@ -2580,7 +2650,7 @@
       "name": "guard_commit",
       "invoke": "자동 실행",
       "description": "kaa-report 훅: 원천 엑셀 · 개인정보 해시 커밋 차단, 스킬 사용 기록(이름만)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2601,7 +2671,7 @@
       "name": "log_usage",
       "invoke": "자동 실행",
       "description": "kaa-report 훅: 원천 엑셀 · 개인정보 해시 커밋 차단, 스킬 사용 기록(이름만)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2622,7 +2692,7 @@
       "name": "skill_switch",
       "invoke": "scripts/skill_switch.py",
       "description": "대기 스킬 켜기 · 끄기 (이 PC · 이 저장소에서만)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2643,7 +2713,7 @@
       "name": "source_check",
       "invoke": "scripts/source_check.py",
       "description": "원천 파일 점검기 (일보 원천 4종 · 경매 전체 데이터)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2664,7 +2734,7 @@
       "name": "text_lint",
       "invoke": "scripts/text_lint.py",
       "description": "보고서 HTML 문구 점검기 (kaa-writing-rules 자동 점검)",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
@@ -2682,7 +2752,7 @@
   "plugins": [
     {
       "name": "kaa-report",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "description": "코오롱오토옥션 전략기획팀 반복 보고 작업 명령(KAA_ClaudeCode 저장소에서 사용)",
       "source": "허브 직접 관리",
       "source_commit": "",
@@ -2719,6 +2789,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "6f1cfb9",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "bfe276d",
       "author": "Claude",
       "subject": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)"
@@ -2742,9 +2818,6 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": {
-    "passed": 37,
-    "failed": 0
-  },
+  "tests": null,
   "registry_orphans": []
 }

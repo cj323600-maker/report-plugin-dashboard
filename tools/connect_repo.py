@@ -7,8 +7,9 @@
     python3 tools/connect_repo.py <대상 저장소 폴더> [--no-notify]
 
 하는 일
-  1. <대상>/.claude/settings.json 에 허브 마켓플레이스(kaa-tools)와 kaa-report 사용 설정을 합친다.
-     기존 설정 값은 지우지 않고, 없는 항목만 더한다.
+  1. <대상>/.claude/settings.json 에 허브 마켓플레이스(kaa-tools)와 플러그인 켜기 · 끄기를 합친다.
+     enabledPlugins 중 허브가 관리하는 항목(@kaa-tools · @synced)은 허브 분류값으로 덮어쓰고,
+     그 밖의 설정은 지우지 않는다. 재분류 뒤 다시 실행하면 최신 분류가 반영된다.
   2. <대상>/.github/workflows/notify-plugin-hub.yml 을 넣는다(--no-notify 면 생략).
      → 그 저장소 main에서 스킬이 바뀌면 허브 동기화가 바로 돌도록 알린다.
 커밋 · 푸시는 하지 않는다. 결과를 확인한 뒤 그 저장소 규칙대로 올린다.
@@ -44,12 +45,18 @@ def main(argv):
         with open(sp, encoding="utf-8") as f:
             cur = json.load(f)
     with open(os.path.join(TPL, ".claude", "settings.json"), encoding="utf-8") as f:
-        merged = merge(cur, json.load(f))
+        tpl = json.load(f)
+    # 허브가 관리하는 켜기 · 끄기 값은 덮어쓴다(사용자가 직접 넣은 다른 항목은 유지)
+    ep = cur.setdefault("enabledPlugins", {})
+    for k, v in tpl.get("enabledPlugins", {}).items():
+        ep[k] = v
+    merged = merge(cur, tpl)
     os.makedirs(os.path.dirname(sp), exist_ok=True)
     with open(sp, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"설정 합침: {sp}")
+    on = sum(1 for v in merged.get("enabledPlugins", {}).values() if v)
+    print(f"설정 합침: {sp} (켜기 {on}개 · 끄기 {len(merged.get('enabledPlugins', {})) - on}개)")
 
     if "--no-notify" not in argv:
         wd = os.path.join(target, ".github", "workflows")

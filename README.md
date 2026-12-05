@@ -12,7 +12,7 @@
 | 경로 | 내용 |
 |---|---|
 | .claude-plugin/marketplace.json | 마켓플레이스 정의(kaa-tools) |
-| plugins/kaa-report/ | 보고 작업 플러그인 v1.3.0 (명령 12개 · 스킬 2개 · 훅 2개 · 스크립트 3개) |
+| plugins/kaa-report/ | 보고 작업 플러그인 v1.4.0 (명령 15개 · 스킬 2개 · 훅 2개 · 스크립트 3개) |
 | plugins/*-skills/ | 업무 저장소의 낱개 스킬을 자동으로 묶은 플러그인(동기화가 만듦) |
 | registry/skills.json | 허브 스킬 관리대장(담당 · 상태 · 사용처 · 점검일) |
 | registry/org_plugins.json | 조직 플러그인 카탈로그 분류 지정값 |

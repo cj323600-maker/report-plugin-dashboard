@@ -25,7 +25,7 @@
         "Daily-dashboard"
       ],
       "last_review": "2026.12.05",
-      "memo": "v1.1 원천 점검 스크립트 연결"
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일"
     },
     "kaa-report/command/round-update": {
       "owner": "전략기획팀",
@@ -44,7 +44,7 @@
         "week-dashboard"
       ],
       "last_review": "2026.12.05",
-      "memo": ""
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일"
     },
     "kaa-report/command/check": {
       "owner": "전략기획팀",
@@ -53,7 +53,7 @@
         "KAA_ClaudeCode"
       ],
       "last_review": "2026.12.05",
-      "memo": "v1.1 문구 자동 점검 추가"
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일"
     },
     "kaa-report/command/deploy": {
       "owner": "전략기획팀",
@@ -81,12 +81,12 @@
     },
     "kaa-report/command/monthly": {
       "owner": "전략기획팀",
-      "status": "개발중",
+      "status": "운영",
       "used_by": [
         "month-dashboard"
       ],
       "last_review": "2026.12.05",
-      "memo": "월보/CLAUDE.md 절차와 대조 필요"
+      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일"
     },
     "kaa-report/skill/kaa-writing-rules": {
       "owner": "전략기획팀",
@@ -159,6 +159,34 @@
       "used_by": [],
       "last_review": "2026.12.05",
       "memo": "claude plugin enable/disable --scope local 실행"
+    },
+    "kaa-report/command/fix": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.05",
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)"
+    },
+    "kaa-report/command/live": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.05",
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)"
+    },
+    "kaa-report/command/predict": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode",
+        "Daily-dashboard"
+      ],
+      "last_review": "2026.12.05",
+      "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)"
     }
   }
 }
