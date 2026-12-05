@@ -2278,7 +2278,7 @@
       "overdue": false,
       "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/check.md",
       "uses": 0,
       "last_used": ""
@@ -2323,7 +2323,7 @@
       "overdue": false,
       "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/daily.md",
       "uses": 0,
       "last_used": ""
@@ -2347,7 +2347,7 @@
       "overdue": false,
       "memo": "",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/deploy.md",
       "uses": 0,
       "last_used": ""
@@ -2369,8 +2369,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/fix.md",
       "uses": 0,
       "last_used": ""
@@ -2413,8 +2413,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/live.md",
       "uses": 0,
       "last_used": ""
@@ -2437,7 +2437,7 @@
       "overdue": false,
       "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/monthly.md",
       "uses": 0,
       "last_used": ""
@@ -2460,8 +2460,8 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.05",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/predict.md",
       "uses": 0,
       "last_used": ""
@@ -2549,7 +2549,7 @@
       "overdue": false,
       "memo": "",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/start.md",
       "uses": 0,
       "last_used": ""
@@ -2570,7 +2570,7 @@
       "overdue": false,
       "memo": "사용 기록 집계 · 자동 재분류",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/usage-sync.md",
       "uses": 0,
       "last_used": ""
@@ -2594,7 +2594,7 @@
       "overdue": false,
       "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/commands/weekly.md",
       "uses": 0,
       "last_used": ""
@@ -2638,7 +2638,7 @@
       "overdue": false,
       "memo": "원본 규칙은 KAA_ClaudeCode CLAUDE.md",
       "updated": "2026.12.05",
-      "last_change": "스킬 허브 구성: 마켓플레이스 · 자동 동기화 · 사용 기반 분류 · 관리 대시보드",
+      "last_change": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침",
       "path": "plugins/kaa-report/skills/kaa-writing-rules/SKILL.md",
       "uses": 0,
       "last_used": ""
@@ -2787,6 +2787,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026.12.05",
+      "hash": "2418d06",
+      "author": "Claude",
+      "subject": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침"
+    },
     {
       "date": "2026.12.05",
       "hash": "6f1cfb9",
