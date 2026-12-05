@@ -60,6 +60,16 @@ python3 "$H/tools/build_catalog.py" >/dev/null
 [ "$(python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print([s['category'] for s in d['top_skills'] if s['skill']=='작업도구:chk_daily'][0])" "$H/dashboard/catalog.json")" = "작업 도구(스크립트)" ] && ok "사용 순위 종류 구분" || ng "종류 구분"
 python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(1 if any(r['plugin'] in ('작업도구','mcp','agent') for r in d['classes']) else 0)" "$H/dashboard/catalog.json" && ok "작업 도구는 플러그인 분류에 넣지 않음" || ng "분류 오염"
 
+# 쓰임 설명: 사람이 쓴 설명 유지 · 새 작업 도구는 스크립트 첫 줄로 자동
+mkdir -p "$T/wr" && git -C "$T/wr" init -q && mkdir -p "$T/wr/tools" && printf '#!/usr/bin/env python3\n"""새 점검 도구(2026-12-05 사용자 지시): 표 합계 대조. 자세한 설명"""\n' > "$T/wr/tools/new_chk.py" && git -C "$T/wr" add -A && git -C "$T/wr" -c user.name=t -c user.email=t@t commit -qm t
+echo '{"ts":"2026-12-05T10:00:00+0900","skill":"작업도구:new_chk","repo":"KAA_ClaudeCode","id":"n:1"}' > "$T/n.jsonl"
+python3 "$H/tools/ingest_usage.py" "$T/n.jsonl" >/dev/null; python3 "$H/tools/describe_usage.py" "$T/wr" >/dev/null
+d=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['items']['작업도구:new_chk']['desc'])" "$H/registry/usage_desc.json")
+[ "$d" = "새 점검 도구: 표 합계 대조" ] && ok "새 작업 도구 쓰임 자동 설명($d)" || ng "자동 설명($d)"
+python3 -c "import json,sys;d=json.load(open(sys.argv[1]))['items'];sys.exit(0 if d['작업도구:kaa_check'].get('자동') is None else 1)" "$H/registry/usage_desc.json" && ok "사람이 쓴 설명 유지" || ng "사람 설명 덮어씀"
+python3 "$H/tools/build_catalog.py" >/dev/null
+python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if [s for s in d['top_skills'] if s['skill']=='작업도구:new_chk'][0]['desc'] else 1)" "$H/dashboard/catalog.json" && ok "사용 순위에 쓰임 표시" || ng "쓰임 표시"
+
 # 버전 자동 올림
 python3 "$H/tools/auto_version.py" >/dev/null
 v0=$(python3 -c "import json;print(json.load(open('$H/plugins/kaa-report/.claude-plugin/plugin.json'))['version'])")

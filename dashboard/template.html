@@ -37,7 +37,7 @@ h2{font-size:15px;margin:22px 0 10px}h2:first-child{margin-top:0}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
 .kpi .l{color:var(--sub);font-size:12px}.kpi .v{font-size:24px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
 .kpi .s{color:var(--muted);font-size:12px}
-.kpi.use .v{color:var(--use)}.kpi.need .v{color:var(--need)}.kpi.rev .v{color:var(--rev)}.kpi.wait .v{color:var(--wait)}.kpi.drop .v{color:var(--drop)}
+.kpi.use .v{color:var(--use)}.kpi.need .v{color:var(--need)}.kpi.rev .v{color:var(--rev)}.kpi.wait .v{color:var(--wait)}.use-d{min-width:220px;max-width:420px;white-space:normal;line-height:1.45;word-break:keep-all}.use-b{min-width:150px}.kpi.drop .v{color:var(--drop)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px}
 .note{color:var(--sub);font-size:13px;margin:6px 0 0}
 .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
@@ -208,9 +208,10 @@ if (!D) {
     if (!part.length) return "";
     const mx = Math.max(1, ...part.map(s => s.count));
     return `<h2>${c} 사용 순위 · ${num(part.length)}개 · 사용 ${num(part.reduce((a, s) => a + s.count, 0))}회</h2><div class="tbl"><table>
-      <thead><tr><th>순위</th><th>이름</th><th>누적 사용 (회)</th><th>최근 7일 (회)</th><th>마지막 사용일</th><th>쓰인 저장소</th></tr></thead><tbody>
+      <thead><tr><th>순위</th><th>이름</th><th>쓰임</th><th>누적 사용 (회)</th><th>최근 7일 (회)</th><th>마지막 사용일</th><th>쓰인 저장소</th></tr></thead><tbody>
       ${part.map((s, k) => `<tr><td>${k + 1}</td><td><code>${esc(s.skill.replace(/^(작업도구|mcp|agent):/, ""))}</code></td>
-        <td><div class="bar" style="grid-template-columns:1fr 64px;margin:0"><span class="tr"><span class="fl" style="width:${(s.count / mx * 100).toFixed(1)}%;display:block"></span></span><span class="v">${num(s.count)}회</span></div></td>
+        <td class="use-d">${s.desc ? esc(s.desc) : `<span style="color:var(--sub)">설명 준비 중</span>`}</td>
+        <td class="use-b"><div class="bar" style="grid-template-columns:1fr 64px;margin:0"><span class="tr"><span class="fl" style="width:${(s.count / mx * 100).toFixed(1)}%;display:block"></span></span><span class="v">${num(s.count)}회</span></div></td>
         <td>${num(s.recent7 || 0)}회</td><td>${esc(s.last_used || "-")}</td><td>${esc((s.repos || []).join(" · ") || "-")}</td></tr>`).join("")}
       </tbody></table></div>`;
   };

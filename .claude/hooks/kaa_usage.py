@@ -89,7 +89,7 @@ def find_hub(proj):
     return ""
 
 
-def publish(hub, files):
+def publish(hub, files, proj=""):
     """허브 usage.json에 합쳐 푸시(백그라운드). 충돌하면 원격 기준으로 다시 합친다."""
     stamp = os.path.expanduser("~/.claude/kaa-usage/.last_publish")
     if os.path.exists(stamp) and time.time() - os.path.getmtime(stamp) < 600:
@@ -103,12 +103,14 @@ def publish(hub, files):
 [ "$(git rev-parse --abbrev-ref HEAD)" = main ] || exit 0
 git pull -q --rebase origin main >/dev/null 2>&1 || {{ git rebase --abort >/dev/null 2>&1; exit 0; }}
 python3 tools/ingest_usage.py {fl} >/dev/null 2>&1
-git diff --quiet -- usage/usage.json && exit 0
-git add usage/usage.json && git commit -q -m '스킬 사용 기록 자동 반영' -- usage/usage.json >/dev/null 2>&1
+python3 tools/describe_usage.py '{proj}' >/dev/null 2>&1
+git diff --quiet -- usage/usage.json registry/usage_desc.json && exit 0
+git add usage/usage.json registry/usage_desc.json && git commit -q -m '스킬 사용 기록 자동 반영' -- usage/usage.json registry/usage_desc.json >/dev/null 2>&1
 for i in 1 2 3; do git push -q origin HEAD:main >/dev/null 2>&1 && exit 0
-  git fetch -q origin main && git reset -q --soft origin/main && git checkout -q origin/main -- usage/usage.json
-  python3 tools/ingest_usage.py {fl} >/dev/null 2>&1; git add usage/usage.json
-  git commit -q -m '스킬 사용 기록 자동 반영' -- usage/usage.json >/dev/null 2>&1; sleep $((i*3)); done"""
+  git fetch -q origin main && git reset -q --soft origin/main && git checkout -q origin/main -- usage/usage.json registry/usage_desc.json
+  python3 tools/ingest_usage.py {fl} >/dev/null 2>&1; python3 tools/describe_usage.py '{proj}' >/dev/null 2>&1
+  git add usage/usage.json registry/usage_desc.json
+  git commit -q -m '스킬 사용 기록 자동 반영' -- usage/usage.json registry/usage_desc.json >/dev/null 2>&1; sleep $((i*3)); done"""
     subprocess.Popen(["bash", "-c", sh], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
 
 
@@ -139,7 +141,7 @@ def main():
                 f.write(json.dumps({**r, "repo": repo}, ensure_ascii=False) + "\n")
     hub = find_hub(proj)
     if hub:
-        publish(hub, [path])
+        publish(hub, [path], proj)
     return 0
 
 

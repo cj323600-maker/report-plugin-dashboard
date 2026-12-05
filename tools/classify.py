@@ -112,6 +112,7 @@ def classify(hub_plugins, today=None):
                          "reason": "사용 기록에서 처음 발견", "basis": why, "review": False,
                          "uses": use["count"], "last_used": use["last_used"]})
     rows.sort(key=lambda r: (CLASSES.index(r["class"]), -r["uses"], r["plugin"]))
+    descs = load("registry/usage_desc.json", {"items": {}}).get("items", {})
     top = sorted(usage.get("skills", {}).items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     out = []
     for k, v in top:
@@ -119,7 +120,8 @@ def classify(hub_plugins, today=None):
         repos = sorted(v.get("repos", {}).items(), key=lambda kv: -kv[1])
         out.append({"skill": k, "category": category(k), "count": v["count"], "recent7": recent,
                     "first_used": v.get("first_used", ""), "last_used": v.get("last_used", ""),
-                    "repos": [r for r, _ in repos[:3]]})
+                    "repos": [r for r, _ in repos[:3]],
+                    "desc": descs.get(k, {}).get("desc", "")})
     return rows, out
 
 

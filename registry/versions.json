@@ -2,8 +2,8 @@
   "_설명": "플러그인 내용 해시와 버전(자동 기록)",
   "plugins": {
     "kaa-report": {
-      "version": "1.4.0",
-      "hash": "caa5ce166e541c49"
+      "version": "1.4.1",
+      "hash": "6a1bedd6d6209890"
     }
   }
 }
