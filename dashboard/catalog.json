@@ -2789,6 +2789,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "ef2adea",
+      "author": "Claude",
+      "subject": "대시보드 다시 생성"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "2418d06",
       "author": "Claude",
       "subject": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침"
@@ -2824,6 +2830,9 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 37,
+    "failed": 0
+  },
   "registry_orphans": []
 }
