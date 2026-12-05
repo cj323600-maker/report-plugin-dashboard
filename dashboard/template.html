@@ -9,17 +9,17 @@
 :root{
   --bg:#f6f7f9;--panel:#fff;--line:#e3e6eb;--text:#1b1f24;--sub:#5b6470;--muted:#8a929c;
   --accent:#2556c4;--use:#1a7f4b;--use-bg:#e6f4ec;--need:#2556c4;--need-bg:#e8eefb;
-  --rev:#8a6100;--rev-bg:#fbf3dc;--drop:#b4262b;--drop-bg:#fbe9ea;--chip:#eef0f3;
+  --rev:#8a6100;--rev-bg:#fbf3dc;--wait:#4a4f9c;--wait-bg:#ecedfa;--drop:#b4262b;--drop-bg:#fbe9ea;--chip:#eef0f3;
   --r:10px;--fs:14px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#111418;--panel:#191d23;--line:#2b313a;--text:#e7eaee;--sub:#a6afba;--muted:#7b8591;
   --accent:#7aa2ff;--use:#4cc38a;--use-bg:#173226;--need:#7aa2ff;--need-bg:#1b2742;
-  --rev:#e3b341;--rev-bg:#33290f;--drop:#ff7b7f;--drop-bg:#3a1b1d;--chip:#232932;}}
+  --rev:#e3b341;--rev-bg:#33290f;--wait:#aeb3ff;--wait-bg:#23254a;--drop:#ff7b7f;--drop-bg:#3a1b1d;--chip:#232932;}}
 :root[data-theme="dark"]{
   --bg:#111418;--panel:#191d23;--line:#2b313a;--text:#e7eaee;--sub:#a6afba;--muted:#7b8591;
   --accent:#7aa2ff;--use:#4cc38a;--use-bg:#173226;--need:#7aa2ff;--need-bg:#1b2742;
-  --rev:#e3b341;--rev-bg:#33290f;--drop:#ff7b7f;--drop-bg:#3a1b1d;--chip:#232932;}
+  --rev:#e3b341;--rev-bg:#33290f;--wait:#aeb3ff;--wait-bg:#23254a;--drop:#ff7b7f;--drop-bg:#3a1b1d;--chip:#232932;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:var(--fs)/1.5 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
 header{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 16px;position:sticky;top:0;z-index:5}
@@ -37,10 +37,10 @@ h2{font-size:15px;margin:22px 0 10px}h2:first-child{margin-top:0}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
 .kpi .l{color:var(--sub);font-size:12px}.kpi .v{font-size:24px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
 .kpi .s{color:var(--muted);font-size:12px}
-.kpi.use .v{color:var(--use)}.kpi.need .v{color:var(--need)}.kpi.rev .v{color:var(--rev)}.kpi.drop .v{color:var(--drop)}
+.kpi.use .v{color:var(--use)}.kpi.need .v{color:var(--need)}.kpi.rev .v{color:var(--rev)}.kpi.wait .v{color:var(--wait)}.kpi.drop .v{color:var(--drop)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px}
 .note{color:var(--sub);font-size:13px;margin:6px 0 0}
-.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
 @media (max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.board{grid-template-columns:1fr}}
 .col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;min-width:0}
@@ -50,7 +50,7 @@ h2{font-size:15px;margin:22px 0 10px}h2:first-child{margin-top:0}
 .card b{font-size:13px;word-break:break-all}.card .d{color:var(--sub);font-size:12px}
 .card .t{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 .chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--sub);white-space:nowrap}
-.c-사용중{background:var(--use-bg);color:var(--use)}.c-필요{background:var(--need-bg);color:var(--need)}
+.c-대기{background:var(--wait-bg);color:var(--wait)}.c-사용중{background:var(--use-bg);color:var(--use)}.c-필요{background:var(--need-bg);color:var(--need)}
 .c-검토,.c-검토중,.c-개발중{background:var(--rev-bg);color:var(--rev)}.c-불필요,.c-중단,.c-지연{background:var(--drop-bg);color:var(--drop)}
 .c-운영{background:var(--use-bg);color:var(--use)}
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
@@ -79,7 +79,7 @@ ol.steps{margin:0;padding-left:20px}ol.steps li{margin:4px 0}
   <div class="meta" id="meta"></div>
   <nav role="tablist" aria-label="화면 선택">
     <button role="tab" data-tab="sum" aria-selected="true">현황 요약</button>
-    <button role="tab" data-tab="board">사용중 · 필요 · 불필요</button>
+    <button role="tab" data-tab="board">사용중 · 필요 · 대기 · 불필요</button>
     <button role="tab" data-tab="ledger">허브 스킬 관리대장</button>
     <button role="tab" data-tab="usage">사용 순위</button>
     <button role="tab" data-tab="sync">원본 저장소 · 변경 이력</button>
@@ -100,7 +100,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num = n => (n || 0).toLocaleString("ko-KR");
 const chip = (t, cls) => `<span class="chip c-${esc(cls || t)}">${esc(t)}</span>`;
-const CL = ["사용중", "필요", "검토", "불필요"];
+const CL = ["사용중", "필요", "대기", "검토", "불필요"];
 const KIND = {command: "명령", skill: "스킬", hook: "훅", script: "스크립트"};
 
 // 화면 밝기: 보는 사람별 편의 설정이라 브라우저 저장소에 둔다(실패해도 동작)
@@ -140,7 +140,7 @@ if (!D) {
     </div>
     <h2>전체 플러그인 분류 (조직 카탈로그 + 허브)</h2>
     <div class="kpis">
-      ${CL.map((c, i) => `<div class="kpi ${["use","need","rev","drop"][i]}"><div class="l">${c}</div><div class="v">${num(cnt(c))}개</div><div class="s">${["최근 60일 사용","업무에 필요 · 설치 유지","판단 필요","끄기 후보"][i]}</div></div>`).join("")}
+      ${CL.map((c, i) => `<div class="kpi ${["use","need","wait","rev","drop"][i]}"><div class="l">${c}</div><div class="v">${num(cnt(c))}개</div><div class="s">${["최근 60일 사용 · 켜짐","업무에 필요 · 켜짐","꺼 둠 · 필요할 때 켬","판단 필요","꺼 둠"][i]}</div></div>`).join("")}
     </div>
     <p class="note">분류는 실제 사용 기록이 쌓일수록 자동으로 바뀐다. 사용 기록 ${num(D.top_skills.reduce((a, s) => a + s.count, 0))}건 반영. 기준은 관리 방법 탭 참고.</p>`;
 
@@ -155,7 +155,7 @@ if (!D) {
   const drawBoard = () => {
     const q = $("#bq").value.trim().toLowerCase(), sc = $("#bs").value;
     const rows = D.classes.filter(r => (!sc || r.scope === sc) && (!q || (r.plugin + r.reason + r.basis).toLowerCase().includes(q)));
-    $("#cols").innerHTML = CL.map(c => {
+    $("#cols").innerHTML = CL.filter(c => c !== "검토" || rows.some(r => r.class === c)).map(c => {
       const part = rows.filter(r => r.class === c);
       return `<div class="col"><h3><span>${c}</span><span>${num(part.length)}개</span></h3><div class="list">${
         part.map(r => `<div class="card"><b>${esc(r.plugin)}</b><div class="d">${esc(r.reason)}</div><div class="d">${esc(r.basis)}</div>
@@ -230,15 +230,16 @@ if (!D) {
     <div class="panel"><ol class="steps">
       <li>사용중: 최근 60일 안에 1회 이상 쓰인 플러그인</li>
       <li>필요: 업무에 필요하다고 지정했거나, 과거에 쓰였지만 최근 60일에는 안 쓰인 플러그인. 지정 뒤 180일 동안 안 쓰이면 재검토 표시</li>
+      <li>대기: 평소 꺼 두고 필요한 업무가 오면 <code>/kaa-report:skill-on 이름</code>으로 그 PC · 저장소에서만 켜는 플러그인. 켠 기록이 쌓이면 사용중으로 올라가 자동으로 켜진다</li>
       <li>검토: 아직 판단하지 않은 플러그인</li>
       <li>불필요: 업무 관련성이 낮다고 지정한 플러그인. 실제로 쓰이기 시작하면 사용중으로 자동 이동</li>
       <li>카탈로그에 없는데 사용 기록에 나타난 플러그인은 자동으로 목록에 추가</li>
     </ol></div>
     <h2>자동 설치</h2>
     <div class="panel"><ol class="steps">
-      <li>허브 플러그인 중 사용중 · 필요는 켜기, 불필요는 끄기로 .claude/settings.json 템플릿이 자동 생성된다.</li>
+      <li>허브 플러그인과 조직 플러그인(이름@synced) 모두 사용중 · 필요는 켜기, 대기 · 불필요는 끄기로 .claude/settings.json 템플릿이 자동 생성된다.</li>
       <li>각 업무 저장소에 <code>python3 tools/connect_repo.py &lt;저장소 폴더&gt;</code> 로 설정을 넣으면, 그 저장소를 여는 세션이 필요한 플러그인을 자동으로 설치한다.</li>
-      <li>조직 카탈로그 플러그인은 관리자만 켜고 끌 수 있어 <code>dashboard/org-plugin-recommendations.md</code> 권고안으로 전달한다.</li>
+      <li>업무 저장소 설정은 그 저장소 세션에서만 적용된다. 조직 전체 설정은 관리자만 바꿀 수 있어 <code>dashboard/org-plugin-recommendations.md</code> 권고안도 함께 만든다.</li>
     </ol></div>
     <h2>관리 순서</h2>
     <div class="panel"><ol class="steps">

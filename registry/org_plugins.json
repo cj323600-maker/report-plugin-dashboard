@@ -1,14 +1,10 @@
 {
- "_설명": "조직 플러그인 카탈로그 분류 초기값(2026.12.05). 실제 사용 기록이 쌓이면 tools/classify.py 규칙으로 자동 재분류된다. 사람이 판단을 바꾸려면 class와 reason을 고친다.",
+ "_설명": "조직 플러그인 분류(2026.12.05 재분류). 필요 = 켜 둠, 대기 = 꺼 두고 필요할 때 켬(/kaa-report:skill-on), 불필요 = 꺼 둠. 실제 사용 기록이 쌓이면 tools/classify.py 규칙으로 자동 재분류된다(대기 · 불필요라도 쓰이면 사용중 → 자동으로 켜짐). toggle false = 기본 제공이라 켜고 끄지 않음.",
  "seeded": "2026.12.05",
  "plugins": {
-  "Notion": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
-  },
   "adobe-for-creativity": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "엑셀 · PPT · PDF는 기본 스킬(xlsx · pptx · pdf)로 처리"
   },
   "adspirer-ads-agent": {
    "class": "불필요",
@@ -27,12 +23,13 @@
    "reason": "업무 관련성 낮음"
   },
   "airtable": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "anthropic-skills": {
    "class": "필요",
-   "reason": "엑셀 · 워드 · PPT · PDF 보고서 작성(기본 제공)"
+   "reason": "엑셀 · 워드 · PPT · PDF 보고서 작성(기본 제공)",
+   "toggle": false
   },
   "apollo": {
    "class": "불필요",
@@ -59,24 +56,24 @@
    "reason": "업무 관련성 낮음"
   },
   "box": {
-   "class": "필요",
-   "reason": "파일 공유(연결 시)"
+   "class": "대기",
+   "reason": "연결된 파일 저장소 아님(연결 시 켬)"
   },
   "brand-voice": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "문체는 kaa-writing-rules로 관리"
   },
   "brightdata-plugin": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "외부 조사 중복"
   },
   "browser-use": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "로그인이 필요한 웹 화면 확인(기본 점검은 playwright로 충분)"
   },
   "canva": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "홍보용 이미지 · 카드 제작 시"
   },
   "carta-crm": {
    "class": "불필요",
@@ -95,8 +92,8 @@
    "reason": "업무 관련성 낮음"
   },
   "claude-code-setup": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "저장소 자동화(훅 · 설정) 추천이 필요할 때"
   },
   "claude-for-financial-advisors": {
    "class": "불필요",
@@ -111,16 +108,16 @@
    "reason": "업무 관련성 낮음"
   },
   "claude-jira-skill": {
-   "class": "필요",
-   "reason": "과제 관리(사용 시)"
+   "class": "대기",
+   "reason": "Jira 미사용(도입 시 켬)"
   },
   "claude-md-management": {
    "class": "필요",
    "reason": "CLAUDE.md 규칙 관리"
   },
   "claude-memory": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "기억 관리 중복(CLAUDE.md 인계 방식 사용)"
   },
   "claude-opus-4-5-migration": {
    "class": "불필요",
@@ -131,8 +128,8 @@
    "reason": "코드 보안 점검"
   },
   "code-modernization": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "오래된 보고서 스크립트를 크게 정리할 때(과거 22회 사용)"
   },
   "code-review": {
    "class": "필요",
@@ -143,12 +140,12 @@
    "reason": "업무 관련성 낮음"
   },
   "cognee-memory": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "매 프롬프트 내용을 외부 기억 저장소에 저장 · 주입 → 업무 기록은 CLAUDE.md 인계 방식 사용, 보안 확인 전 대기"
   },
   "commercial-legal": {
-   "class": "필요",
-   "reason": "계약 검토 참고(미국 법 기준)"
+   "class": "대기",
+   "reason": "미국 법 기준 계약 검토(참고 필요 시)"
   },
   "commit-commands": {
    "class": "필요",
@@ -179,8 +176,8 @@
    "reason": "업무 관련성 낮음"
   },
   "customer-support": {
-   "class": "필요",
-   "reason": "회원사 문의 응대 초안"
+   "class": "대기",
+   "reason": "회원사 문의 응대 초안이 필요할 때"
   },
   "daloopa": {
    "class": "불필요",
@@ -195,8 +192,8 @@
    "reason": "업무 관련성 낮음"
   },
   "datadog": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "서버 운영 감시 대상 없음"
   },
   "datarobot-agent-skills": {
    "class": "불필요",
@@ -211,8 +208,8 @@
    "reason": "업무 관련성 낮음"
   },
   "design-dev-bridge": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "피그마 연동 전용"
   },
   "design-drift": {
    "class": "불필요",
@@ -223,8 +220,8 @@
    "reason": "업무 관련성 낮음"
   },
   "design-skills": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "필요",
+   "reason": "화면 비평 · 접근성(글자 대비) · 문구(UX writing) 점검"
   },
   "design-steward": {
    "class": "불필요",
@@ -243,28 +240,28 @@
    "reason": "업무 관련성 낮음"
   },
   "desktop-commander": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "PC 작업 폴더를 직접 다룰 때(클라우드 세션에서는 불필요)"
   },
   "dropbox": {
-   "class": "필요",
-   "reason": "파일 공유(연결 시)"
+   "class": "대기",
+   "reason": "연결된 파일 저장소 아님(연결 시 켬)"
   },
   "earnings-reviewer": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "employment-legal": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "미국 노동법 기준"
   },
   "engineering": {
    "class": "필요",
    "reason": "대시보드 스크립트 개발 · 장애 대응"
   },
   "enterprise-search": {
-   "class": "필요",
-   "reason": "사내 자료 검색"
+   "class": "대기",
+   "reason": "사내 자료 연결 후 사용"
   },
   "equibles": {
    "class": "불필요",
@@ -275,20 +272,20 @@
    "reason": "업무 관련성 낮음"
   },
   "exa": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "수출시장 환경모니터 외부 자료 조사(출처 원자료 대조 전제)"
   },
   "fastly-agent-toolkit": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "feature-dev": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "점검 도구 · 빌드 스크립트를 새로 설계할 때"
   },
   "figma": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "디자인 원본을 피그마로 관리하지 않음"
   },
   "finance": {
    "class": "필요",
@@ -299,20 +296,20 @@
    "reason": "업무 관련성 낮음"
   },
   "firecrawl": {
-   "class": "필요",
-   "reason": "공개 웹 시장 자료 수집"
+   "class": "대기",
+   "reason": "공개 웹 자료 수집이 필요할 때(키 필요)"
   },
   "frontdeskchat": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "frontend-design": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "필요",
+   "reason": "대시보드 · 보고서 HTML 디자인 품질"
   },
   "frontier-simplify": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "스크립트 단순화 검토가 필요할 때"
   },
   "ghost-writer": {
    "class": "불필요",
@@ -323,8 +320,8 @@
    "reason": "저장소 작업"
   },
   "gitkraken": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "git 그래프 · 충돌 해결이 복잡할 때(git 명령으로 충분)"
   },
   "hookify": {
    "class": "필요",
@@ -339,8 +336,8 @@
    "reason": "확인 요청 관리"
   },
   "human-resources": {
-   "class": "필요",
-   "reason": "경영지원 인사 업무"
+   "class": "대기",
+   "reason": "경영지원 인사 업무 요청 시"
   },
   "humanize-kit": {
    "class": "불필요",
@@ -374,6 +371,11 @@
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
+  "kaa-report": {
+   "class": "불필요",
+   "reason": "조직에 올라간 이전판(1.0.0). 허브 kaa-report@kaa-tools(1.3.0)로 대체, 명령 중복 방지",
+   "pinned": true
+  },
   "kling-ai": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
@@ -399,8 +401,8 @@
    "reason": "업무 관련성 낮음"
   },
   "legal": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "계약 · 규정 참고 검토(최종 판단은 담당 부서)"
   },
   "legal-builder-hub": {
    "class": "불필요",
@@ -423,16 +425,16 @@
    "reason": "업무 관련성 낮음"
   },
   "lucid": {
-   "class": "필요",
-   "reason": "업무 흐름도 · 구조도"
+   "class": "대기",
+   "reason": "업무 흐름도 작성 요청 시"
   },
   "market-researcher": {
    "class": "필요",
    "reason": "수출시장 · 경쟁 경매장 조사"
   },
   "marketing": {
-   "class": "필요",
-   "reason": "홍보 자료"
+   "class": "대기",
+   "reason": "홍보 자료 요청 시"
   },
   "matematic-humanizer": {
    "class": "불필요",
@@ -447,28 +449,28 @@
    "reason": "업무 관련성 낮음"
   },
   "mcp-server-dev": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "MCP 서버 개발 업무 없음"
   },
   "meshy-3d-agent": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "mindmap": {
-   "class": "필요",
-   "reason": "기획 정리"
+   "class": "대기",
+   "reason": "기획 정리 요청 시"
   },
   "miro": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "model-builder": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "사업계획 엑셀 모델(DCF · 3표) 검토 시"
   },
   "modern-web-guidance": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "필요",
+   "reason": "HTML · CSS 최신 기법(반응형 · 노트북 한 화면 맞춤)"
   },
   "mongodb": {
    "class": "불필요",
@@ -487,16 +489,20 @@
    "reason": "업무 관련성 낮음"
   },
   "nimble": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "외부 조사 중복(exa 대기로 충분)"
+  },
+  "Notion": {
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "nvidia-skills": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "obsidian-notes": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "operations": {
    "class": "필요",
@@ -519,12 +525,12 @@
    "reason": "업무 관련성 낮음"
   },
   "planning-skills": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "새 대시보드 · 보고서 기획 구조를 잡을 때"
   },
   "playground": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "단일 HTML 시안을 빠르게 만들 때"
   },
   "playwright": {
    "class": "필요",
@@ -543,36 +549,36 @@
    "reason": "업무 관련성 낮음"
   },
   "privacy-legal": {
-   "class": "필요",
-   "reason": "개인정보 처리 검토 참고(미국 법 기준)"
+   "class": "대기",
+   "reason": "미국 법 기준 개인정보 검토(참고 필요 시)"
   },
   "private-equity": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "product-legal": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "미국 제품 법무 기준"
   },
   "product-management": {
-   "class": "필요",
-   "reason": "기획서 · 로드맵"
+   "class": "대기",
+   "reason": "기획서 · 로드맵 요청 시"
   },
   "product-tracking-skills": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "접속 기록은 자체 track.js로 운영"
   },
   "productivity": {
    "class": "필요",
    "reason": "할 일 · 업무 기억 관리"
   },
   "project-artifact": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "보고서 · 시안을 공유 페이지로 낼 때"
   },
   "ralph-loop": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "같은 작업 반복 실행이 필요할 때(과거 6회 사용)"
   },
   "regulatory-legal": {
    "class": "불필요",
@@ -587,28 +593,28 @@
    "reason": "업무 관련성 낮음"
   },
   "sales": {
-   "class": "필요",
-   "reason": "경매영업 거래처 · 파이프라인"
+   "class": "대기",
+   "reason": "경매영업 거래처 분석 요청 시"
   },
   "sanity": {
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   },
   "searchfit-seo": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 화면이라 검색 노출 불필요"
   },
   "security-guidance": {
    "class": "필요",
    "reason": "보안 점검"
   },
   "sentry": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "서버 운영 감시 대상 없음"
   },
   "seo-audit": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 화면이라 검색 노출 불필요"
   },
   "server4agent": {
    "class": "불필요",
@@ -619,12 +625,12 @@
    "reason": "새 스킬 개발"
   },
   "skills-updater": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "외부 스킬 갱신 확인(허브 동기화가 기본)"
   },
   "slack-by-salesforce": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "slidely": {
    "class": "불필요",
@@ -639,8 +645,8 @@
    "reason": "업무 관련성 낮음"
   },
   "smartbear": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "API 시험 대상 없음"
   },
   "social-media-skills": {
    "class": "불필요",
@@ -683,8 +689,8 @@
    "reason": "대시보드 화면 품질"
   },
   "ui-ux-behaves": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "필요",
+   "reason": "표 · 탭 · 차트 · 날짜 화면 규칙(보고서 탭 · 표 구조와 직결)"
   },
   "unity": {
    "class": "불필요",
@@ -711,8 +717,8 @@
    "reason": "업무 관련성 낮음"
   },
   "watch-video": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "참고 영상(화면 디자인 참고 등)을 볼 때"
   },
   "website-design": {
    "class": "불필요",
@@ -727,12 +733,12 @@
    "reason": "업무 관련성 낮음"
   },
   "youtube-transcriber": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "대기",
+   "reason": "유튜브 자료 내용 정리가 필요할 때"
   },
   "zapier": {
-   "class": "검토",
-   "reason": "업무 적용 여부 판단 전"
+   "class": "불필요",
+   "reason": "사내 미사용 도구"
   },
   "zizi-skills": {
    "class": "불필요",
@@ -746,5 +752,6 @@
    "class": "불필요",
    "reason": "업무 관련성 낮음"
   }
- }
+ },
+ "reclassified": "2026.12.05"
 }

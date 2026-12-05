@@ -13,7 +13,10 @@
 자동 설치 연결
   - 허브 플러그인 중 사용중 · 필요 → 원본 저장소 설정(templates/source-repo/.claude/settings.json)에서 켜기(true),
     불필요 → 끄기(false). 이 설정을 가진 저장소를 열면 Claude Code가 필요한 플러그인을 자동으로 설치 · 활성화한다.
-  - 조직 카탈로그 플러그인은 관리자 설정에서만 켜고 끌 수 있어, dashboard/org-plugin-recommendations.md 로 권고안만 만든다.
+  - 조직 카탈로그 플러그인(이름@synced)도 같은 설정 파일에서 켜고 끈다(2026.12.05 시험: 프로젝트 설정의
+    "이름@synced": false 로 그 저장소 세션에서 꺼짐 확인). 사용중 · 필요 → 켜기, 대기 · 불필요 → 끄기.
+    대기는 필요할 때 /kaa-report:skill-on 으로 그 PC · 세션에서만 켠다(.claude/settings.local.json).
+    조직 전체 설정은 관리자만 바꿀 수 있어 dashboard/org-plugin-recommendations.md 권고안도 함께 만든다.
 """
 import datetime as dt
 import json
@@ -21,7 +24,9 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KST = dt.timezone(dt.timedelta(hours=9))
-CLASSES = ["사용중", "필요", "검토", "불필요"]
+CLASSES = ["사용중", "필요", "대기", "검토", "불필요"]
+ON = {"사용중", "필요"}
+OFF = {"대기", "불필요"}
 
 
 def load(p, default):
@@ -73,8 +78,12 @@ def classify(hub_plugins, today=None):
     byp = usage_by_plugin(usage)
     rows = []
     for name, seed in org.get("plugins", {}).items():
-        cls, why, stale = decide(seed["class"], byp.get(name), policy, today, seeded)
+        if seed.get("pinned"):  # 고정 지정: 사용 기록과 관계없이 지정값 유지(이름이 겹치는 이전판 등)
+            cls, why, stale = seed["class"], "고정 지정", False
+        else:
+            cls, why, stale = decide(seed["class"], byp.get(name), policy, today, seeded)
         rows.append({"plugin": name, "scope": "조직 카탈로그", "class": cls, "seed": seed["class"],
+                     "toggle": seed.get("toggle", True),
                      "reason": seed.get("reason", ""), "basis": why, "review": stale,
                      "uses": byp.get(name, {}).get("count", 0), "last_used": byp.get(name, {}).get("last_used", "")})
     for name in hub_plugins:
@@ -101,6 +110,9 @@ def write_outputs(rows, hub_marketplace="kaa-tools", hub_repo="cj323600-maker/re
     for r in rows:
         if r["scope"] == "허브(자체 개발)":
             enabled[f"{r['plugin']}@{hub_marketplace}"] = r["class"] != "불필요"
+        elif r.get("toggle", True) and r["class"] in ON | OFF:
+            # 조직 플러그인: 사용중 · 필요 켜기, 대기 · 불필요 끄기 (검토는 건드리지 않음)
+            enabled[f"{r['plugin']}@synced"] = r["class"] in ON
     settings = {"extraKnownMarketplaces": {hub_marketplace: {"source": {"source": "github", "repo": hub_repo}}},
                 "enabledPlugins": dict(sorted(enabled.items()))}
     for p in ("templates/source-repo/.claude/settings.json", ".claude/settings.json"):
@@ -114,7 +126,8 @@ def write_outputs(rows, hub_marketplace="kaa-tools", hub_repo="cj323600-maker/re
     lines = ["# 조직 플러그인 권고안 (관리자용)", "",
              "claude.ai 조직 설정의 플러그인 메뉴에서 아래대로 켜고 끈다. 사용 기록에 따라 자동으로 다시 만들어진다.", ""]
     for cls, title in (("사용중", "켜기 유지 (실제 사용 중)"), ("필요", "켜기 (업무에 필요)"),
-                       ("검토", "판단 필요"), ("불필요", "끄기 후보 (업무 관련성 낮음)")):
+                       ("대기", "평소 끄기 · 필요할 때 켜기"), ("검토", "판단 필요"),
+                       ("불필요", "끄기 (업무 관련성 낮음)")):
         part = [r for r in org if r["class"] == cls]
         lines += [f"## {title} · {len(part)}개", "", "| 플러그인 | 사용 횟수 | 근거 | 비고 |", "|---|---:|---|---|"]
         lines += [f"| {r['plugin']} | {r['uses']:,} | {r['basis']} | {r['reason']}{' · 재검토' if r['review'] else ''} |" for r in part]

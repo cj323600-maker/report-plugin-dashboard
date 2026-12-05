@@ -102,7 +102,7 @@
       "status": "검토중",
       "used_by": [],
       "last_review": "2026.12.05",
-      "memo": ""
+      "memo": "v1.3 켜 둠 · 대기 · 불필요 안내, 대기 자동 켜기 규칙"
     },
     "kaa-report/hook/guard_commit": {
       "owner": "전략기획팀",
@@ -138,6 +138,27 @@
       "used_by": [],
       "last_review": "2026.12.05",
       "memo": "스킬 이름 · 시각 · 저장소 폴더명만 기록"
+    },
+    "kaa-report/command/skill-on": {
+      "owner": "전략기획팀",
+      "status": "검토중",
+      "used_by": [],
+      "last_review": "2026.12.05",
+      "memo": "대기 스킬 켜기(로컬) · 사용 기록"
+    },
+    "kaa-report/command/skill-off": {
+      "owner": "전략기획팀",
+      "status": "검토중",
+      "used_by": [],
+      "last_review": "2026.12.05",
+      "memo": "대기 스킬 끄기(로컬)"
+    },
+    "kaa-report/script/skill_switch": {
+      "owner": "전략기획팀",
+      "status": "검토중",
+      "used_by": [],
+      "last_review": "2026.12.05",
+      "memo": "claude plugin enable/disable --scope local 실행"
     }
   }
 }

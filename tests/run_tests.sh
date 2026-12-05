@@ -31,6 +31,14 @@ hook(){ printf '{"tool_name":"Bash","tool_input":{"command":"%s"},"cwd":"%s"}' "
 git add -f ok.html tools/pii_hash.json; [ "$(hook 'git commit -m x')" = 2 ] && ok "가드: pii_hash 커밋 차단" || ng "가드: pii_hash 커밋"
 git rm -q --cached tools/pii_hash.json; [ "$(hook 'git commit -m x')" = 0 ] && ok "가드: 정상 커밋 통과" || ng "가드: 정상 커밋"
 
+# 3-1) 대기 스킬 켜기 스크립트(가짜 claude 명령으로 시험)
+FB="$T/fakebin"; mkdir -p "$FB"; printf '#!/bin/sh\necho "ok $*"\n' > "$FB/claude"; chmod +x "$FB/claude"
+SW="$P/scripts/skill_switch.py"
+python3 "$SW" on 'x;rm -rf /' >/dev/null 2>&1; [ $? = 2 ] && ok "skill_switch 잘못된 이름 거부" || ng "skill_switch 이름 검사"
+out=$(PATH="$FB:$PATH" KAA_USAGE_LOG="$T/sw.jsonl" python3 "$SW" on frontend-design)
+echo "$out" | grep -q "enable frontend-design@synced --scope local" && ok "skill_switch 로컬 범위로 켜기" || ng "skill_switch 켜기($out)"
+grep -q '"skill": "frontend-design:skill-on"' "$T/sw.jsonl" && ok "skill_switch 사용 기록" || ng "skill_switch 기록"
+
 # 4) 설정 파일 JSON 형식
 for j in "$ROOT/.claude-plugin/marketplace.json" "$P/.claude-plugin/plugin.json" "$P/hooks/hooks.json"; do
   python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$j" && ok "JSON $(basename "$j")" || ng "JSON $(basename "$j")"; done
