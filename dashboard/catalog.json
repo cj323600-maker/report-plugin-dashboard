@@ -3112,6 +3112,12 @@
   "history": [
     {
       "date": "2026.12.05",
+      "hash": "a8e55fd",
+      "author": "Claude",
+      "subject": "사용 순위 실시간 기록 · 버전 자동 올림"
+    },
+    {
+      "date": "2026.12.05",
       "hash": "ea49a6d",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신"
@@ -3159,6 +3165,9 @@
       "subject": "Initial commit"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 46,
+    "failed": 0
+  },
   "registry_orphans": []
 }
