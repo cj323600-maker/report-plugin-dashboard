@@ -2783,7 +2783,7 @@
     }
   ],
   "usage_updated": "2026.12.05 22:26",
-  "generated": "2026.12.08 16:05",
+  "generated": "2026.12.08 16:16",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3314,6 +3314,12 @@
   ],
   "history": [
     {
+      "date": "2026.12.08",
+      "hash": "f6bd024",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
       "date": "2026.12.07",
       "hash": "a2e5f37",
       "author": "kaa-skill-dashboard[bot]",
@@ -3396,12 +3402,6 @@
       "hash": "6f1cfb9",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신"
-    },
-    {
-      "date": "2026.12.05",
-      "hash": "bfe276d",
-      "author": "Claude",
-      "subject": "조직 플러그인 재분류(필요 · 대기 · 불필요)와 업무 저장소 켜기 · 끄기, 대기 스킬 켜기 명령(kaa-report 1.3.0)"
     }
   ],
   "tests": {
