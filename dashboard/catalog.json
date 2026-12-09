@@ -2783,7 +2783,7 @@
     }
   ],
   "usage_updated": "2026.12.05 22:26",
-  "generated": "2026.12.09 14:38",
+  "generated": "2026.12.09 15:09",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3314,6 +3314,12 @@
   ],
   "history": [
     {
+      "date": "2026.12.09",
+      "hash": "9c5552b",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
       "date": "2026.12.08",
       "hash": "5507827",
       "author": "kaa-skill-dashboard[bot]",
@@ -3396,12 +3402,6 @@
       "hash": "ef2adea",
       "author": "Claude",
       "subject": "대시보드 다시 생성"
-    },
-    {
-      "date": "2026.12.05",
-      "hash": "2418d06",
-      "author": "Claude",
-      "subject": "kaa-report 1.4.0: KAA_ClaudeCode판 명령(fix · live · predict, kaa_check 기반 점검)을 허브에 합침"
     }
   ],
   "tests": {
