@@ -2783,7 +2783,7 @@
     }
   ],
   "usage_updated": "2026.12.05 22:26",
-  "generated": "2026.12.10 18:57",
+  "generated": "2026.12.11 19:53",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3315,6 +3315,12 @@
   "history": [
     {
       "date": "2026.12.10",
+      "hash": "9c63623",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.10",
       "hash": "f7a140d",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
@@ -3396,12 +3402,6 @@
       "hash": "c20fb21",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.05",
-      "hash": "a8e55fd",
-      "author": "Claude",
-      "subject": "사용 순위 실시간 기록 · 버전 자동 올림"
     }
   ],
   "tests": {
