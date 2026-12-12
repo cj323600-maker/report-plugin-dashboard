@@ -57,17 +57,19 @@
       }
     },
     "mcp:claude-artifacts": {
-      "count": 1,
+      "count": 6,
       "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
+      "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 1
+        "2026-12": 6
       },
       "repos": {
-        "report-plugin-dashboard": 1
+        "report-plugin-dashboard": 1,
+        "KAA_ClaudeCode": 5
       },
       "daily": {
-        "2026.12.05": 1
+        "2026.12.05": 1,
+        "2026.12.12": 5
       }
     },
     "mcp:claude-code-remote": {
@@ -184,20 +186,6 @@
       }
     },
     "작업도구:build_data": {
-      "count": 3,
-      "first_used": "2026.12.12",
-      "last_used": "2026.12.12",
-      "monthly": {
-        "2026-12": 3
-      },
-      "repos": {
-        "KAA_ClaudeCode": 3
-      },
-      "daily": {
-        "2026.12.12": 3
-      }
-    },
-    "작업도구:build_kb": {
       "count": 4,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
@@ -209,6 +197,34 @@
       },
       "daily": {
         "2026.12.12": 4
+      }
+    },
+    "작업도구:build_kb": {
+      "count": 6,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 6
+      },
+      "repos": {
+        "KAA_ClaudeCode": 6
+      },
+      "daily": {
+        "2026.12.12": 6
+      }
+    },
+    "작업도구:build_private": {
+      "count": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 3
+      },
+      "repos": {
+        "KAA_ClaudeCode": 3
+      },
+      "daily": {
+        "2026.12.12": 3
       }
     },
     "작업도구:cell_audit": {
@@ -369,6 +385,20 @@
         "2026.12.05": 2
       }
     },
+    "작업도구:crop": {
+      "count": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 2
+      },
+      "repos": {
+        "KAA_ClaudeCode": 2
+      },
+      "daily": {
+        "2026.12.12": 2
+      }
+    },
     "작업도구:d": {
       "count": 1,
       "first_used": "2026.12.12",
@@ -397,7 +427,7 @@
         "2026.12.05": 7
       }
     },
-    "작업도구:extract_tables": {
+    "작업도구:extract_all": {
       "count": 2,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
@@ -409,9 +439,37 @@
       },
       "daily": {
         "2026.12.12": 2
+      }
+    },
+    "작업도구:extract_tables": {
+      "count": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 3
+      },
+      "repos": {
+        "KAA_ClaudeCode": 3
+      },
+      "daily": {
+        "2026.12.12": 3
       }
     },
     "작업도구:extract_text": {
+      "count": 4,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 4
+      },
+      "repos": {
+        "KAA_ClaudeCode": 4
+      },
+      "daily": {
+        "2026.12.12": 4
+      }
+    },
+    "작업도구:extract_text2": {
       "count": 3,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
@@ -425,7 +483,21 @@
         "2026.12.12": 3
       }
     },
-    "작업도구:extract_text2": {
+    "작업도구:fb": {
+      "count": 4,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 4
+      },
+      "repos": {
+        "KAA_ClaudeCode": 4
+      },
+      "daily": {
+        "2026.12.12": 4
+      }
+    },
+    "작업도구:fx": {
       "count": 2,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
@@ -437,20 +509,6 @@
       },
       "daily": {
         "2026.12.12": 2
-      }
-    },
-    "작업도구:fb": {
-      "count": 3,
-      "first_used": "2026.12.12",
-      "last_used": "2026.12.12",
-      "monthly": {
-        "2026-12": 3
-      },
-      "repos": {
-        "KAA_ClaudeCode": 3
-      },
-      "daily": {
-        "2026.12.12": 3
       }
     },
     "작업도구:ingest_usage": {
@@ -582,6 +640,20 @@
         "2026.12.05": 1
       }
     },
+    "작업도구:qa": {
+      "count": 5,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 5
+      },
+      "repos": {
+        "KAA_ClaudeCode": 5
+      },
+      "daily": {
+        "2026.12.12": 5
+      }
+    },
     "작업도구:range_param": {
       "count": 1,
       "first_used": "2026.12.05",
@@ -611,17 +683,17 @@
       }
     },
     "작업도구:sh2": {
-      "count": 2,
+      "count": 3,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 2
+        "2026-12": 3
       },
       "repos": {
-        "KAA_ClaudeCode": 2
+        "KAA_ClaudeCode": 3
       },
       "daily": {
-        "2026.12.12": 2
+        "2026.12.12": 3
       }
     },
     "작업도구:shot": {
@@ -775,13 +847,16 @@
     "01c65d65fb59",
     "046ee3a25d4d",
     "06a48aa39465",
+    "072cd7584e9e",
     "074b060d551a",
+    "0958d81431db",
     "0a0105a2dafa",
     "0b36e9819534",
     "0b5f6c1504b7",
     "0be17b3787e2",
     "0be643e63244",
     "0beb86ab24b5",
+    "0c888c151db8",
     "0d42b1de6e71",
     "0d6ddc4bb7ea",
     "0d7bd02e1371",
@@ -812,6 +887,7 @@
     "24e4ab157ae5",
     "24eb06d326d5",
     "25a84b50977f",
+    "25fc2de817b6",
     "27d386873645",
     "27fc5a54cd62",
     "281e4deca637",
@@ -828,23 +904,28 @@
     "31cf3a88c357",
     "31df4dc4bab3",
     "3225447787e8",
+    "3337fda6b887",
     "33ed5766c8d5",
     "34e4fe0299fa",
     "36d1f689c8ee",
     "36fb90809ee7",
     "3703bb204f21",
+    "3790f4c16e9f",
     "379d46d763b2",
     "37adc5ca27a4",
     "3926aa695cfd",
     "3a9a009638bb",
     "3b236c4a6f86",
     "3b50866736b7",
+    "3f473ae3c767",
     "400bf18b062e",
+    "40df00bad473",
     "40ebb2746d44",
     "414820ee2e64",
     "41a413d894ce",
     "42572a1284c2",
     "429a95678852",
+    "433f75ae3ef0",
     "439992eb6ed3",
     "4400071955fb",
     "460334cbb753",
@@ -853,6 +934,7 @@
     "48fc08dc884a",
     "49792a96368f",
     "497cfed6ee26",
+    "4b7f1b0b4cc7",
     "4c17095bb17b",
     "4cc8117f52c6",
     "5030d2f235a8",
@@ -860,6 +942,7 @@
     "51cbde0460f2",
     "52931dd21b3c",
     "52f9ea7570a0",
+    "5371ac760d81",
     "54ad6893adbb",
     "5518da4e4dba",
     "5563ac36ac06",
@@ -867,6 +950,7 @@
     "58c5e5b2c2f7",
     "598a8a2925fe",
     "5a50ca52936b",
+    "5a65ee3df4f0",
     "5a7db1238d47",
     "5a8f6818cd81",
     "5d1acc915973",
@@ -877,6 +961,7 @@
     "657be2c468ee",
     "65c3f857e8e1",
     "66a012157cb3",
+    "6792fb2b9aad",
     "67fa97959b7c",
     "685338b11a0b",
     "69ea3932fda1",
@@ -901,7 +986,9 @@
     "7d07533ae5bd",
     "7d3f2fcea5ff",
     "7d899cf52e7d",
+    "7d8c486ad8d8",
     "7db17e2af3d1",
+    "7f6ee2bac053",
     "816155d2a7c0",
     "81a50c535afe",
     "8211e027d5a6",
@@ -921,6 +1008,7 @@
     "8e6ed314eee0",
     "90ba99cfafa4",
     "90e3d80a13e3",
+    "91cc032c4166",
     "926c50c2e8d8",
     "928d7db087e7",
     "92c609478121",
@@ -948,10 +1036,12 @@
     "a641d19d92ce",
     "a659d43523e3",
     "a76f4f603904",
+    "a7fd069ee738",
     "aa8f4d082eb9",
     "ab9f8c2fb7c4",
     "ac90f88ef9da",
     "ad3b02251eaf",
+    "ad8cabce4a57",
     "ada846ec6365",
     "ae2dc1d10781",
     "ae4729adb6a1",
@@ -960,6 +1050,7 @@
     "b189f1cccaa2",
     "b2e40af07286",
     "b2e9c0360b81",
+    "b35dffd82c32",
     "b3e2608698bf",
     "b43ecc4c1069",
     "b4f85cfd4d27",
@@ -978,6 +1069,7 @@
     "c2407851e33d",
     "c36d132ecf8c",
     "c4aa82ac88d9",
+    "c527e668fc6b",
     "c5a6e0ab23bc",
     "c5d3d1eec0ae",
     "c628cdac3c2a",
@@ -1011,8 +1103,10 @@
     "d90d60273bce",
     "da23626e0ad5",
     "da9d4910f8c6",
+    "dacb0f309917",
     "dbd9027ad8a6",
     "dc48ac3f534e",
+    "dc79b4998221",
     "dd259f7476b7",
     "dd7d85a64e80",
     "de8377cb2dad",
@@ -1024,6 +1118,7 @@
     "e511f89f7925",
     "e572f8ed0daf",
     "e5bae3c8e98d",
+    "e6d455184fe4",
     "e78cd72d34fd",
     "e7b93e60d2bf",
     "e7f45a43dedc",
@@ -1035,10 +1130,14 @@
     "ea6f2fc13add",
     "eb4d27709ca3",
     "eb64e91b4b9d",
+    "eb6a68a7bca4",
+    "ec1a5eba0822",
     "ec350dd34a6e",
     "ee312d235981",
     "ef5706098f5f",
     "f06af16da509",
+    "f0d0de905e55",
+    "f0e97418964f",
     "f22ee3dcd9e4",
     "f252b8614584",
     "f3a4d9b2ac8f",
@@ -1061,5 +1160,5 @@
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.12 15:13"
+  "updated": "2026.12.12 15:30"
 }

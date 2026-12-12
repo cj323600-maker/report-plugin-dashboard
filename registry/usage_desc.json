@@ -90,6 +90,10 @@
    "desc": "포털 홈 채팅 카드용 공개 자료 만들기",
    "자동": true
   },
+  "작업도구:build_private": {
+   "desc": "Claude 봇(비공개 아티팩트) 전용 자료: 공개 data.json + 재무 · 협회 · 27년 목표 표 …",
+   "자동": true
+  },
   "작업도구:cell_audit": {
    "desc": "폰 폭에서 표 칸 글자 넘침 · 화면 밖 표 찾기"
   },
@@ -122,6 +126,10 @@
   },
   "작업도구:describe_usage": {
    "desc": "사용 순위 쓰임 설명 자동 채우기"
+  },
+  "작업도구:extract_all": {
+   "desc": "2026-12-12 사용자 지시(\"깃의 모든 정보를 물어보면 답이 나오게\"): extract_text · e…",
+   "자동": true
   },
   "작업도구:ingest_usage": {
    "desc": "사용 기록을 사용 순위(usage.json)에 합치기"
