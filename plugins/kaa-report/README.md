@@ -8,7 +8,7 @@
 | /kaa-report:start | 날짜 · 규칙 · 인계 기록 · 남은 작업 확인 |
 | /kaa-report:cloud-setup [daily · round · weekly] | 클라우드 세션 준비(저장소 · 도구 · 한국 시각 · 원천 업로드) |
 | /kaa-report:daily [기준일] | 일간보고 생성 · 검증 |
-| /kaa-report:round-update [경매일] | 경매 회차 갱신(추이 · 회원사 분석 · 환경모니터 · 수요공급 분석 테이블) |
+| /kaa-report:round-update [경매일] | 경매 회차 갱신(추이 · 회원사 분석 · 환경모니터 · 매칭 테이블) |
 | /kaa-report:weekly [N월 N주차] | 주간보고 생성과 배포 직전 후처리 |
 | /kaa-report:monthly [N월 마감] | 월간보고 생성과 배포 직전 후처리 |
 | /kaa-report:live [경매일] | KAI 라이브 옥션 재고 선별 화면 갱신 |
@@ -22,6 +22,7 @@
 
 스킬
 - kaa-writing-rules: 보고서 문구 · 숫자 표기 규칙.
+- kaa-nav-patterns: 메뉴 · 화면 배치 형태(확장 레일 · 2단 사이드바 · 아코디언 · 하단 탭 등) 고르는 기준과 참고 구현.
 - kaa-skill-guide: 켜 둔 스킬 · 대기 스킬 안내와 다른 스킬을 kaa 절차에 맞춰 쓰는 방법.
 
 스크립트(표준 라이브러리만): source_check.py(원천 파일 점검, 셀 내용 안 읽음) · text_lint.py(HTML 문구 점검) · skill_switch.py(대기 스킬 켜기 · 끄기).

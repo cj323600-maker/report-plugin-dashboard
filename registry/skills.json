@@ -187,6 +187,15 @@
       ],
       "last_review": "2026.12.05",
       "memo": "KAA_ClaudeCode 판에서 합침(2026.12.05)"
+    },
+    "kaa-report/skill/kaa-nav-patterns": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.12",
+      "memo": "메뉴 · 화면 배치 형태. KAA_ClaudeCode 1.4.6 판에서 합침(2026.12.12)"
     }
   }
 }

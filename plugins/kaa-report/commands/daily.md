@@ -10,4 +10,7 @@ argument-hint: "[기준일 YYYY-MM-DD]"
 4. 일보 폴더에서 실행: `python3 run18/_설정/daily_report.py --work run18 --date <기준일>`
 5. 검증(이상 0이어야 한다): 루트에서 `python3 tools/kaa_check.py 일보=<정식 html>` 한 번으로 숫자 대조(chk_daily · chk_dash) · 회차 빠짐 · 문구 · 폰 표 칸 · 화면 규격 · 노트북 5개 크기를 모두 돌린다. 경매일 판과 경매 전(D-n) 판은 양식이 다르므로 팀 칸을 눌러 패널이 뜨는지도 본다.
 6. 화요일(D-1) 일보는 /kaa-report:predict before 로 낙찰 · 매출이익 예상을 한 번 더 점검한다. 경매 뒤에는 /kaa-report:predict after 로 오차를 보고한다.
+6-1. 국제 동향: 카드 날짜가 그날 받은 최신 지표인지 chk_dash가 자동 검사한다(일보/tools/chk_intl.py). 게시할 때 주보의 공매 · 타 경매장 · 국제 동향 탭도 day_tabs.py → pcfit.py로 다시 옮긴다(일보/CLAUDE.md "국제 동향 매일 갱신 규칙").
 7. 결과를 숫자와 비교 대상 함께 보고하고, 배포는 /kaa-report:deploy 로 진행한다.
+
+통계 제1규칙(2026-12-09): 일보를 만들 때마다 2024년부터 직전 회차까지의 전체 자료로 낙찰대수 · 매출이익을 분석해 표로 함께 보고한다. 순서와 도구는 일보/CLAUDE.md "일간보고 통계 제1규칙"과 "일보를 만들 때마다 하는 통계 분석"을 따른다.
