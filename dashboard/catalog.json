@@ -2370,6 +2370,31 @@
       "desc": "보고서 문구 점검(질문형 제목 · 금지어 · 과장어 · 개인정보 의심 값)"
     },
     {
+      "skill": "mcp:claude-artifacts",
+      "category": "연결 도구",
+      "count": 6,
+      "recent7": 5,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ],
+      "desc": "공유용 페이지(아티팩트) 게시"
+    },
+    {
+      "skill": "작업도구:build_kb",
+      "category": "작업 도구(스크립트)",
+      "count": 6,
+      "recent7": 6,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": "포털 홈 채팅 카드용 공개 자료 만들기"
+    },
+    {
       "skill": "작업도구:shot2",
       "category": "작업 도구(스크립트)",
       "count": 6,
@@ -2395,6 +2420,18 @@
     },
     {
       "skill": "작업도구:chat",
+      "category": "작업 도구(스크립트)",
+      "count": 5,
+      "recent7": 5,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
+      "skill": "작업도구:qa",
       "category": "작업 도구(스크립트)",
       "count": 5,
       "recent7": 5,
@@ -2432,7 +2469,7 @@
       "desc": "수출시장 환경모니터 화면 만들기(시즌성 · 규제 자료)"
     },
     {
-      "skill": "작업도구:build_kb",
+      "skill": "작업도구:build_data",
       "category": "작업 도구(스크립트)",
       "count": 4,
       "recent7": 4,
@@ -2441,7 +2478,7 @@
       "repos": [
         "KAA_ClaudeCode"
       ],
-      "desc": "포털 홈 채팅 카드용 공개 자료 만들기"
+      "desc": "열람 봇 자료 묶음 만들기: python3 build_data.py <작업 폴더> (txt.json · tx…"
     },
     {
       "skill": "작업도구:cell_audit",
@@ -2482,6 +2519,30 @@
       "desc": "수요공급 분석 테이블 자료 대조(저장소 자료끼리)"
     },
     {
+      "skill": "작업도구:extract_text",
+      "category": "작업 도구(스크립트)",
+      "count": 4,
+      "recent7": 4,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
+      "skill": "작업도구:fb",
+      "category": "작업 도구(스크립트)",
+      "count": 4,
+      "recent7": 4,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:vis_floor",
       "category": "작업 도구(스크립트)",
       "count": 4,
@@ -2507,7 +2568,7 @@
       "desc": "사용자 확인 요청(할 일 카드)"
     },
     {
-      "skill": "작업도구:build_data",
+      "skill": "작업도구:build_private",
       "category": "작업 도구(스크립트)",
       "count": 3,
       "recent7": 3,
@@ -2516,7 +2577,7 @@
       "repos": [
         "KAA_ClaudeCode"
       ],
-      "desc": "열람 봇 자료 묶음 만들기: python3 build_data.py <작업 폴더> (txt.json · tx…"
+      "desc": "Claude 봇(비공개 아티팩트) 전용 자료: 공개 data.json + 재무 · 협회 · 27년 목표 표 …"
     },
     {
       "skill": "작업도구:chat3",
@@ -2556,7 +2617,7 @@
       "desc": "수요공급 분석 테이블 전 메뉴 · 팝업 작동 점검"
     },
     {
-      "skill": "작업도구:extract_text",
+      "skill": "작업도구:extract_tables",
       "category": "작업 도구(스크립트)",
       "count": 3,
       "recent7": 3,
@@ -2568,7 +2629,7 @@
       "desc": ""
     },
     {
-      "skill": "작업도구:fb",
+      "skill": "작업도구:extract_text2",
       "category": "작업 도구(스크립트)",
       "count": 3,
       "recent7": 3,
@@ -2590,6 +2651,18 @@
         "report-plugin-dashboard"
       ],
       "desc": "사용 기록을 사용 순위(usage.json)에 합치기"
+    },
+    {
+      "skill": "작업도구:sh2",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
     },
     {
       "skill": "작업도구:auto_version",
@@ -2628,7 +2701,7 @@
       "desc": "업무 저장소를 스킬 허브에 연결(켜기 · 끄기 설정 · 기록 훅)"
     },
     {
-      "skill": "작업도구:extract_tables",
+      "skill": "작업도구:crop",
       "category": "작업 도구(스크립트)",
       "count": 2,
       "recent7": 2,
@@ -2640,7 +2713,7 @@
       "desc": ""
     },
     {
-      "skill": "작업도구:extract_text2",
+      "skill": "작업도구:extract_all",
       "category": "작업 도구(스크립트)",
       "count": 2,
       "recent7": 2,
@@ -2649,10 +2722,10 @@
       "repos": [
         "KAA_ClaudeCode"
       ],
-      "desc": ""
+      "desc": "2026-12-12 사용자 지시(\"깃의 모든 정보를 물어보면 답이 나오게\"): extract_text · e…"
     },
     {
-      "skill": "작업도구:sh2",
+      "skill": "작업도구:fx",
       "category": "작업 도구(스크립트)",
       "count": 2,
       "recent7": 2,
@@ -2698,18 +2771,6 @@
         "KAA_ClaudeCode"
       ],
       "desc": "일간보고 생성 · 검증"
-    },
-    {
-      "skill": "mcp:claude-artifacts",
-      "category": "연결 도구",
-      "count": 1,
-      "recent7": 0,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
-      "repos": [
-        "report-plugin-dashboard"
-      ],
-      "desc": "공유용 페이지(아티팩트) 게시"
     },
     {
       "skill": "model-builder:audit-xls",
@@ -2914,8 +2975,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.12 15:13",
-  "generated": "2026.12.12 15:13",
+  "usage_updated": "2026.12.12 15:30",
+  "generated": "2026.12.12 15:31",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3470,6 +3531,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "425b365",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "5ca3b01",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "4eaee87",
       "author": "Claude",
       "subject": "스킬 사용 기록 자동 반영"
@@ -3543,18 +3616,6 @@
     {
       "date": "2026.12.09",
       "hash": "9c5552b",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.08",
-      "hash": "5507827",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.08",
-      "hash": "f6bd024",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
