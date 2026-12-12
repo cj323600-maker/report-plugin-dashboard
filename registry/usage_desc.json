@@ -82,6 +82,14 @@
   "작업도구:build_catalog": {
    "desc": "스킬 관리 대시보드 · 분류 다시 만들기"
   },
+  "작업도구:build_data": {
+   "desc": "열람 봇 자료 묶음 만들기: python3 build_data.py <작업 폴더> (txt.json · tx…",
+   "자동": true
+  },
+  "작업도구:build_kb": {
+   "desc": "포털 홈 채팅 카드용 공개 자료 만들기",
+   "자동": true
+  },
   "작업도구:cell_audit": {
    "desc": "폰 폭에서 표 칸 글자 넘침 · 화면 밖 표 찾기"
   },
