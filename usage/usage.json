@@ -57,19 +57,19 @@
       }
     },
     "mcp:claude-artifacts": {
-      "count": 7,
+      "count": 9,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 7
+        "2026-12": 9
       },
       "repos": {
         "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 6
+        "KAA_ClaudeCode": 8
       },
       "daily": {
         "2026.12.05": 1,
-        "2026.12.12": 6
+        "2026.12.12": 8
       }
     },
     "mcp:claude-code-remote": {
@@ -554,19 +554,19 @@
       }
     },
     "작업도구:kaa_check": {
-      "count": 17,
+      "count": 18,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 17
+        "2026-12": 18
       },
       "repos": {
         "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 16
+        "KAA_ClaudeCode": 17
       },
       "daily": {
         "2026.12.05": 11,
-        "2026.12.12": 6
+        "2026.12.12": 7
       }
     },
     "작업도구:laptop_check": {
@@ -668,6 +668,20 @@
         "2026.12.12": 5
       }
     },
+    "작업도구:qp": {
+      "count": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 2
+      },
+      "repos": {
+        "KAA_ClaudeCode": 2
+      },
+      "daily": {
+        "2026.12.12": 2
+      }
+    },
     "작업도구:range_param": {
       "count": 1,
       "first_used": "2026.12.05",
@@ -711,20 +725,20 @@
       }
     },
     "작업도구:shot": {
-      "count": 5,
+      "count": 11,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 5
+        "2026-12": 11
       },
       "repos": {
         "report-plugin-dashboard": 1,
         "the-other-dashboard": 1,
-        "KAA_ClaudeCode": 3
+        "KAA_ClaudeCode": 9
       },
       "daily": {
         "2026.12.05": 3,
-        "2026.12.12": 2
+        "2026.12.12": 8
       }
     },
     "작업도구:shot2": {
@@ -858,9 +872,11 @@
   "seen": [
     "0015c7dc721f",
     "0039e53a2bd0",
+    "016054489bbf",
     "01c65d65fb59",
     "01dc58fc28d6",
     "046ee3a25d4d",
+    "0609287d5523",
     "06a48aa39465",
     "072cd7584e9e",
     "074b060d551a",
@@ -890,6 +906,7 @@
     "17b9f3f82326",
     "180cf18aa266",
     "1841ef83d6c9",
+    "187706c9028a",
     "1930e8c859f6",
     "1ab8cc7c216d",
     "1b38ee72c81e",
@@ -899,6 +916,7 @@
     "1fbae2859bec",
     "1ff804e748ba",
     "22a31ac8d907",
+    "22bfa2b9ed7d",
     "24e4ab157ae5",
     "24eb06d326d5",
     "25a84b50977f",
@@ -909,11 +927,13 @@
     "289eac12e3e4",
     "298e4bab0a44",
     "2a0a3a57cd33",
+    "2af5da6feb83",
     "2bf0476b202d",
     "2c20a3ac1ad9",
     "2cb6bd33b328",
     "2d8164a824c8",
     "2e87d6c2df7e",
+    "2efca10ac746",
     "30a6765751d2",
     "30b69346684d",
     "31cf3a88c357",
@@ -951,6 +971,7 @@
     "497cfed6ee26",
     "4b7f1b0b4cc7",
     "4c17095bb17b",
+    "4c6492e9a4b4",
     "4cc8117f52c6",
     "5030d2f235a8",
     "516ed5b1880a",
@@ -990,6 +1011,7 @@
     "7565cd08acc0",
     "75a431ffb690",
     "76a5a50f7140",
+    "76c361146ca6",
     "773771aaac37",
     "77e4ab8886bc",
     "7865ec054b6e",
@@ -1022,6 +1044,7 @@
     "8cfd78c2d1a8",
     "8e3752c8d3c9",
     "8e6ed314eee0",
+    "8e9e4cd977b6",
     "90ba99cfafa4",
     "90e3d80a13e3",
     "91cc032c4166",
@@ -1151,6 +1174,7 @@
     "ec1a5eba0822",
     "ec350dd34a6e",
     "ee312d235981",
+    "eeaf0638962f",
     "ef5706098f5f",
     "f06af16da509",
     "f0d0de905e55",
@@ -1174,9 +1198,10 @@
     "fda0c26056dc",
     "fe4fa90107ce",
     "fef646629d40",
+    "ff2a077ebcdd",
     "ff96e0a3f806",
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.12 16:08"
+  "updated": "2026.12.12 16:23"
 }
