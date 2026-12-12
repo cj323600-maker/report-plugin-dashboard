@@ -57,19 +57,19 @@
       }
     },
     "mcp:claude-artifacts": {
-      "count": 6,
+      "count": 7,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 6
+        "2026-12": 7
       },
       "repos": {
         "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 5
+        "KAA_ClaudeCode": 6
       },
       "daily": {
         "2026.12.05": 1,
-        "2026.12.12": 5
+        "2026.12.12": 6
       }
     },
     "mcp:claude-code-remote": {
@@ -127,6 +127,20 @@
       },
       "daily": {
         "2026.12.05": 2
+      }
+    },
+    "작업도구:bot_kb_hook": {
+      "count": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 2
+      },
+      "repos": {
+        "KAA_ClaudeCode": 2
+      },
+      "daily": {
+        "2026.12.12": 2
       }
     },
     "작업도구:bt_demand": {
@@ -498,17 +512,17 @@
       }
     },
     "작업도구:fx": {
-      "count": 2,
+      "count": 3,
       "first_used": "2026.12.12",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 2
+        "2026-12": 3
       },
       "repos": {
-        "KAA_ClaudeCode": 2
+        "KAA_ClaudeCode": 3
       },
       "daily": {
-        "2026.12.12": 2
+        "2026.12.12": 3
       }
     },
     "작업도구:ingest_usage": {
@@ -845,6 +859,7 @@
     "0015c7dc721f",
     "0039e53a2bd0",
     "01c65d65fb59",
+    "01dc58fc28d6",
     "046ee3a25d4d",
     "06a48aa39465",
     "072cd7584e9e",
@@ -977,6 +992,7 @@
     "76a5a50f7140",
     "773771aaac37",
     "77e4ab8886bc",
+    "7865ec054b6e",
     "786892e0bd3a",
     "79151a2eb60e",
     "791561c30a48",
@@ -1048,6 +1064,7 @@
     "b0253985e6a0",
     "b06b0a4acb08",
     "b189f1cccaa2",
+    "b24724cb3de3",
     "b2e40af07286",
     "b2e9c0360b81",
     "b35dffd82c32",
@@ -1138,6 +1155,7 @@
     "f06af16da509",
     "f0d0de905e55",
     "f0e97418964f",
+    "f1ce4131ca99",
     "f22ee3dcd9e4",
     "f252b8614584",
     "f3a4d9b2ac8f",
@@ -1160,5 +1178,5 @@
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.12 15:30"
+  "updated": "2026.12.12 16:08"
 }
