@@ -2285,8 +2285,8 @@
     {
       "skill": "작업도구:kaa_check",
       "category": "작업 도구(스크립트)",
-      "count": 17,
-      "recent7": 6,
+      "count": 18,
+      "recent7": 7,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "repos": [
@@ -2306,6 +2306,20 @@
         "KAA_ClaudeCode"
       ],
       "desc": "노트북 5개 크기 · 한 화면 점검(넘침 · 글자 잘림)"
+    },
+    {
+      "skill": "작업도구:shot",
+      "category": "작업 도구(스크립트)",
+      "count": 11,
+      "recent7": 8,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard",
+        "the-other-dashboard"
+      ],
+      "desc": "월보 화면 캡처(PC · 폰) 확인용"
     },
     {
       "skill": "작업도구:vis_audit",
@@ -2332,6 +2346,19 @@
       "desc": "스킬 관리 대시보드 · 분류 다시 만들기"
     },
     {
+      "skill": "mcp:claude-artifacts",
+      "category": "연결 도구",
+      "count": 9,
+      "recent7": 8,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ],
+      "desc": "공유용 페이지(아티팩트) 게시"
+    },
+    {
       "skill": "작업도구:layout_check",
       "category": "작업 도구(스크립트)",
       "count": 8,
@@ -2343,19 +2370,6 @@
         "report-plugin-dashboard"
       ],
       "desc": "화면 규격 점검(6개 폭 · 탭별 넘침 · 금지 표현)"
-    },
-    {
-      "skill": "mcp:claude-artifacts",
-      "category": "연결 도구",
-      "count": 7,
-      "recent7": 6,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.12",
-      "repos": [
-        "KAA_ClaudeCode",
-        "report-plugin-dashboard"
-      ],
-      "desc": "공유용 페이지(아티팩트) 게시"
     },
     {
       "skill": "작업도구:data_sync",
@@ -2441,20 +2455,6 @@
         "KAA_ClaudeCode"
       ],
       "desc": ""
-    },
-    {
-      "skill": "작업도구:shot",
-      "category": "작업 도구(스크립트)",
-      "count": 5,
-      "recent7": 2,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.12",
-      "repos": [
-        "KAA_ClaudeCode",
-        "report-plugin-dashboard",
-        "the-other-dashboard"
-      ],
-      "desc": "월보 화면 캡처(PC · 폰) 확인용"
     },
     {
       "skill": "작업도구:build",
@@ -2749,6 +2749,18 @@
       "desc": "2026-12-12 사용자 지시(\"깃의 모든 정보를 물어보면 답이 나오게\"): extract_text · e…"
     },
     {
+      "skill": "작업도구:qp",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:source_check",
       "category": "작업 도구(스크립트)",
       "count": 2,
@@ -2987,8 +2999,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.12 16:08",
-  "generated": "2026.12.12 16:08",
+  "usage_updated": "2026.12.12 16:23",
+  "generated": "2026.12.12 16:23",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3543,6 +3555,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "3053146",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "cd48662",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "33f138c",
       "author": "Claude",
       "subject": "스킬 사용 기록 자동 반영"
@@ -3616,18 +3640,6 @@
     {
       "date": "2026.12.11",
       "hash": "5025a02",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.10",
-      "hash": "9c63623",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.10",
-      "hash": "f7a140d",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
