@@ -2285,8 +2285,8 @@
     {
       "skill": "작업도구:kaa_check",
       "category": "작업 도구(스크립트)",
-      "count": 13,
-      "recent7": 2,
+      "count": 14,
+      "recent7": 3,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "repos": [
@@ -2394,6 +2394,18 @@
       "desc": "구글 드라이브 파일 찾기 · 읽기"
     },
     {
+      "skill": "작업도구:chat",
+      "category": "작업 도구(스크립트)",
+      "count": 5,
+      "recent7": 5,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:shot",
       "category": "작업 도구(스크립트)",
       "count": 5,
@@ -2418,6 +2430,18 @@
         "KAA_ClaudeCode"
       ],
       "desc": "수출시장 환경모니터 화면 만들기(시즌성 · 규제 자료)"
+    },
+    {
+      "skill": "작업도구:build_kb",
+      "category": "작업 도구(스크립트)",
+      "count": 4,
+      "recent7": 4,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": "포털 홈 채팅 카드용 공개 자료 만들기"
     },
     {
       "skill": "작업도구:cell_audit",
@@ -2470,6 +2494,30 @@
       "desc": "사용자 확인 요청(할 일 카드)"
     },
     {
+      "skill": "작업도구:build_data",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": "열람 봇 자료 묶음 만들기: python3 build_data.py <작업 폴더> (txt.json · tx…"
+    },
+    {
+      "skill": "작업도구:chat3",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:chk_daily",
       "category": "작업 도구(스크립트)",
       "count": 3,
@@ -2506,6 +2554,18 @@
         "KAA_ClaudeCode"
       ],
       "desc": "수요공급 분석 테이블 전 메뉴 · 팝업 작동 점검"
+    },
+    {
+      "skill": "작업도구:extract_text",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
     },
     {
       "skill": "작업도구:ingest_usage",
@@ -2554,6 +2614,30 @@
         "report-plugin-dashboard"
       ],
       "desc": "업무 저장소를 스킬 허브에 연결(켜기 · 끄기 설정 · 기록 훅)"
+    },
+    {
+      "skill": "작업도구:extract_tables",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
+      "skill": "작업도구:extract_text2",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
     },
     {
       "skill": "작업도구:source_check",
@@ -2782,8 +2866,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.12 14:49",
-  "generated": "2026.12.12 14:50",
+  "usage_updated": "2026.12.12 15:00",
+  "generated": "2026.12.12 15:01",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3338,6 +3422,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "486e1fb",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "185b562",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "521dde9",
       "author": "Claude",
       "subject": "스킬 사용 기록 자동 반영"
@@ -3411,18 +3507,6 @@
     {
       "date": "2026.12.07",
       "hash": "586f964",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.06",
-      "hash": "7a4e63e",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.06",
-      "hash": "812e554",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
