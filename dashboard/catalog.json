@@ -2345,6 +2345,19 @@
       "desc": "화면 규격 점검(6개 폭 · 탭별 넘침 · 금지 표현)"
     },
     {
+      "skill": "mcp:claude-artifacts",
+      "category": "연결 도구",
+      "count": 7,
+      "recent7": 6,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ],
+      "desc": "공유용 페이지(아티팩트) 게시"
+    },
+    {
       "skill": "작업도구:data_sync",
       "category": "작업 도구(스크립트)",
       "count": 7,
@@ -2368,19 +2381,6 @@
         "report-plugin-dashboard"
       ],
       "desc": "보고서 문구 점검(질문형 제목 · 금지어 · 과장어 · 개인정보 의심 값)"
-    },
-    {
-      "skill": "mcp:claude-artifacts",
-      "category": "연결 도구",
-      "count": 6,
-      "recent7": 5,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.12",
-      "repos": [
-        "KAA_ClaudeCode",
-        "report-plugin-dashboard"
-      ],
-      "desc": "공유용 페이지(아티팩트) 게시"
     },
     {
       "skill": "작업도구:build_kb",
@@ -2641,6 +2641,18 @@
       "desc": ""
     },
     {
+      "skill": "작업도구:fx",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:ingest_usage",
       "category": "작업 도구(스크립트)",
       "count": 3,
@@ -2675,6 +2687,18 @@
         "report-plugin-dashboard"
       ],
       "desc": "내용이 바뀐 플러그인 버전 자동 올림"
+    },
+    {
+      "skill": "작업도구:bot_kb_hook",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": "2026-12-12 사용자 지시: 일보(주보 · 월보 포함)를 게시(git push)하면 KAA Bot 자료…"
     },
     {
       "skill": "작업도구:chk_local",
@@ -2723,18 +2747,6 @@
         "KAA_ClaudeCode"
       ],
       "desc": "2026-12-12 사용자 지시(\"깃의 모든 정보를 물어보면 답이 나오게\"): extract_text · e…"
-    },
-    {
-      "skill": "작업도구:fx",
-      "category": "작업 도구(스크립트)",
-      "count": 2,
-      "recent7": 2,
-      "first_used": "2026.12.12",
-      "last_used": "2026.12.12",
-      "repos": [
-        "KAA_ClaudeCode"
-      ],
-      "desc": ""
     },
     {
       "skill": "작업도구:source_check",
@@ -2975,8 +2987,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.12 15:30",
-  "generated": "2026.12.12 15:31",
+  "usage_updated": "2026.12.12 16:08",
+  "generated": "2026.12.12 16:08",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3531,6 +3543,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "33f138c",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "93c29b4",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "425b365",
       "author": "Claude",
       "subject": "스킬 사용 기록 자동 반영"
@@ -3604,18 +3628,6 @@
     {
       "date": "2026.12.10",
       "hash": "f7a140d",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.09",
-      "hash": "13e5eff",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.09",
-      "hash": "9c5552b",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
