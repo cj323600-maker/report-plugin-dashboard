@@ -2260,10 +2260,10 @@
     {
       "skill": "mcp:claude-code-remote",
       "category": "연결 도구",
-      "count": 48,
-      "recent7": 0,
+      "count": 81,
+      "recent7": 33,
       "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
+      "last_used": "2026.12.12",
       "repos": [
         "KAA_ClaudeCode",
         "report-plugin-dashboard"
@@ -2283,6 +2283,19 @@
       "desc": "구글 시트 읽기 · 쓰기(주보 재무 확정값 등)"
     },
     {
+      "skill": "작업도구:kaa_check",
+      "category": "작업 도구(스크립트)",
+      "count": 13,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ],
+      "desc": "배포 전 한 번에 점검(문구 · 숫자 대조 · 회차 빠짐 · 화면 규격 · 노트북)"
+    },
+    {
       "skill": "작업도구:laptop_check",
       "category": "작업 도구(스크립트)",
       "count": 12,
@@ -2293,19 +2306,6 @@
         "KAA_ClaudeCode"
       ],
       "desc": "노트북 5개 크기 · 한 화면 점검(넘침 · 글자 잘림)"
-    },
-    {
-      "skill": "작업도구:kaa_check",
-      "category": "작업 도구(스크립트)",
-      "count": 11,
-      "recent7": 0,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
-      "repos": [
-        "KAA_ClaudeCode",
-        "report-plugin-dashboard"
-      ],
-      "desc": "배포 전 한 번에 점검(문구 · 숫자 대조 · 회차 빠짐 · 화면 규격 · 노트북)"
     },
     {
       "skill": "작업도구:vis_audit",
@@ -2392,6 +2392,20 @@
         "KAA_ClaudeCode"
       ],
       "desc": "구글 드라이브 파일 찾기 · 읽기"
+    },
+    {
+      "skill": "작업도구:shot",
+      "category": "작업 도구(스크립트)",
+      "count": 5,
+      "recent7": 2,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard",
+        "the-other-dashboard"
+      ],
+      "desc": "월보 화면 캡처(PC · 폰) 확인용"
     },
     {
       "skill": "작업도구:build",
@@ -2504,20 +2518,6 @@
         "report-plugin-dashboard"
       ],
       "desc": "사용 기록을 사용 순위(usage.json)에 합치기"
-    },
-    {
-      "skill": "작업도구:shot",
-      "category": "작업 도구(스크립트)",
-      "count": 3,
-      "recent7": 0,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
-      "repos": [
-        "report-plugin-dashboard",
-        "the-other-dashboard",
-        "KAA_ClaudeCode"
-      ],
-      "desc": "월보 화면 캡처(PC · 폰) 확인용"
     },
     {
       "skill": "작업도구:auto_version",
@@ -2782,8 +2782,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.05 22:26",
-  "generated": "2026.12.12 13:29",
+  "usage_updated": "2026.12.12 14:49",
+  "generated": "2026.12.12 14:50",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3338,6 +3338,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "521dde9",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "c8dc8f8",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "e8e0c96",
       "author": "Claude",
       "subject": "kaa-report 1.4.6: KAA_ClaudeCode 판으로 맞춤(국제 동향 매일 갱신 · 매칭테이블 이름 · kaa-nav-patterns 스킬)"
@@ -3413,18 +3425,6 @@
       "hash": "812e554",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.05",
-      "hash": "91c6718",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.05",
-      "hash": "9b632a8",
-      "author": "Claude",
-      "subject": "큰 세션 전체 사용 기록 반영(누적 218건 · 43종), 쓰임 설명 보강"
     }
   ],
   "tests": {
