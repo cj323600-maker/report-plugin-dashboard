@@ -284,18 +284,19 @@
       }
     },
     "작업도구:chk_dash": {
-      "count": 3,
+      "count": 4,
       "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
+      "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 3
+        "2026-12": 4
       },
       "repos": {
         "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 2
+        "KAA_ClaudeCode": 3
       },
       "daily": {
-        "2026.12.05": 3
+        "2026.12.05": 3,
+        "2026.12.12": 1
       }
     },
     "작업도구:chk_exp": {
@@ -368,6 +369,20 @@
         "2026.12.05": 2
       }
     },
+    "작업도구:d": {
+      "count": 1,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.12": 1
+      }
+    },
     "작업도구:data_sync": {
       "count": 7,
       "first_used": "2026.12.05",
@@ -424,6 +439,20 @@
         "2026.12.12": 2
       }
     },
+    "작업도구:fb": {
+      "count": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 3
+      },
+      "repos": {
+        "KAA_ClaudeCode": 3
+      },
+      "daily": {
+        "2026.12.12": 3
+      }
+    },
     "작업도구:ingest_usage": {
       "count": 3,
       "first_used": "2026.12.05",
@@ -453,19 +482,19 @@
       }
     },
     "작업도구:kaa_check": {
-      "count": 14,
+      "count": 17,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "monthly": {
-        "2026-12": 14
+        "2026-12": 17
       },
       "repos": {
         "report-plugin-dashboard": 1,
-        "KAA_ClaudeCode": 13
+        "KAA_ClaudeCode": 16
       },
       "daily": {
         "2026.12.05": 11,
-        "2026.12.12": 3
+        "2026.12.12": 6
       }
     },
     "작업도구:laptop_check": {
@@ -565,6 +594,34 @@
       },
       "daily": {
         "2026.12.05": 1
+      }
+    },
+    "작업도구:sh": {
+      "count": 1,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.12": 1
+      }
+    },
+    "작업도구:sh2": {
+      "count": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "monthly": {
+        "2026-12": 2
+      },
+      "repos": {
+        "KAA_ClaudeCode": 2
+      },
+      "daily": {
+        "2026.12.12": 2
       }
     },
     "작업도구:shot": {
@@ -714,6 +771,7 @@
   },
   "seen": [
     "0015c7dc721f",
+    "0039e53a2bd0",
     "01c65d65fb59",
     "046ee3a25d4d",
     "06a48aa39465",
@@ -764,6 +822,7 @@
     "2c20a3ac1ad9",
     "2cb6bd33b328",
     "2d8164a824c8",
+    "2e87d6c2df7e",
     "30a6765751d2",
     "30b69346684d",
     "31cf3a88c357",
@@ -820,6 +879,7 @@
     "66a012157cb3",
     "67fa97959b7c",
     "685338b11a0b",
+    "69ea3932fda1",
     "6b5f1bad82ed",
     "6dcc380b424d",
     "6fd9a3074a8d",
@@ -831,6 +891,7 @@
     "75a431ffb690",
     "76a5a50f7140",
     "773771aaac37",
+    "77e4ab8886bc",
     "786892e0bd3a",
     "79151a2eb60e",
     "791561c30a48",
@@ -870,6 +931,7 @@
     "975ac0fd51c1",
     "9ad7faa938be",
     "9bb3569b43ab",
+    "9bba971e7205",
     "9bcd39a99526",
     "9c77d7b92b7e",
     "9cbd1e4ea06f",
@@ -878,6 +940,7 @@
     "9e91368b65eb",
     "9ed66845b9a7",
     "9f67342de1bb",
+    "a24f73cca109",
     "a253af91948a",
     "a38ec3b27f96",
     "a3cdf2bc1c1a",
@@ -902,6 +965,7 @@
     "b4f85cfd4d27",
     "b5d6e6fa22bc",
     "b630b767412e",
+    "b8c51f67cb98",
     "b9b45670e627",
     "ba27e4701b0d",
     "ba63a0407328",
@@ -911,6 +975,7 @@
     "c163eab478fb",
     "c1cf96cbe783",
     "c1efbe301ea4",
+    "c2407851e33d",
     "c36d132ecf8c",
     "c4aa82ac88d9",
     "c5a6e0ab23bc",
@@ -966,8 +1031,10 @@
     "e80af40d4e4c",
     "e84c5d387fbc",
     "e9384474a305",
+    "e99b9f7ca90d",
     "ea6f2fc13add",
     "eb4d27709ca3",
+    "eb64e91b4b9d",
     "ec350dd34a6e",
     "ee312d235981",
     "ef5706098f5f",
@@ -984,6 +1051,7 @@
     "f88423d3f4cd",
     "f96ae2c0b7db",
     "fb05a3f96bc9",
+    "fb66d6ce38fd",
     "fcf50d0f3015",
     "fd20cbf5062e",
     "fda0c26056dc",
@@ -993,5 +1061,5 @@
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.12 15:00"
+  "updated": "2026.12.12 15:13"
 }
