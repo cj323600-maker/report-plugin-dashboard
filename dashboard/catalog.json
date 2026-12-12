@@ -2285,8 +2285,8 @@
     {
       "skill": "작업도구:kaa_check",
       "category": "작업 도구(스크립트)",
-      "count": 14,
-      "recent7": 3,
+      "count": 17,
+      "recent7": 6,
       "first_used": "2026.12.05",
       "last_used": "2026.12.12",
       "repos": [
@@ -2457,6 +2457,19 @@
       "desc": "폰 폭에서 표 칸 글자 넘침 · 화면 밖 표 찾기"
     },
     {
+      "skill": "작업도구:chk_dash",
+      "category": "작업 도구(스크립트)",
+      "count": 4,
+      "recent7": 1,
+      "first_used": "2026.12.05",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode",
+        "report-plugin-dashboard"
+      ],
+      "desc": "일보 상단 카드 · 팀 칸 · 월 누적 숫자 대조"
+    },
+    {
       "skill": "작업도구:chk_mt_data",
       "category": "작업 도구(스크립트)",
       "count": 4,
@@ -2531,19 +2544,6 @@
       "desc": "일보 팀별 성적표 숫자 합계 · 달성률 대조"
     },
     {
-      "skill": "작업도구:chk_dash",
-      "category": "작업 도구(스크립트)",
-      "count": 3,
-      "recent7": 0,
-      "first_used": "2026.12.05",
-      "last_used": "2026.12.05",
-      "repos": [
-        "KAA_ClaudeCode",
-        "report-plugin-dashboard"
-      ],
-      "desc": "일보 상단 카드 · 팀 칸 · 월 누적 숫자 대조"
-    },
-    {
       "skill": "작업도구:chk_mt_full",
       "category": "작업 도구(스크립트)",
       "count": 3,
@@ -2557,6 +2557,18 @@
     },
     {
       "skill": "작업도구:extract_text",
+      "category": "작업 도구(스크립트)",
+      "count": 3,
+      "recent7": 3,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
+      "skill": "작업도구:fb",
       "category": "작업 도구(스크립트)",
       "count": 3,
       "recent7": 3,
@@ -2629,6 +2641,18 @@
     },
     {
       "skill": "작업도구:extract_text2",
+      "category": "작업 도구(스크립트)",
+      "count": 2,
+      "recent7": 2,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
+      "skill": "작업도구:sh2",
       "category": "작업 도구(스크립트)",
       "count": 2,
       "recent7": 2,
@@ -2746,6 +2770,18 @@
       "desc": "회원사 분석 국가 · 회원사 표 숫자 대조"
     },
     {
+      "skill": "작업도구:d",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:inv_patch",
       "category": "작업 도구(스크립트)",
       "count": 1,
@@ -2818,6 +2854,18 @@
       "desc": "일보 예상 범위(±%) 계수 계산"
     },
     {
+      "skill": "작업도구:sh",
+      "category": "작업 도구(스크립트)",
+      "count": 1,
+      "recent7": 1,
+      "first_used": "2026.12.12",
+      "last_used": "2026.12.12",
+      "repos": [
+        "KAA_ClaudeCode"
+      ],
+      "desc": ""
+    },
+    {
       "skill": "작업도구:skill_switch",
       "category": "작업 도구(스크립트)",
       "count": 1,
@@ -2866,8 +2914,8 @@
       "desc": "월보 숫자를 원천에서 다시 계산해 대조"
     }
   ],
-  "usage_updated": "2026.12.12 15:00",
-  "generated": "2026.12.12 15:01",
+  "usage_updated": "2026.12.12 15:13",
+  "generated": "2026.12.12 15:13",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -3422,6 +3470,18 @@
   "history": [
     {
       "date": "2026.12.12",
+      "hash": "4eaee87",
+      "author": "Claude",
+      "subject": "스킬 사용 기록 자동 반영"
+    },
+    {
+      "date": "2026.12.12",
+      "hash": "3997f2c",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.12",
       "hash": "486e1fb",
       "author": "Claude",
       "subject": "스킬 사용 기록 자동 반영"
@@ -3495,18 +3555,6 @@
     {
       "date": "2026.12.08",
       "hash": "f6bd024",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.07",
-      "hash": "a2e5f37",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.07",
-      "hash": "586f964",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
