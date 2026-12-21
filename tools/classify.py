@@ -5,7 +5,7 @@
 
 규칙 (registry/policy.json 숫자 사용)
   1. 최근 used_window_days(60일) 안에 used_min_count(1회) 이상 쓰였으면 → 사용중
-  2. 예전에 쓰였지만 최근에는 안 쓰였으면 → 필요 (다시 쓸 가능성)
+  2. 예전에 쓰였지만 최근에는 안 쓰였으면 → past_use_class(2026.12.21부터 대기 = 꺼짐, 쓰면 다시 사용중)
   3. 쓰인 적 없으면 관리대장 · 카탈로그 지정값(필요 · 불필요 · 검토)을 따른다
   4. 필요로 지정했는데 stale_need_days(180일) 동안 안 쓰였으면 → 필요 유지 + '재검토' 표시
   5. 허브 플러그인(우리가 만든 것)은 불필요로 바뀌어도 자동 삭제하지 않고 '정리 후보'로만 표시
@@ -73,7 +73,7 @@ def decide(seed_class, use, policy, today, seeded):
         recent = (today - d(use["last_used"])).days <= win
         if recent and use["count"] >= policy.get("used_min_count", 1):
             return "사용중", f"최근 {win}일 안에 사용(누적 {use['count']}회, 마지막 {use['last_used']})", False
-        return "필요", f"과거 사용 이력 있음(마지막 {use['last_used']})", False
+        return policy.get("past_use_class", "필요"), f"과거 사용 이력 있음(마지막 {use['last_used']}, 최근 {win}일 미사용)", False
     cls = seed_class if seed_class in CLASSES else "검토"
     stale = False
     if cls == "필요" and seeded and (today - d(seeded)).days >= policy.get("stale_need_days", 180):
@@ -138,7 +138,10 @@ def write_outputs(rows, hub_marketplace="kaa-tools", hub_repo="cj323600-maker/re
                 "enabledPlugins": dict(sorted(enabled.items())),
                 # 사용 기록 훅: 답을 마칠 때마다 스킬 · 작업 도구 이름만 기록 → 사용 순위 실시간 반영
                 "hooks": {"Stop": [{"hooks": [{"type": "command", "timeout": 20,
-                                               "command": 'python3 "$CLAUDE_PROJECT_DIR/.claude/hooks/kaa_usage.py"'}]}]}}
+                                               "command": 'python3 "$CLAUDE_PROJECT_DIR/.claude/hooks/kaa_usage.py"'}]}],
+                          # 플러그인 자동 끄기: 쓸 때 켠 플러그인을 7일 미사용이면 다시 끔(tools/plugin_auto.py)
+                          "SessionStart": [{"hooks": [{"type": "command", "timeout": 30,
+                                                       "command": 'python3 "$CLAUDE_PROJECT_DIR/tools/plugin_auto.py" sweep'}]}]}}
     hook_src = os.path.join(ROOT, "templates", "source-repo", ".claude", "hooks", "kaa_usage.py")
     if os.path.exists(hook_src):  # 허브 자신도 같은 훅으로 기록
         os.makedirs(os.path.join(ROOT, ".claude", "hooks"), exist_ok=True)
