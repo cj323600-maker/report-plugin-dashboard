@@ -9,3 +9,4 @@
 - dashboard/index.html · catalog.json · org-plugin-recommendations.md는 생성물이다. 손으로 고치지 말고 template.html과 tools/를 고친 뒤 `python3 tools/build_catalog.py`로 다시 만든다.
 - 원천 엑셀 · CSV · pii_hash.json · 실적 숫자 · 회원사 정보 · 개인정보 · 토큰은 저장소에 넣지 않는다.
 - 업무 절차의 원본은 KAA_ClaudeCode CLAUDE.md다. 충돌하면 그쪽을 따른다.
+- 플러그인은 실제로 쓰는 것만 켠다(2026.12.21 사용자 지시): 필요 = context-handoff · human-in-the-loop(+ 기본 제공 anthropic-skills)와 허브 kaa-report. 나머지는 대기 · 불필요로 꺼 둔다. 쓰이면 사용중으로 켜지고, 최근 7일(policy.json used_window_days) 동안 안 쓰면 대기(past_use_class)로 돌아가 꺼진다. 업무 저장소에는 connect_repo.py가 tools/plugin_auto.py와 SessionStart 훅(sweep)을 넣어, 세션에서 쓸 때 켠 플러그인도 7일 미사용이면 다시 끈다.
