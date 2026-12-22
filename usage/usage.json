@@ -42,6 +42,20 @@
         "2026.12.05": 1
       }
     },
+    "kaa-report:handoff": {
+      "count": 1,
+      "first_used": "2026.12.22",
+      "last_used": "2026.12.22",
+      "monthly": {
+        "2026-12": 1
+      },
+      "repos": {
+        "KAA_ClaudeCode": 1
+      },
+      "daily": {
+        "2026.12.22": 1
+      }
+    },
     "mcp:Google_Drive": {
       "count": 5,
       "first_used": "2026.12.05",
@@ -1260,6 +1274,7 @@
     "7075541e8039",
     "70d7bf0cc98d",
     "714e93cc2ca0",
+    "72d8102cd7c6",
     "744dee010cb8",
     "74b9e84a8646",
     "7565cd08acc0",
@@ -1485,5 +1500,5 @@
     "ffe3206a1085"
   ],
   "_설명": "스킬 사용 집계(tools/ingest_usage.py가 갱신). 개인 식별 정보 없음.",
-  "updated": "2026.12.12 17:44"
+  "updated": "2026.12.22 13:05"
 }
