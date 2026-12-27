@@ -21,13 +21,25 @@ python3 -I "$P/scripts/text_lint.py" "$T/bad.html" | grep -q '1234-5678' && ng "
 # 2) 원천 점검: 공매 전체 데이터 빠짐 → 종료 코드 1, 날짜차 표시
 mkdir "$T/new"; for f in 출품관리_20261205 매입관리_20261205 매출관리_20261204; do echo x > "$T/new/$f.xlsx"; done
 out=$(python3 -I "$P/scripts/source_check.py" "$T/new" --date 2026-12-05); rc=$?
-[ $rc = 1 ] && echo "$out" | grep -q '날짜차' && ok "원천 점검 빠짐 · 날짜차 검출" || ng "원천 점검"
+[ $rc = 1 ] && echo "$out" | grep -q '이전날짜' && ok "원천 점검 빠짐 · 이전날짜 검출" || ng "원천 점검"
+
+# 2-1) ERP 파일 이름(YYMMDDHHMMSS)의 날짜: 전날 파일은 3, 당일은 0, 1월 파일(270120…)과 --round
+mkdir "$T/erp"; for f in 출품관리 매입관리 매출관리 "공매 전체 데이터"; do echo x > "$T/erp/${f}_261228181500.xlsx"; done; echo x > "$T/erp/경매 전체 데이터_270120181500.xlsx"
+SC="$P/scripts/source_check.py"
+python3 -I "$SC" "$T/erp" --date 2026-12-28 >/dev/null; [ $? = 0 ] && ok "원천 점검 당일 파일 통과" || ng "원천 점검 당일 파일"
+python3 -I "$SC" "$T/erp" --date 2026-12-29 >/dev/null; [ $? = 3 ] && ok "원천 점검 전날 파일 검출" || ng "원천 점검 전날 파일"
+out=$(python3 -I "$SC" "$T/erp" --date 2027-01-20 --round); rc=$?
+[ $rc = 0 ] && echo "$out" | grep -q '2027-01-20 18:15' && ! echo "$out" | grep -q '출품관리' && ok "원천 점검 --round는 경매 전체 데이터만" || ng "원천 점검 --round"
 
 # 3) 커밋 가드
 mkdir "$T/repo" && cd "$T/repo" && git init -q && mkdir -p 일보/run18/new tools && echo a > 일보/run18/new/a.xlsx && echo b > tools/pii_hash.json && echo c > ok.html
 hook(){ printf '{"tool_name":"Bash","tool_input":{"command":"%s"},"cwd":"%s"}' "$1" "$T/repo" | python3 -I "$P/hooks/guard_commit.py" 2>/dev/null; echo $?; }
 [ "$(hook 'git add 일보/run18/new/a.xlsx')" = 2 ] && ok "가드: 원천 엑셀 add 차단" || ng "가드: 원천 엑셀 add"
-[ "$(hook "git add -A . :!일보/run18/new")" = 0 ] && ok "가드: 제외 지정 add 통과" || ng "가드: 제외 지정 add"
+[ "$(hook "git add -A . :!일보/run18/new :!tools/pii_hash.json")" = 0 ] && ok "가드: 제외 지정 add 통과" || ng "가드: 제외 지정 add"
+[ "$(hook 'git add -A . && git commit -qm x && git push')" = 2 ] && ok "가드: 한 줄 add · commit 차단" || ng "가드: 한 줄 add · commit"
+[ "$(hook "cd /tmp; git -C $T/repo add -A")" = 2 ] && ok "가드: 다른 폴더 지정 차단" || ng "가드: 다른 폴더 지정"
+[ "$(hook 'grep -rn \"git add\" 일보/run18/new/a.xlsx')" = 0 ] && ok "가드: 읽기 명령 통과" || ng "가드: 읽기 명령"
+mkdir -p 일보/run18/_설정 && echo t > 일보/run18/_설정/목표.xlsx; [ "$(hook 'git add 일보/run18/_설정/목표.xlsx')" = 0 ] && ok "가드: 목표 설정 엑셀 통과" || ng "가드: 목표 설정 엑셀"
 git add -f ok.html tools/pii_hash.json; [ "$(hook 'git commit -m x')" = 2 ] && ok "가드: pii_hash 커밋 차단" || ng "가드: pii_hash 커밋"
 git rm -q --cached tools/pii_hash.json; [ "$(hook 'git commit -m x')" = 0 ] && ok "가드: 정상 커밋 통과" || ng "가드: 정상 커밋"
 

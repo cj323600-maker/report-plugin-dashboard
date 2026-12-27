@@ -1,7 +1,8 @@
 ---
-description: 꺼 둔 대기 스킬을 이 PC · 이 저장소에서만 켠다(예 /kaa-report:skill-on frontend-design)
+description: 연결 도구 · 훅이 필요해 켜야 하는 대기 플러그인을 이 PC · 이 저장소에서만 켠다(예 /kaa-report:skill-on playwright)
 argument-hint: <플러그인 이름>
 ---
+0. 스킬 글만 필요하면 켜지 않는다. KAA_ClaudeCode에서는 `python3 tools/plugin_auto.py find <낱말>` → SKILL.md 읽기 → `use <이름>`이 먼저이고, 켜야 할 때도 `python3 tools/plugin_auto.py on <이름>`을 쓴다(7일 동안 안 쓰면 저절로 꺼짐). 아래는 그 도구가 없는 저장소에서 쓴다.
 1. 켤 플러그인: `$ARGUMENTS`. 비어 있으면 허브 dashboard/org-plugin-recommendations.md의 "평소 끄기 · 필요할 때 켜기" 표를 보여 주고 멈춘다.
 2. 실행: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/skill_switch.py" on $ARGUMENTS`
    - .claude/settings.local.json에만 기록되므로 저장소 공용 설정 · 다른 팀원에게는 영향이 없다.
