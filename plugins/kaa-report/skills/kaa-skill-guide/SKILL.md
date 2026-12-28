@@ -1,19 +1,18 @@
 ---
 name: kaa-skill-guide
 description: 코오롱오토옥션 전략기획팀 보고 작업에서 다른 설치 스킬을 함께 쓸 때 사용. 엑셀 원천 정리 · 데이터 검증 · 예산 대비 차이 설명 · PPT 장표 · 경쟁사 · 수출시장 동향 조사 · 계약 검토처럼 kaa-report 명령에 없는 일을 할 때 어떤 스킬을 어떤 순서로 쓰는지 정한다.
-version: '1.3.0'
+version: '1.6.0'
 ---
 # kaa-report와 함께 쓰는 스킬 안내
 
 원칙: kaa-report 명령과 저장소 CLAUDE.md가 먼저다. 아래 스킬은 그 절차에 없는 일을 보탤 때만 쓰고, 결과 문구에는 항상 kaa-writing-rules를 적용한다. 설치되어 있지 않은 스킬은 건너뛰고 그 사실을 알린다.
 
-## 켜 둔 스킬 · 대기 스킬 (2026.12.05 분류)
-업무 저장소 설정(.claude/settings.json)이 조직 플러그인을 켜고 끈다. 분류 원본은 허브 registry/org_plugins.json.
-- 켜 둠(필요): 보고 · 대시보드 작업에 매번 쓰는 것. 화면 디자인은 `frontend-design`(디자인 품질) · `design-skills`(비평 · 접근성 · 문구) · `ui-ux-behaves`(표 · 탭 · 차트 규칙) · `modern-web-guidance`(HTML · CSS) · `ui-design-review` · `vectorlab-ux-skills`.
-- 대기: 평소 꺼 두고, 아래 업무가 오면 Claude가 묻지 않고 `/kaa-report:skill-on <이름>`으로 켠 뒤 결과를 알린다(그 PC · 저장소에서만, 세션을 다시 열면 적용). 켠 기록이 쌓이면 허브 집계 뒤 자동으로 상시 켜짐.
-- 불필요: 사내에서 쓰지 않는 도구 · 미국 법 기준 · 다른 업종 전용. 켜지 않는다.
+## 켜 둔 플러그인 · 꺼 둔 플러그인 (2026.12.27 기준)
+- 켜 둠: kaa-report · context-handoff · human-in-the-loop(상시)와 ui-design-review(업무, 30일 안 쓰면 꺼짐). 등급과 마지막 사용일은 저장소 플러그인관리.md를 본다.
+- 나머지는 꺼 둔다. 아래 업무가 오면 묻지 않고 루트에서 `python3 tools/plugin_auto.py find <낱말>` → 나온 SKILL.md를 읽고 그대로 따름 → `python3 tools/plugin_auto.py use <이름>`으로 기록하고, 무엇을 썼는지 한 줄로 알린다. 세션을 다시 열 필요가 없다.
+- 연결 도구 · 명령 · 훅이 있어야 하는 것(playwright 등)만 `python3 tools/plugin_auto.py on <이름>`으로 켠다(세션을 다시 열면 적용, 7일 안 쓰면 저절로 꺼짐). 불필요 등급은 이유를 알린 뒤에만 쓴다.
 
-| 이런 업무가 오면 | 켤 대기 스킬 |
+| 이런 업무가 오면 | 찾아 쓸 플러그인 |
 |---|---|
 | 새 대시보드 · 보고서 기획 구조 | `planning-skills`, `playground`(단일 HTML 시안) |
 | 점검 도구 · 빌드 스크립트 새로 설계 · 대규모 정리 | `feature-dev`, `code-modernization`, `frontier-simplify` |
@@ -25,7 +24,7 @@ version: '1.3.0'
 | 흐름도 · 기획 정리 · 홍보 이미지 | `lucid`, `mindmap`, `canva` |
 
 ## 없는 스킬이 필요할 때
-켜 둔 스킬 · 대기 스킬로 안 되는 업무면 Claude가 조직 카탈로그(SearchPlugins)에서 찾아 맞는 것을 대기로 켜서 쓰고, 허브 registry/org_plugins.json에 분류와 이유를 더한다. 카탈로그에도 없으면 skill-creator로 허브 plugins/kaa-report에 새로 만든다.
+켜 둔 것과 plugin_auto.py find로 안 되는 업무면 Claude가 조직 카탈로그(SearchPlugins)에서 찾아 쓰고, 자주 쓰게 되면 .claude/plugin_registry.json(등급표)과 허브 registry/org_plugins.json에 분류와 이유를 더한다. 카탈로그에도 없으면 skill-creator로 허브 plugins/kaa-report에 새로 만든다.
 
 ## 업무별 연결
 
@@ -39,16 +38,16 @@ version: '1.3.0'
 | 수출시장 환경모니터 보강 | `firecrawl:firecrawl-search`, `firecrawl:firecrawl-scrape`, `market-researcher:sector-overview` | 출처 URL과 확인 날짜를 같이 적는다. 확인되지 않은 수치는 "확인 필요". 사내 자료를 외부 검색어에 넣지 않는다. |
 | 경쟁 경매장 비교 | `market-researcher:competitive-analysis` | 공개 자료만 사용. 협회 표기는 오토허브옥션. |
 | 회원사 · 협력사 계약 검토 | `commercial-legal:vendor-agreement-review`, `commercial-legal:nda-review` | 미국 법 기준 스킬이므로 참고 의견으로만 쓰고 법무 담당 확인이 필요하다고 적는다. |
-| 대시보드 화면 품질 | `ui-design-review:review`, `vectorlab-ux-skills:viewports` | 저장소 layout_check · laptop_check 결과가 우선. 디자인 변경 뒤 skin_audit 0 확인. |
+| 대시보드 화면 품질 | `ui-design-review:review` | 저장소 layout_check · laptop_check 결과가 우선. 디자인 변경 뒤 skin_audit 0 확인. |
 | 세션 이어받기 | `/kaa-report:handoff`, `context-handoff:handoff-save` | 클라우드 세션은 handoff.md를 저장소에 커밋해야 다음 세션이 읽는다. |
 
 ## 클라우드 세션 순서
 
 1. `/kaa-report:cloud-setup [daily | round | weekly]`
-2. 해당 작업 명령(`daily` · `round-update` · `weekly` · `monthly`)
+2. 해당 작업 명령(`daily` · `round-update` · `weekly` · `monthly` · `market` · `bot`)
 3. `/kaa-report:check` (문구 자동 점검 `scripts/text_lint.py` 포함)
 4. `/kaa-report:handoff` → `/kaa-report:deploy`
 
 ## 보안
-- 원천 엑셀과 tools/pii_hash.json은 커밋하지 않는다. 플러그인 훅(hooks/guard_commit.py)이 커밋 · 푸시를 자동 차단한다.
+- 원천 엑셀과 tools/pii_hash.json은 커밋하지 않는다. 저장소 .gitignore와 플러그인 훅(hooks/guard_commit.py)이 함께 막는다. 훅은 git 명령으로 실제 올라갈 파일 이름을 보며, 한 줄에 add와 commit이 함께 있어도 걸린다.
 - 외부 검색 · 수집 스킬에 회원사명 · 개인정보 · 미공개 실적을 넣지 않는다.

@@ -5,14 +5,14 @@
 - 설치: 이 저장소가 플러그인 마켓플레이스(kaa-tools)다.
 - 동기화: 업무 저장소들의 main(master)에서 스킬이 바뀌면 이 허브로 자동으로 모인다.
 - 분류: 스킬을 사용중 · 필요 · 대기 · 불필요로 나누고 실제 사용 기록으로 자동 재분류한다.
-- 켜기 · 끄기: 업무 저장소를 열면 필요한 플러그인은 자동 설치 · 켜짐, 대기 · 불필요는 꺼짐(대기는 `/kaa-report:skill-on 이름`으로 필요할 때만 켬).
+- 켜기 · 끄기: 업무 저장소를 열면 필요한 플러그인은 자동 설치 · 켜짐, 대기 · 불필요는 꺼짐(대기는 업무 저장소의 `python3 tools/plugin_auto.py find 낱말` → SKILL.md 읽기 → `use 이름`으로 쓰고, 연결 도구가 필요할 때만 `on 이름`으로 켬).
 - 관리: `dashboard/index.html` 스킬 관리 대시보드(관리대장 · 분류 보드 · 사용 순위 · 변경 이력).
 
 ## 구조
 | 경로 | 내용 |
 |---|---|
 | .claude-plugin/marketplace.json | 마켓플레이스 정의(kaa-tools) |
-| plugins/kaa-report/ | 보고 작업 플러그인 v1.4.0 (명령 15개 · 스킬 2개 · 훅 2개 · 스크립트 3개) |
+| plugins/kaa-report/ | 보고 작업 플러그인 v1.6.0 (명령 17개 · 스킬 4개 · 훅 2개 · 스크립트 3개, KAA_ClaudeCode의 같은 폴더와 같은 판) |
 | plugins/*-skills/ | 업무 저장소의 낱개 스킬을 자동으로 묶은 플러그인(동기화가 만듦) |
 | registry/skills.json | 허브 스킬 관리대장(담당 · 상태 · 사용처 · 점검일) |
 | registry/org_plugins.json | 조직 플러그인 카탈로그 분류 지정값 |
@@ -58,7 +58,7 @@
 | 분류 | 업무 저장소에서 | 예 |
 |---|---|---|
 | 사용중 · 필요 | 켜짐 | 데이터 검증 · 엑셀 · 화면 디자인(frontend-design · design-skills · ui-ux-behaves · modern-web-guidance) |
-| 대기 | 꺼짐, 필요한 업무가 오면 Claude가 `/kaa-report:skill-on`으로 그 PC · 저장소에서만 켬 | 기획 구조 · 영상 참고 · 외부 조사 · 계약 참고 |
+| 대기 | 꺼짐, 필요한 업무가 오면 Claude가 plugin_auto.py find → use로 스킬 글을 읽어 씀(연결 도구가 필요하면 on) | 기획 구조 · 영상 참고 · 외부 조사 · 계약 참고 |
 | 불필요 | 꺼짐 | 사내 미사용 도구 · 미국 법 기준 · 다른 업종 전용 |
 
 켜고 끄는 방법: 업무 저장소 `.claude/settings.json`의 `"이름@synced": true/false`(2026.12.05 프로젝트 설정으로 꺼지는 것 확인). 조직 전체 설정은 관리자만 바꿀 수 있어 권고안도 함께 만든다.
