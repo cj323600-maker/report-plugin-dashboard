@@ -14,8 +14,8 @@
       "used_by": [
         "KAA_ClaudeCode"
       ],
-      "last_review": "2026.12.27",
-      "memo": ""
+      "last_review": "2026.12.28",
+      "memo": "1.6 원격 확인 · 검토기록 알림"
     },
     "kaa-report/command/daily": {
       "owner": "전략기획팀",
@@ -24,8 +24,8 @@
         "KAA_ClaudeCode",
         "Daily-dashboard"
       ],
-      "last_review": "2026.12.27",
-      "memo": "1.5 주보 탭 옮기기에 after_talk, 공매 회원 연락 갱신, 원천 종료 코드"
+      "last_review": "2026.12.28",
+      "memo": "1.6 지금 기준 절 · 경매일정 · 예측제외회차"
     },
     "kaa-report/command/round-update": {
       "owner": "전략기획팀",
@@ -33,8 +33,8 @@
       "used_by": [
         "KAA_ClaudeCode"
       ],
-      "last_review": "2026.12.27",
-      "memo": "1.5 MATCH-UP 오더 고정 순서(mt_round) 기준"
+      "last_review": "2026.12.28",
+      "memo": "1.6 직전 3개 회차 원천 · 뒤에서 실행 · 다음 경매일 예외"
     },
     "kaa-report/command/weekly": {
       "owner": "전략기획팀",
@@ -52,8 +52,8 @@
       "used_by": [
         "KAA_ClaudeCode"
       ],
-      "last_review": "2026.12.27",
-      "memo": "v1.4 KAA판(kaa_check.py 기반)으로 통일"
+      "last_review": "2026.12.28",
+      "memo": "1.6 추이 · 시장 · 바탕색 점검, 시험 기록 차단"
     },
     "kaa-report/command/deploy": {
       "owner": "전략기획팀",
@@ -62,15 +62,15 @@
         "KAA_ClaudeCode",
         "the-other-dashboard"
       ],
-      "last_review": "2026.12.27",
-      "memo": "1.5 워크스페이스 세 곳 연동 · 확인 뒤 병합"
+      "last_review": "2026.12.28",
+      "memo": "1.6 다른 대화와 겹칠 때 합치기"
     },
     "kaa-report/command/cloud-setup": {
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
-      "last_review": "2026.12.27",
-      "memo": "실제 저장소 · 원천 파일로 시험 필요"
+      "last_review": "2026.12.28",
+      "memo": "1.6 경매 전체 데이터 직전 3개 회차"
     },
     "kaa-report/command/handoff": {
       "owner": "전략기획팀",
@@ -94,7 +94,7 @@
       "used_by": [
         "KAA_ClaudeCode"
       ],
-      "last_review": "2026.12.27",
+      "last_review": "2026.12.28",
       "memo": "원본 규칙은 KAA_ClaudeCode CLAUDE.md. 1.5 개소 · 화면별 색"
     },
     "kaa-report/skill/kaa-skill-guide": {
@@ -122,8 +122,8 @@
       "owner": "전략기획팀",
       "status": "검토중",
       "used_by": [],
-      "last_review": "2026.12.27",
-      "memo": "1.5 개소 · 팀 표기 · 화면 꼬리말"
+      "last_review": "2026.12.28",
+      "memo": "1.6 기본 알림창 · 옛 이름 검사"
     },
     "kaa-report/command/usage-sync": {
       "owner": "전략기획팀",
@@ -175,8 +175,8 @@
       "used_by": [
         "KAA_ClaudeCode"
       ],
-      "last_review": "2026.12.27",
-      "memo": "1.5 여섯 단계(after · pick · staff 추가)"
+      "last_review": "2026.12.28",
+      "memo": "1.6 코인중 번호 · 제외 지점 · live_chk"
     },
     "kaa-report/command/predict": {
       "owner": "전략기획팀",
@@ -185,8 +185,8 @@
         "KAA_ClaudeCode",
         "Daily-dashboard"
       ],
-      "last_review": "2026.12.27",
-      "memo": "1.5 정기점검 매시 23분"
+      "last_review": "2026.12.28",
+      "memo": "1.6 지금 기준 절 · 계산공식"
     },
     "kaa-report/skill/kaa-nav-patterns": {
       "owner": "전략기획팀",
@@ -205,6 +205,24 @@
       ],
       "last_review": "2026.12.27",
       "memo": "화면 부품 이름 100개와 ERP 적용표"
+    },
+    "kaa-report/command/bot": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.28",
+      "memo": "1.6 새 명령: 카봇 정기점검"
+    },
+    "kaa-report/command/market": {
+      "owner": "전략기획팀",
+      "status": "운영",
+      "used_by": [
+        "KAA_ClaudeCode"
+      ],
+      "last_review": "2026.12.28",
+      "memo": "1.6 새 명령: 협회 자료 반영"
     }
   }
 }

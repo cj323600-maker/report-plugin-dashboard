@@ -1,7 +1,7 @@
 ---
 name: kaa-skill-guide
 description: 코오롱오토옥션 전략기획팀 보고 작업에서 다른 설치 스킬을 함께 쓸 때 사용. 엑셀 원천 정리 · 데이터 검증 · 예산 대비 차이 설명 · PPT 장표 · 경쟁사 · 수출시장 동향 조사 · 계약 검토처럼 kaa-report 명령에 없는 일을 할 때 어떤 스킬을 어떤 순서로 쓰는지 정한다.
-version: '1.5.0'
+version: '1.6.0'
 ---
 # kaa-report와 함께 쓰는 스킬 안내
 
@@ -44,7 +44,7 @@ version: '1.5.0'
 ## 클라우드 세션 순서
 
 1. `/kaa-report:cloud-setup [daily | round | weekly]`
-2. 해당 작업 명령(`daily` · `round-update` · `weekly` · `monthly`)
+2. 해당 작업 명령(`daily` · `round-update` · `weekly` · `monthly` · `market` · `bot`)
 3. `/kaa-report:check` (문구 자동 점검 `scripts/text_lint.py` 포함)
 4. `/kaa-report:handoff` → `/kaa-report:deploy`
 

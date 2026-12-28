@@ -1,4 +1,4 @@
-# kaa-report 플러그인 (v1.5.0)
+# kaa-report 플러그인 (v1.6.0)
 
 코오롱오토옥션 전략기획팀 반복 보고 작업 명령 모음. KAA_ClaudeCode 저장소를 연 세션에서 쓴다(로컬 PC · 클라우드 모두).
 개발 원본은 스킬 허브 cj323600-maker/report-plugin-dashboard. KAA_ClaudeCode의 같은 폴더는 같은 판의 사본이다.
@@ -12,6 +12,8 @@
 | /kaa-report:weekly [N월 N주차] | 주간보고 생성과 배포 직전 후처리 |
 | /kaa-report:monthly [N월 마감] | 월간보고 생성과 배포 직전 후처리 |
 | /kaa-report:live [경매일] | KAI 라이브 옥션 재고 선별 화면 갱신 |
+| /kaa-report:market [협회 엑셀] | 협회 속보 · 월간 자료로 국내 경매장 시장과 타 경매장 탭 갱신 |
+| /kaa-report:bot [점검 · 질문] | 카봇 정기점검 · 답 수정 · 새 판 게시 |
 | /kaa-report:predict [before · after] | 화요일 일보 예측 점검 · 경매 뒤 오차 보고 |
 | /kaa-report:check [이름=html …] | 배포 전 전체 점검(tools/kaa_check.py 한 번에) |
 | /kaa-report:fix [오류 내용] | 오류 수정 · 같은 종류 자동 검사 추가 네 단계 |

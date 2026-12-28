@@ -10,6 +10,7 @@
   [오류] 질문형 제목, "우리 ~", 금지어(결국·본질·핵심은·셈이다·체감·선임),
          과장어(최고·최대·최저·급락), 느낌표, 화살표 문장, 백만원 표기,
          내부 산식 이름(산식 vN), 화면 자신을 가리키는 말, FC(시너지), 회사 단위 곳·개사,
+         이전 조직 이름, 옛 화면 이름(매칭 테이블 등), 브라우저 기본 알림창(alert·confirm·prompt),
          개인정보로 보이는 값(전화번호·이메일·사업자번호)
   [확인] 단위 없는 표 머리글(대·개소·%·억원·건 등이 없는 숫자열 머리글)
 
@@ -37,12 +38,17 @@ ERROR_RULES = [
     ("내부 산식 이름", re.compile(r"산식\s*v\d", re.IGNORECASE), "all"),
     ("애매한 표현", re.compile(r"묵은\s*차"), "all"),
     ("화면 자신을 가리키는 말", re.compile(r"·\s*이 화면|지금 보는 화면"), "all"),
+    ("이전 조직 이름", re.compile(r"Auction\s?(운영|영업)\s?사업부"), "all"),
+    ("옛 화면 이름", re.compile(r"수요\s?-?\s?공급\s?(분석|매칭)\s?테이블|매칭\s?테이블"), "all"),
     ("팀 표기", re.compile(r"FC\(시너지\)|경매운영\(FC\)"), "all"),
     ("회사 단위(개소로)", re.compile(r"\d\s?개사(?![가-힣])|(회원사|상사|업체|출품처|거래처)\s?\d[\d,]*\s?곳"), "all"),
     ("개인정보 의심(전화번호)", re.compile(r"\b01[016789]-?\d{3,4}-?\d{4}\b"), "all"),
     ("개인정보 의심(이메일)", re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"), "all"),
     ("개인정보 의심(사업자번호)", re.compile(r"\b\d{3}-\d{2}-\d{5}\b"), "all"),
 ]
+# 스크립트 안의 브라우저 기본 알림창. kaaKD.confirm 같은 자체 창 메서드와 함수 정의는 걸리지 않는다
+ALERT = re.compile(r"(?<![\w.$])(?<!function )(?:window\.)?(?:alert|confirm|prompt)\(")
+SCRIPT = re.compile(r"<script\b[^>]*>(.*?)</script>", re.S | re.I)
 UNIT_HINT = re.compile(r"(대|개소|곳|%|억원|원|건|회|일|주|월|년|명|종|배|p|pt|점|비중|률|율|순위|구분|항목|이름|명칭|회차|날짜|기간|팀|지역|차종|모델|회원사)")
 
 
@@ -95,6 +101,10 @@ def lint(path: str) -> dict:
         if is_th and re.fullmatch(r"[가-힣A-Za-z ]{1,12}", text) and not UNIT_HINT.search(text):
             if re.search(r"(출품|낙찰|매출|이익|금액|수량|대수|건수|평균|합계|누계)", text):
                 checks.append({"규칙": "단위 없는 머리글", "줄": line, "문구": text})
+
+    for sm in SCRIPT.finditer(src):
+        for m in ALERT.finditer(sm.group(1)):
+            errors.append({"규칙": "브라우저 기본 알림창", "줄": src.count("\n", 0, sm.start(1) + m.start()) + 1, "문구": m.group(0)})
 
     return {"파일": path, "오류": errors, "확인": checks}
 

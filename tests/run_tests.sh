@@ -5,16 +5,17 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"; P="$ROOT/plugins/kaa-report"
 T="$(mktemp -d)"; trap 'cd /; rm -rf "$T"' EXIT
 fail=0; ok(){ echo "통과  $1"; }; ng(){ echo "실패  $1"; fail=$((fail+1)); }
 
-# 1) 문구 점검: 위반 페이지는 오류 8건 · 종료 코드 1, 정상 페이지는 0
+# 1) 문구 점검: 위반 페이지는 오류 11건 · 종료 코드 1, 정상 페이지는 0
 cat > "$T/bad.html" <<'H'
 <html><head><title>낙찰은 왜 줄었을까?</title></head><body><h2>우리 회차 요약</h2>
-<p>결국 최저 수준이다!</p><p>출품 감소 → 낙찰 감소</p><p>12백만원</p><p>010-1234-5678</p></body></html>
+<p>결국 최저 수준이다!</p><p>출품 감소 → 낙찰 감소</p><p>12백만원</p><p>010-1234-5678</p><p>매칭 테이블</p><p>Auction영업사업부</p>
+<script>alert('a'); kaaKD.confirm('b'); function confirm(x){}</script></body></html>
 H
 cat > "$T/good.html" <<'H'
 <html><head><title>12월 1주차 경매 결과</title></head><body><table><tr><th>출품(대)</th></tr></table>
 <p>출품 4,759 / 5,463대, 낙찰률 49.2% / 52.8%.</p></body></html>
 H
-n=$(python3 -I "$P/scripts/text_lint.py" "$T/bad.html" | grep -c '^\[오류\]'); [ "$n" = 8 ] && ok "문구 점검 위반 8건 검출" || ng "문구 점검 위반 검출($n건)"
+n=$(python3 -I "$P/scripts/text_lint.py" "$T/bad.html" | grep -c '^\[오류\]'); [ "$n" = 11 ] && ok "문구 점검 위반 11건 검출" || ng "문구 점검 위반 검출($n건)"
 python3 -I "$P/scripts/text_lint.py" "$T/good.html" >/dev/null && ok "문구 점검 정상 페이지 0건" || ng "문구 점검 정상 페이지"
 python3 -I "$P/scripts/text_lint.py" "$T/bad.html" | grep -q '1234-5678' && ng "전화번호 가림" || ok "전화번호 가림"
 
