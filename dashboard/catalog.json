@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2026.12.28 09:08",
+  "generated": "2026.12.28 09:10",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -14554,8 +14554,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 새 명령: 카봇 정기점검",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/bot.md",
       "uses": 0,
       "last_used": ""
@@ -14577,8 +14577,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 추이 · 시장 · 바탕색 점검, 시험 기록 차단",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/check.md",
       "uses": 0,
       "last_used": ""
@@ -14598,8 +14598,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 경매 전체 데이터 직전 3개 회차",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/cloud-setup.md",
       "uses": 0,
       "last_used": ""
@@ -14622,8 +14622,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 지금 기준 절 · 경매일정 · 예측제외회차",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/daily.md",
       "uses": 2,
       "last_used": "2026.12.05"
@@ -14646,8 +14646,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 다른 대화와 겹칠 때 합치기",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/deploy.md",
       "uses": 0,
       "last_used": ""
@@ -14690,7 +14690,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "",
-      "updated": "2026.12.09",
+      "updated": "2026.12.12",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/handoff.md",
       "uses": 1,
@@ -14713,8 +14713,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 코인중 번호 · 제외 지점 · live_chk",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/live.md",
       "uses": 0,
       "last_used": ""
@@ -14736,8 +14736,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 새 명령: 협회 자료 반영",
-      "updated": "",
-      "last_change": "",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/market.md",
       "uses": 0,
       "last_used": ""
@@ -14783,8 +14783,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 지금 기준 절 · 계산공식",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/predict.md",
       "uses": 0,
       "last_used": ""
@@ -14806,8 +14806,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 직전 3개 회차 원천 · 뒤에서 실행 · 다음 경매일 예외",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/round-update.md",
       "uses": 0,
       "last_used": ""
@@ -14827,7 +14827,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "대기 스킬 끄기(로컬)",
-      "updated": "2026.12.09",
+      "updated": "2026.12.12",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/skill-off.md",
       "uses": 0,
@@ -14871,8 +14871,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 원격 확인 · 검토기록 알림",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/commands/start.md",
       "uses": 0,
       "last_used": ""
@@ -14892,7 +14892,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "사용 기록 집계 · 자동 재분류",
-      "updated": "2026.12.09",
+      "updated": "2026.12.12",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/usage-sync.md",
       "uses": 0,
@@ -14960,8 +14960,8 @@
       "next_review": "2027.03.27",
       "overdue": false,
       "memo": "1.5 plugin_auto.py 기준으로 바꿈",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/skills/kaa-skill-guide/SKILL.md",
       "uses": 0,
       "last_used": ""
@@ -15006,8 +15006,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "원본 규칙은 KAA_ClaudeCode CLAUDE.md. 1.5 개소 · 화면별 색",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/skills/kaa-writing-rules/SKILL.md",
       "uses": 0,
       "last_used": ""
@@ -15048,7 +15048,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "스킬 이름 · 시각 · 저장소 폴더명만 기록",
-      "updated": "2026.12.09",
+      "updated": "2026.12.12",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/hooks/log_usage.py",
       "uses": 0,
@@ -15069,7 +15069,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "claude plugin enable/disable --scope local 실행",
-      "updated": "2026.12.09",
+      "updated": "2026.12.12",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/scripts/skill_switch.py",
       "uses": 0,
@@ -15111,8 +15111,8 @@
       "next_review": "2027.03.28",
       "overdue": false,
       "memo": "1.6 기본 알림창 · 옛 이름 검사",
-      "updated": "2026.12.27",
-      "last_change": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강",
+      "updated": "2026.12.28",
+      "last_change": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가",
       "path": "plugins/kaa-report/scripts/text_lint.py",
       "uses": 0,
       "last_used": ""
@@ -15125,7 +15125,7 @@
       "description": "코오롱오토옥션 전략기획팀 반복 보고 작업 명령(KAA_ClaudeCode 저장소에서 사용)",
       "source": "허브 직접 관리",
       "source_commit": "",
-      "updated": "2026.12.27"
+      "updated": "2026.12.28"
     }
   ],
   "sources": [
@@ -15156,6 +15156,18 @@
     }
   ],
   "history": [
+    {
+      "date": "2026.12.28",
+      "hash": "fd0d78c",
+      "author": "cj323600-maker",
+      "subject": "Merge pull request #4 from cj323600-maker/claude/lucid-archimedes-ga6arc"
+    },
+    {
+      "date": "2026.12.28",
+      "hash": "4dbab93",
+      "author": "Claude",
+      "subject": "kaa-report 1.6.0: 최근 바뀐 절차 반영, 카봇 · 시장 명령 추가"
+    },
     {
       "date": "2026.12.28",
       "hash": "d844c95",
@@ -15233,20 +15245,11 @@
       "hash": "5869097",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.23",
-      "hash": "38eb7bd",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.22",
-      "hash": "726cfde",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 57,
+    "failed": 0
+  },
   "registry_orphans": []
 }
