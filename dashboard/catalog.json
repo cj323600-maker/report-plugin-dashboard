@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2026.12.29 12:39",
+  "generated": "2026.12.29 12:59",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -14691,7 +14691,7 @@
       "overdue": false,
       "memo": "",
       "updated": "2026.12.12",
-      "last_change": "스킬 사용 기록 자동 반영",
+      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/handoff.md",
       "uses": 1,
       "last_used": "2026.12.22"
@@ -14828,7 +14828,7 @@
       "overdue": false,
       "memo": "대기 스킬 끄기(로컬)",
       "updated": "2026.12.12",
-      "last_change": "스킬 사용 기록 자동 반영",
+      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/skill-off.md",
       "uses": 0,
       "last_used": ""
@@ -14893,7 +14893,7 @@
       "overdue": false,
       "memo": "사용 기록 집계 · 자동 재분류",
       "updated": "2026.12.12",
-      "last_change": "스킬 사용 기록 자동 반영",
+      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/usage-sync.md",
       "uses": 0,
       "last_used": ""
@@ -15049,7 +15049,7 @@
       "overdue": false,
       "memo": "스킬 이름 · 시각 · 저장소 폴더명만 기록",
       "updated": "2026.12.12",
-      "last_change": "스킬 사용 기록 자동 반영",
+      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/hooks/log_usage.py",
       "uses": 0,
       "last_used": ""
@@ -15070,7 +15070,7 @@
       "overdue": false,
       "memo": "claude plugin enable/disable --scope local 실행",
       "updated": "2026.12.12",
-      "last_change": "스킬 사용 기록 자동 반영",
+      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/scripts/skill_switch.py",
       "uses": 0,
       "last_used": ""
@@ -15157,6 +15157,12 @@
   ],
   "history": [
     {
+      "date": "2026.12.29",
+      "hash": "5862025",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
       "date": "2026.12.28",
       "hash": "8cc56e5",
       "author": "kaa-skill-dashboard[bot]",
@@ -15237,12 +15243,6 @@
     {
       "date": "2026.12.25",
       "hash": "f370e05",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.25",
-      "hash": "4a558fd",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
