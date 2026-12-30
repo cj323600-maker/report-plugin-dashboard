@@ -13,17 +13,6 @@
       "last_used": "2026.12.25"
     },
     {
-      "plugin": "kaa-report",
-      "scope": "허브(자체 개발)",
-      "class": "사용중",
-      "seed": "필요",
-      "reason": "허브에서 개발 · 배포",
-      "basis": "최근 7일 안에 사용(누적 4회, 마지막 2026.12.22)",
-      "review": false,
-      "uses": 4,
-      "last_used": "2026.12.22"
-    },
-    {
       "plugin": "anthropic-skills",
       "scope": "조직 카탈로그",
       "class": "필요",
@@ -58,6 +47,17 @@
       "review": false,
       "uses": 0,
       "last_used": ""
+    },
+    {
+      "plugin": "kaa-report",
+      "scope": "허브(자체 개발)",
+      "class": "대기",
+      "seed": "필요",
+      "reason": "허브에서 개발 · 배포",
+      "basis": "과거 사용 이력 있음(마지막 2026.12.22, 최근 7일 미사용)",
+      "review": false,
+      "uses": 4,
+      "last_used": "2026.12.22"
     },
     {
       "plugin": "dataviz",
@@ -2344,7 +2344,7 @@
       "skill": "작업도구:ask",
       "category": "작업 도구(스크립트)",
       "count": 1059,
-      "recent7": 294,
+      "recent7": 223,
       "first_used": "2026.12.13",
       "last_used": "2026.12.27",
       "repos": [
@@ -2356,7 +2356,7 @@
       "skill": "작업도구:kaa_check",
       "category": "작업 도구(스크립트)",
       "count": 496,
-      "recent7": 52,
+      "recent7": 30,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -2369,7 +2369,7 @@
       "skill": "작업도구:mt_deploy",
       "category": "작업 도구(스크립트)",
       "count": 310,
-      "recent7": 54,
+      "recent7": 28,
       "first_used": "2026.12.11",
       "last_used": "2026.12.25",
       "repos": [
@@ -2381,7 +2381,7 @@
       "skill": "작업도구:ai_test",
       "category": "작업 도구(스크립트)",
       "count": 264,
-      "recent7": 72,
+      "recent7": 58,
       "first_used": "2026.12.13",
       "last_used": "2026.12.26",
       "repos": [
@@ -2393,7 +2393,7 @@
       "skill": "작업도구:mt_stock_build",
       "category": "작업 도구(스크립트)",
       "count": 238,
-      "recent7": 7,
+      "recent7": 0,
       "first_used": "2026.12.07",
       "last_used": "2026.12.23",
       "repos": [
@@ -2405,7 +2405,7 @@
       "skill": "작업도구:pred_check",
       "category": "작업 도구(스크립트)",
       "count": 202,
-      "recent7": 34,
+      "recent7": 20,
       "first_used": "2026.12.09",
       "last_used": "2026.12.25",
       "repos": [
@@ -2417,7 +2417,7 @@
       "skill": "작업도구:pred_page",
       "category": "작업 도구(스크립트)",
       "count": 193,
-      "recent7": 31,
+      "recent7": 19,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -2429,7 +2429,7 @@
       "skill": "mcp:claude-code-remote",
       "category": "연결 도구",
       "count": 180,
-      "recent7": 15,
+      "recent7": 10,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -2442,7 +2442,7 @@
       "skill": "작업도구:mt_check_ops",
       "category": "작업 도구(스크립트)",
       "count": 155,
-      "recent7": 94,
+      "recent7": 76,
       "first_used": "2026.12.21",
       "last_used": "2026.12.27",
       "repos": [
@@ -2454,7 +2454,7 @@
       "skill": "작업도구:mt_m_build",
       "category": "작업 도구(스크립트)",
       "count": 146,
-      "recent7": 28,
+      "recent7": 18,
       "first_used": "2026.12.05",
       "last_used": "2026.12.25",
       "repos": [
@@ -2466,7 +2466,7 @@
       "skill": "작업도구:mt_sub_build",
       "category": "작업 도구(스크립트)",
       "count": 145,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.10",
       "last_used": "2026.12.23",
       "repos": [
@@ -2478,7 +2478,7 @@
       "skill": "작업도구:ui_check",
       "category": "작업 도구(스크립트)",
       "count": 141,
-      "recent7": 37,
+      "recent7": 27,
       "first_used": "2026.12.13",
       "last_used": "2026.12.27",
       "repos": [
@@ -2490,7 +2490,7 @@
       "skill": "작업도구:pred_methods",
       "category": "작업 도구(스크립트)",
       "count": 137,
-      "recent7": 26,
+      "recent7": 15,
       "first_used": "2026.12.16",
       "last_used": "2026.12.24",
       "repos": [
@@ -2502,7 +2502,7 @@
       "skill": "작업도구:live_build",
       "category": "작업 도구(스크립트)",
       "count": 121,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.23",
       "repos": [
@@ -2514,7 +2514,7 @@
       "skill": "작업도구:layout_check",
       "category": "작업 도구(스크립트)",
       "count": 117,
-      "recent7": 29,
+      "recent7": 23,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -2527,7 +2527,7 @@
       "skill": "작업도구:laptop_check",
       "category": "작업 도구(스크립트)",
       "count": 102,
-      "recent7": 30,
+      "recent7": 29,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -2539,7 +2539,7 @@
       "skill": "작업도구:gen_big",
       "category": "작업 도구(스크립트)",
       "count": 99,
-      "recent7": 27,
+      "recent7": 21,
       "first_used": "2026.12.13",
       "last_used": "2026.12.26",
       "repos": [
@@ -2551,7 +2551,7 @@
       "skill": "작업도구:mt_use_check",
       "category": "작업 도구(스크립트)",
       "count": 89,
-      "recent7": 78,
+      "recent7": 34,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -2563,7 +2563,7 @@
       "skill": "작업도구:bot_questions",
       "category": "작업 도구(스크립트)",
       "count": 85,
-      "recent7": 16,
+      "recent7": 9,
       "first_used": "2026.12.14",
       "last_used": "2026.12.26",
       "repos": [
@@ -2575,7 +2575,7 @@
       "skill": "작업도구:mt_stock",
       "category": "작업 도구(스크립트)",
       "count": 83,
-      "recent7": 13,
+      "recent7": 12,
       "first_used": "2026.12.07",
       "last_used": "2026.12.25",
       "repos": [
@@ -2587,7 +2587,7 @@
       "skill": "작업도구:daily_report",
       "category": "작업 도구(스크립트)",
       "count": 78,
-      "recent7": 10,
+      "recent7": 7,
       "first_used": "2026.12.07",
       "last_used": "2026.12.24",
       "repos": [
@@ -2611,7 +2611,7 @@
       "skill": "작업도구:mt_layout_check",
       "category": "작업 도구(스크립트)",
       "count": 77,
-      "recent7": 59,
+      "recent7": 27,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -2623,7 +2623,7 @@
       "skill": "작업도구:mt_popup_check",
       "category": "작업 도구(스크립트)",
       "count": 71,
-      "recent7": 50,
+      "recent7": 22,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -2635,7 +2635,7 @@
       "skill": "작업도구:kaa_sync",
       "category": "작업 도구(스크립트)",
       "count": 62,
-      "recent7": 32,
+      "recent7": 26,
       "first_used": "2026.12.13",
       "last_used": "2026.12.27",
       "repos": [
@@ -2647,7 +2647,7 @@
       "skill": "작업도구:pcfit",
       "category": "작업 도구(스크립트)",
       "count": 58,
-      "recent7": 24,
+      "recent7": 22,
       "first_used": "2026.12.09",
       "last_used": "2026.12.27",
       "repos": [
@@ -2659,7 +2659,7 @@
       "skill": "작업도구:mt_numchk",
       "category": "작업 도구(스크립트)",
       "count": 57,
-      "recent7": 47,
+      "recent7": 23,
       "first_used": "2026.12.21",
       "last_used": "2026.12.25",
       "repos": [
@@ -2683,7 +2683,7 @@
       "skill": "작업도구:mt_syntax",
       "category": "작업 도구(스크립트)",
       "count": 56,
-      "recent7": 56,
+      "recent7": 3,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -2695,7 +2695,7 @@
       "skill": "작업도구:mt_sim_build",
       "category": "작업 도구(스크립트)",
       "count": 55,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -2707,7 +2707,7 @@
       "skill": "작업도구:chk_local",
       "category": "작업 도구(스크립트)",
       "count": 52,
-      "recent7": 6,
+      "recent7": 4,
       "first_used": "2026.12.05",
       "last_used": "2026.12.25",
       "repos": [
@@ -2731,7 +2731,7 @@
       "skill": "작업도구:mt_pubmatch",
       "category": "작업 도구(스크립트)",
       "count": 49,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.10",
       "last_used": "2026.12.23",
       "repos": [
@@ -2755,7 +2755,7 @@
       "skill": "작업도구:mt_sense_check",
       "category": "작업 도구(스크립트)",
       "count": 47,
-      "recent7": 47,
+      "recent7": 33,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -2767,7 +2767,7 @@
       "skill": "작업도구:chk_dash",
       "category": "작업 도구(스크립트)",
       "count": 46,
-      "recent7": 15,
+      "recent7": 12,
       "first_used": "2026.12.05",
       "last_used": "2026.12.25",
       "repos": [
@@ -2780,7 +2780,7 @@
       "skill": "작업도구:day_tabs",
       "category": "작업 도구(스크립트)",
       "count": 46,
-      "recent7": 11,
+      "recent7": 9,
       "first_used": "2026.12.08",
       "last_used": "2026.12.27",
       "repos": [
@@ -2804,7 +2804,7 @@
       "skill": "작업도구:shot",
       "category": "작업 도구(스크립트)",
       "count": 45,
-      "recent7": 14,
+      "recent7": 4,
       "first_used": "2026.12.05",
       "last_used": "2026.12.25",
       "repos": [
@@ -2818,7 +2818,7 @@
       "skill": "작업도구:build",
       "category": "작업 도구(스크립트)",
       "count": 39,
-      "recent7": 8,
+      "recent7": 7,
       "first_used": "2026.12.05",
       "last_used": "2026.12.26",
       "repos": [
@@ -2830,7 +2830,7 @@
       "skill": "작업도구:live_data",
       "category": "작업 도구(스크립트)",
       "count": 39,
-      "recent7": 11,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.23",
       "repos": [
@@ -2842,7 +2842,7 @@
       "skill": "작업도구:text_lint",
       "category": "작업 도구(스크립트)",
       "count": 38,
-      "recent7": 5,
+      "recent7": 2,
       "first_used": "2026.12.05",
       "last_used": "2026.12.24",
       "repos": [
@@ -2855,7 +2855,7 @@
       "skill": "작업도구:chk_mt_full",
       "category": "작업 도구(스크립트)",
       "count": 33,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.23",
       "repos": [
@@ -2867,7 +2867,7 @@
       "skill": "mcp:plugin_context-handoff_context-handoff-manager",
       "category": "연결 도구",
       "count": 32,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.07",
       "last_used": "2026.12.23",
       "repos": [
@@ -2892,7 +2892,7 @@
       "skill": "작업도구:data_sync",
       "category": "작업 도구(스크립트)",
       "count": 29,
-      "recent7": 4,
+      "recent7": 3,
       "first_used": "2026.12.05",
       "last_used": "2026.12.24",
       "repos": [
@@ -2904,7 +2904,7 @@
       "skill": "작업도구:rqb",
       "category": "작업 도구(스크립트)",
       "count": 28,
-      "recent7": 13,
+      "recent7": 0,
       "first_used": "2026.12.10",
       "last_used": "2026.12.23",
       "repos": [
@@ -2916,7 +2916,7 @@
       "skill": "작업도구:mt_sim",
       "category": "작업 도구(스크립트)",
       "count": 26,
-      "recent7": 7,
+      "recent7": 1,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -2928,7 +2928,7 @@
       "skill": "mcp:human-in-the-loop",
       "category": "연결 도구",
       "count": 22,
-      "recent7": 9,
+      "recent7": 3,
       "first_used": "2026.12.05",
       "last_used": "2026.12.25",
       "repos": [
@@ -2965,7 +2965,7 @@
       "skill": "작업도구:mt_pubnow",
       "category": "작업 도구(스크립트)",
       "count": 21,
-      "recent7": 11,
+      "recent7": 3,
       "first_used": "2026.12.21",
       "last_used": "2026.12.24",
       "repos": [
@@ -2977,7 +2977,7 @@
       "skill": "작업도구:bt_ml",
       "category": "작업 도구(스크립트)",
       "count": 20,
-      "recent7": 8,
+      "recent7": 2,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -3025,7 +3025,7 @@
       "skill": "작업도구:mt_pubcmp",
       "category": "작업 도구(스크립트)",
       "count": 19,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.16",
       "last_used": "2026.12.23",
       "repos": [
@@ -3049,7 +3049,7 @@
       "skill": "agent:general-purpose",
       "category": "에이전트",
       "count": 18,
-      "recent7": 3,
+      "recent7": 2,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -3134,7 +3134,7 @@
       "skill": "작업도구:chk_intl",
       "category": "작업 도구(스크립트)",
       "count": 15,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.11",
       "last_used": "2026.12.23",
       "repos": [
@@ -3146,7 +3146,7 @@
       "skill": "작업도구:combine",
       "category": "작업 도구(스크립트)",
       "count": 15,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -3158,7 +3158,7 @@
       "skill": "작업도구:mt_table",
       "category": "작업 도구(스크립트)",
       "count": 15,
-      "recent7": 15,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -3182,7 +3182,7 @@
       "skill": "작업도구:chk_exp",
       "category": "작업 도구(스크립트)",
       "count": 14,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.23",
       "repos": [
@@ -3194,7 +3194,7 @@
       "skill": "작업도구:mt_bal",
       "category": "작업 도구(스크립트)",
       "count": 14,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.23",
       "repos": [
@@ -3218,7 +3218,7 @@
       "skill": "작업도구:improve_check",
       "category": "작업 도구(스크립트)",
       "count": 13,
-      "recent7": 5,
+      "recent7": 2,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -3230,7 +3230,7 @@
       "skill": "작업도구:mt_kpi2",
       "category": "작업 도구(스크립트)",
       "count": 13,
-      "recent7": 7,
+      "recent7": 2,
       "first_used": "2026.12.11",
       "last_used": "2026.12.24",
       "repos": [
@@ -3242,7 +3242,7 @@
       "skill": "작업도구:mt_pubcmp_data",
       "category": "작업 도구(스크립트)",
       "count": 13,
-      "recent7": 6,
+      "recent7": 3,
       "first_used": "2026.12.16",
       "last_used": "2026.12.24",
       "repos": [
@@ -3326,7 +3326,7 @@
       "skill": "작업도구:live_after",
       "category": "작업 도구(스크립트)",
       "count": 12,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.17",
       "last_used": "2026.12.23",
       "repos": [
@@ -3338,7 +3338,7 @@
       "skill": "작업도구:mt_bar_check",
       "category": "작업 도구(스크립트)",
       "count": 12,
-      "recent7": 12,
+      "recent7": 9,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -3350,7 +3350,7 @@
       "skill": "작업도구:c",
       "category": "작업 도구(스크립트)",
       "count": 11,
-      "recent7": 10,
+      "recent7": 8,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -3362,7 +3362,7 @@
       "skill": "작업도구:exp_build2",
       "category": "작업 도구(스크립트)",
       "count": 11,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -3410,7 +3410,7 @@
       "skill": "작업도구:rq",
       "category": "작업 도구(스크립트)",
       "count": 11,
-      "recent7": 8,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -3470,7 +3470,7 @@
       "skill": "작업도구:t",
       "category": "작업 도구(스크립트)",
       "count": 10,
-      "recent7": 6,
+      "recent7": 2,
       "first_used": "2026.12.08",
       "last_used": "2026.12.25",
       "repos": [
@@ -3482,7 +3482,7 @@
       "skill": "agent:web-fetch",
       "category": "에이전트",
       "count": 9,
-      "recent7": 3,
+      "recent7": 1,
       "first_used": "2026.12.08",
       "last_used": "2026.12.25",
       "repos": [
@@ -3507,7 +3507,7 @@
       "skill": "작업도구:bias_watch",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.07",
       "last_used": "2026.12.23",
       "repos": [
@@ -3519,7 +3519,7 @@
       "skill": "작업도구:build_auc26",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 3,
+      "recent7": 2,
       "first_used": "2026.12.05",
       "last_used": "2026.12.24",
       "repos": [
@@ -3531,7 +3531,7 @@
       "skill": "작업도구:cmp",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 3,
+      "recent7": 2,
       "first_used": "2026.12.16",
       "last_used": "2026.12.24",
       "repos": [
@@ -3543,7 +3543,7 @@
       "skill": "작업도구:df",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 9,
+      "recent7": 8,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -3579,7 +3579,7 @@
       "skill": "작업도구:mt_build2",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -3639,7 +3639,7 @@
       "skill": "작업도구:s2",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -3651,7 +3651,7 @@
       "skill": "작업도구:v",
       "category": "작업 도구(스크립트)",
       "count": 9,
-      "recent7": 9,
+      "recent7": 1,
       "first_used": "2026.12.23",
       "last_used": "2026.12.24",
       "repos": [
@@ -3772,7 +3772,7 @@
       "skill": "작업도구:mt_reqclose",
       "category": "작업 도구(스크립트)",
       "count": 8,
-      "recent7": 8,
+      "recent7": 1,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -3784,7 +3784,7 @@
       "skill": "작업도구:mt_top",
       "category": "작업 도구(스크립트)",
       "count": 8,
-      "recent7": 2,
+      "recent7": 1,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -3796,7 +3796,7 @@
       "skill": "작업도구:ops",
       "category": "작업 도구(스크립트)",
       "count": 8,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.20",
       "last_used": "2026.12.23",
       "repos": [
@@ -3808,7 +3808,7 @@
       "skill": "작업도구:pb",
       "category": "작업 도구(스크립트)",
       "count": 8,
-      "recent7": 4,
+      "recent7": 2,
       "first_used": "2026.12.09",
       "last_used": "2026.12.24",
       "repos": [
@@ -3892,7 +3892,7 @@
       "skill": "작업도구:ex",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 4,
+      "recent7": 2,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -3940,7 +3940,7 @@
       "skill": "작업도구:mt_sgrid",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.16",
       "last_used": "2026.12.23",
       "repos": [
@@ -4012,7 +4012,7 @@
       "skill": "작업도구:sc2",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 6,
+      "recent7": 0,
       "first_used": "2026.12.15",
       "last_used": "2026.12.23",
       "repos": [
@@ -4024,7 +4024,7 @@
       "skill": "작업도구:season_update",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -4036,7 +4036,7 @@
       "skill": "작업도구:t3y_update",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -4060,7 +4060,7 @@
       "skill": "작업도구:tc",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 5,
+      "recent7": 2,
       "first_used": "2026.12.08",
       "last_used": "2026.12.24",
       "repos": [
@@ -4072,7 +4072,7 @@
       "skill": "작업도구:tl",
       "category": "작업 도구(스크립트)",
       "count": 7,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -4084,7 +4084,7 @@
       "skill": "작업도구:add_round",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -4096,7 +4096,7 @@
       "skill": "작업도구:avc",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 6,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -4132,7 +4132,7 @@
       "skill": "작업도구:build_market",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.10",
       "last_used": "2026.12.23",
       "repos": [
@@ -4252,7 +4252,7 @@
       "skill": "작업도구:mk",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 3,
+      "recent7": 1,
       "first_used": "2026.12.22",
       "last_used": "2026.12.24",
       "repos": [
@@ -4276,7 +4276,7 @@
       "skill": "작업도구:mt_guide_build",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 5,
+      "recent7": 3,
       "first_used": "2026.12.21",
       "last_used": "2026.12.24",
       "repos": [
@@ -4288,7 +4288,7 @@
       "skill": "작업도구:mt_res",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -4360,7 +4360,7 @@
       "skill": "작업도구:prof",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.22",
       "last_used": "2026.12.23",
       "repos": [
@@ -4444,7 +4444,7 @@
       "skill": "작업도구:t6",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 4,
+      "recent7": 2,
       "first_used": "2026.12.08",
       "last_used": "2026.12.25",
       "repos": [
@@ -4468,7 +4468,7 @@
       "skill": "작업도구:tb",
       "category": "작업 도구(스크립트)",
       "count": 6,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -4696,7 +4696,7 @@
       "skill": "작업도구:live",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 3,
+      "recent7": 1,
       "first_used": "2026.12.11",
       "last_used": "2026.12.25",
       "repos": [
@@ -4756,7 +4756,7 @@
       "skill": "작업도구:ms",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -4768,7 +4768,7 @@
       "skill": "작업도구:mt_freeze",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 5,
+      "recent7": 1,
       "first_used": "2026.12.23",
       "last_used": "2026.12.24",
       "repos": [
@@ -4792,7 +4792,7 @@
       "skill": "작업도구:mt_onepage",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -4852,7 +4852,7 @@
       "skill": "작업도구:p",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 5,
+      "recent7": 4,
       "first_used": "2026.12.23",
       "last_used": "2026.12.25",
       "repos": [
@@ -4876,7 +4876,7 @@
       "skill": "작업도구:pair",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -4984,7 +4984,7 @@
       "skill": "작업도구:shots",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 3,
+      "recent7": 2,
       "first_used": "2026.12.22",
       "last_used": "2026.12.25",
       "repos": [
@@ -4996,7 +4996,7 @@
       "skill": "작업도구:sk",
       "category": "작업 도구(스크립트)",
       "count": 5,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -5080,7 +5080,7 @@
       "skill": "작업도구:al",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 3,
       "first_used": "2026.12.23",
       "last_used": "2026.12.24",
       "repos": [
@@ -5104,7 +5104,7 @@
       "skill": "작업도구:bt_ml_mix",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -5164,7 +5164,7 @@
       "skill": "작업도구:fcv",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5248,7 +5248,7 @@
       "skill": "작업도구:kk",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.22",
       "last_used": "2026.12.23",
       "repos": [
@@ -5344,7 +5344,7 @@
       "skill": "작업도구:mt_day_report",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5356,7 +5356,7 @@
       "skill": "작업도구:mt_dialog",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5368,7 +5368,7 @@
       "skill": "작업도구:mt_draft",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5392,7 +5392,7 @@
       "skill": "작업도구:mt_react",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -5416,7 +5416,7 @@
       "skill": "작업도구:mt_simui",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5476,7 +5476,7 @@
       "skill": "작업도구:onep",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5488,7 +5488,7 @@
       "skill": "작업도구:patch",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5500,7 +5500,7 @@
       "skill": "작업도구:pii_mask",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -5524,7 +5524,7 @@
       "skill": "작업도구:pr",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5584,7 +5584,7 @@
       "skill": "작업도구:s1",
       "category": "작업 도구(스크립트)",
       "count": 4,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -5752,7 +5752,7 @@
       "skill": "작업도구:adj",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.15",
       "last_used": "2026.12.23",
       "repos": [
@@ -5800,7 +5800,7 @@
       "skill": "작업도구:both",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5836,7 +5836,7 @@
       "skill": "작업도구:calc",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -5848,7 +5848,7 @@
       "skill": "작업도구:cap",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.22",
       "last_used": "2026.12.23",
       "repos": [
@@ -5908,7 +5908,7 @@
       "skill": "작업도구:chk",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 2,
+      "recent7": 1,
       "first_used": "2026.12.15",
       "last_used": "2026.12.25",
       "repos": [
@@ -5932,7 +5932,7 @@
       "skill": "작업도구:chk4",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6052,7 +6052,7 @@
       "skill": "작업도구:d",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 2,
+      "recent7": 1,
       "first_used": "2026.12.12",
       "last_used": "2026.12.25",
       "repos": [
@@ -6088,7 +6088,7 @@
       "skill": "작업도구:dep",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6100,7 +6100,7 @@
       "skill": "작업도구:dr",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6112,7 +6112,7 @@
       "skill": "작업도구:dr2",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6124,7 +6124,7 @@
       "skill": "작업도구:ed5",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6172,7 +6172,7 @@
       "skill": "작업도구:f",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.14",
       "last_used": "2026.12.23",
       "repos": [
@@ -6292,7 +6292,7 @@
       "skill": "작업도구:insp",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.06",
       "last_used": "2026.12.23",
       "repos": [
@@ -6328,7 +6328,7 @@
       "skill": "작업도구:kb_vendor",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6352,7 +6352,7 @@
       "skill": "작업도구:kf",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6364,7 +6364,7 @@
       "skill": "작업도구:kpin",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6496,7 +6496,7 @@
       "skill": "작업도구:mt_append_round",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -6532,7 +6532,7 @@
       "skill": "작업도구:mt_mempair",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6568,7 +6568,7 @@
       "skill": "작업도구:mt_simcmp",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6580,7 +6580,7 @@
       "skill": "작업도구:mt_teamcard",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6592,7 +6592,7 @@
       "skill": "작업도구:mt_tiers",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6652,7 +6652,7 @@
       "skill": "작업도구:ops2",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.20",
       "last_used": "2026.12.23",
       "repos": [
@@ -6664,7 +6664,7 @@
       "skill": "작업도구:opt",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -6676,7 +6676,7 @@
       "skill": "작업도구:parse_weekly",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.10",
       "last_used": "2026.12.23",
       "repos": [
@@ -6892,7 +6892,7 @@
       "skill": "작업도구:scan",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.20",
       "last_used": "2026.12.23",
       "repos": [
@@ -6977,7 +6977,7 @@
       "skill": "작업도구:sui",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7037,7 +7037,7 @@
       "skill": "작업도구:tf",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.21",
       "last_used": "2026.12.23",
       "repos": [
@@ -7049,7 +7049,7 @@
       "skill": "작업도구:tf2",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.21",
       "last_used": "2026.12.23",
       "repos": [
@@ -7073,7 +7073,7 @@
       "skill": "작업도구:tier",
       "category": "작업 도구(스크립트)",
       "count": 3,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7253,7 +7253,7 @@
       "skill": "작업도구:addsc",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7265,7 +7265,7 @@
       "skill": "작업도구:again",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7373,7 +7373,7 @@
       "skill": "작업도구:b3",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7385,7 +7385,7 @@
       "skill": "작업도구:b4",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7397,7 +7397,7 @@
       "skill": "작업도구:b5",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7505,7 +7505,7 @@
       "skill": "작업도구:bt_hivendor",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7553,7 +7553,7 @@
       "skill": "작업도구:btn",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7577,7 +7577,7 @@
       "skill": "작업도구:c23",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7697,7 +7697,7 @@
       "skill": "작업도구:clip",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7733,7 +7733,7 @@
       "skill": "작업도구:comp",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7865,7 +7865,7 @@
       "skill": "작업도구:dd",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7937,7 +7937,7 @@
       "skill": "작업도구:dup",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7949,7 +7949,7 @@
       "skill": "작업도구:e1",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -7973,7 +7973,7 @@
       "skill": "작업도구:eff",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8021,7 +8021,7 @@
       "skill": "작업도구:fc8",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8045,7 +8045,7 @@
       "skill": "작업도구:fp",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8069,7 +8069,7 @@
       "skill": "작업도구:ft",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8393,7 +8393,7 @@
       "skill": "작업도구:mk_round",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.09",
       "last_used": "2026.12.23",
       "repos": [
@@ -8429,7 +8429,7 @@
       "skill": "작업도구:mt_ofc_now",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8477,7 +8477,7 @@
       "skill": "작업도구:mt_reqopen",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8501,7 +8501,7 @@
       "skill": "작업도구:my",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8513,7 +8513,7 @@
       "skill": "작업도구:n1",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8525,7 +8525,7 @@
       "skill": "작업도구:n5",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8561,7 +8561,7 @@
       "skill": "작업도구:ninev",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8633,7 +8633,7 @@
       "skill": "작업도구:of",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8717,7 +8717,7 @@
       "skill": "작업도구:p2",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.08",
       "last_used": "2026.12.23",
       "repos": [
@@ -8765,7 +8765,7 @@
       "skill": "작업도구:patm3",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8813,7 +8813,7 @@
       "skill": "작업도구:pr390",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -8921,7 +8921,7 @@
       "skill": "작업도구:rail",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.07",
       "last_used": "2026.12.23",
       "repos": [
@@ -8957,7 +8957,7 @@
       "skill": "작업도구:reiss",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9101,7 +9101,7 @@
       "skill": "작업도구:s",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 1,
       "first_used": "2026.12.23",
       "last_used": "2026.12.24",
       "repos": [
@@ -9233,7 +9233,7 @@
       "skill": "작업도구:simnow",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9354,7 +9354,7 @@
       "skill": "작업도구:syn3",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9534,7 +9534,7 @@
       "skill": "작업도구:vbot",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9796,7 +9796,7 @@
       "skill": "작업도구:age",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9820,7 +9820,7 @@
       "skill": "작업도구:apply",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9868,7 +9868,7 @@
       "skill": "작업도구:avc2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9880,7 +9880,7 @@
       "skill": "작업도구:avc3",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9892,7 +9892,7 @@
       "skill": "작업도구:avc3_",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -9904,7 +9904,7 @@
       "skill": "작업도구:bar",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10024,7 +10024,7 @@
       "skill": "작업도구:bt",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10036,7 +10036,7 @@
       "skill": "작업도구:bt1",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10048,7 +10048,7 @@
       "skill": "작업도구:bt2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10060,7 +10060,7 @@
       "skill": "작업도구:bt3",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10156,7 +10156,7 @@
       "skill": "작업도구:bw",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10180,7 +10180,7 @@
       "skill": "작업도구:c23b",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10192,7 +10192,7 @@
       "skill": "작업도구:cap1",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10312,7 +10312,7 @@
       "skill": "작업도구:colr",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10396,7 +10396,7 @@
       "skill": "작업도구:cur",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10420,7 +10420,7 @@
       "skill": "작업도구:d2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10444,7 +10444,7 @@
       "skill": "작업도구:dec",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10576,7 +10576,7 @@
       "skill": "작업도구:e2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10612,7 +10612,7 @@
       "skill": "작업도구:e3",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10624,7 +10624,7 @@
       "skill": "작업도구:e4",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10636,7 +10636,7 @@
       "skill": "작업도구:e4b",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10648,7 +10648,7 @@
       "skill": "작업도구:e5",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10660,7 +10660,7 @@
       "skill": "작업도구:e6",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10672,7 +10672,7 @@
       "skill": "작업도구:e7",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10684,7 +10684,7 @@
       "skill": "작업도구:e7b",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10696,7 +10696,7 @@
       "skill": "작업도구:e8",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10708,7 +10708,7 @@
       "skill": "작업도구:e9",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10720,7 +10720,7 @@
       "skill": "작업도구:edit_stock",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10744,7 +10744,7 @@
       "skill": "작업도구:ev",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10756,7 +10756,7 @@
       "skill": "작업도구:eve",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -10852,7 +10852,7 @@
       "skill": "작업도구:fit2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11080,7 +11080,7 @@
       "skill": "작업도구:han",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11104,7 +11104,7 @@
       "skill": "작업도구:hed",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11140,7 +11140,7 @@
       "skill": "작업도구:hv2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11236,7 +11236,7 @@
       "skill": "작업도구:insp2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11320,7 +11320,7 @@
       "skill": "작업도구:kairs",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11392,7 +11392,7 @@
       "skill": "작업도구:kc",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11500,7 +11500,7 @@
       "skill": "작업도구:kov",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11740,7 +11740,7 @@
       "skill": "작업도구:live2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11788,7 +11788,7 @@
       "skill": "작업도구:lm",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11800,7 +11800,7 @@
       "skill": "작업도구:low",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -11992,7 +11992,7 @@
       "skill": "작업도구:ml_score",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12136,7 +12136,7 @@
       "skill": "작업도구:mt_order_all",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12172,7 +12172,7 @@
       "skill": "작업도구:mt_reqbar",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12292,7 +12292,7 @@
       "skill": "작업도구:new",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12304,7 +12304,7 @@
       "skill": "작업도구:nine",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12472,7 +12472,7 @@
       "skill": "작업도구:opsf",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12484,7 +12484,7 @@
       "skill": "작업도구:opsf2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12496,7 +12496,7 @@
       "skill": "작업도구:opsz",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12700,7 +12700,7 @@
       "skill": "작업도구:pin",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -12988,7 +12988,7 @@
       "skill": "작업도구:q1",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13060,7 +13060,7 @@
       "skill": "작업도구:rate",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13120,7 +13120,7 @@
       "skill": "작업도구:red",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13132,7 +13132,7 @@
       "skill": "작업도구:red2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13156,7 +13156,7 @@
       "skill": "작업도구:refresh",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13180,7 +13180,7 @@
       "skill": "작업도구:reqview",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13276,7 +13276,7 @@
       "skill": "작업도구:rq0",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13288,7 +13288,7 @@
       "skill": "작업도구:rq1",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13420,7 +13420,7 @@
       "skill": "작업도구:s0",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13552,7 +13552,7 @@
       "skill": "작업도구:shots2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13576,7 +13576,7 @@
       "skill": "작업도구:simo",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13684,7 +13684,7 @@
       "skill": "작업도구:spark",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13864,7 +13864,7 @@
       "skill": "작업도구:tc2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13876,7 +13876,7 @@
       "skill": "작업도구:tc3",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13924,7 +13924,7 @@
       "skill": "작업도구:thb",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -13936,7 +13936,7 @@
       "skill": "작업도구:thb2",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -14392,7 +14392,7 @@
       "skill": "작업도구:x3",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.23",
       "last_used": "2026.12.23",
       "repos": [
@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2026.12.29 12:59",
+  "generated": "2026.12.30 10:51",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -14691,7 +14691,7 @@
       "overdue": false,
       "memo": "",
       "updated": "2026.12.12",
-      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
+      "last_change": "스킬 사용 기록 자동 반영",
       "path": "plugins/kaa-report/commands/handoff.md",
       "uses": 1,
       "last_used": "2026.12.22"
@@ -14828,7 +14828,7 @@
       "overdue": false,
       "memo": "대기 스킬 끄기(로컬)",
       "updated": "2026.12.12",
-      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
+      "last_change": "스킬 사용 기록 자동 반영",
       "path": "plugins/kaa-report/commands/skill-off.md",
       "uses": 0,
       "last_used": ""
@@ -14893,7 +14893,7 @@
       "overdue": false,
       "memo": "사용 기록 집계 · 자동 재분류",
       "updated": "2026.12.12",
-      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
+      "last_change": "스킬 사용 기록 자동 반영",
       "path": "plugins/kaa-report/commands/usage-sync.md",
       "uses": 0,
       "last_used": ""
@@ -15049,7 +15049,7 @@
       "overdue": false,
       "memo": "스킬 이름 · 시각 · 저장소 폴더명만 기록",
       "updated": "2026.12.12",
-      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
+      "last_change": "스킬 사용 기록 자동 반영",
       "path": "plugins/kaa-report/hooks/log_usage.py",
       "uses": 0,
       "last_used": ""
@@ -15070,7 +15070,7 @@
       "overdue": false,
       "memo": "claude plugin enable/disable --scope local 실행",
       "updated": "2026.12.12",
-      "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
+      "last_change": "스킬 사용 기록 자동 반영",
       "path": "plugins/kaa-report/scripts/skill_switch.py",
       "uses": 0,
       "last_used": ""
@@ -15158,6 +15158,12 @@
   "history": [
     {
       "date": "2026.12.29",
+      "hash": "2f6b8be",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2026.12.29",
       "hash": "5862025",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
@@ -15237,12 +15243,6 @@
     {
       "date": "2026.12.26",
       "hash": "7acfff8",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.25",
-      "hash": "f370e05",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
