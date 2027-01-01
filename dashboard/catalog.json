@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2027.01.01 10:53",
+  "generated": "2027.01.01 11:07",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -15157,6 +15157,12 @@
   ],
   "history": [
     {
+      "date": "2027.01.01",
+      "hash": "7fd6c73",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
       "date": "2026.12.31",
       "hash": "4fa8988",
       "author": "kaa-skill-dashboard[bot]",
@@ -15239,12 +15245,6 @@
       "hash": "32a75a9",
       "author": "Claude",
       "subject": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강"
-    },
-    {
-      "date": "2026.12.27",
-      "hash": "fbb8655",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
   ],
   "tests": {
