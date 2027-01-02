@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2027.01.02 10:57",
+  "generated": "2027.01.02 11:12",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -15157,6 +15157,12 @@
   ],
   "history": [
     {
+      "date": "2027.01.02",
+      "hash": "8ddc7b7",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
       "date": "2027.01.01",
       "hash": "d42e840",
       "author": "kaa-skill-dashboard[bot]",
@@ -15239,12 +15245,6 @@
       "hash": "d844c95",
       "author": "Claude",
       "subject": "Merge remote-tracking branch 'origin/main' into claude/lucid-archimedes-ga6arc"
-    },
-    {
-      "date": "2026.12.27",
-      "hash": "49b46fe",
-      "author": "kaa-skill-dashboard[bot]",
-      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
     }
   ],
   "tests": {
