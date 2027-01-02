@@ -1,18 +1,6 @@
 {
   "classes": [
     {
-      "plugin": "context-handoff",
-      "scope": "조직 카탈로그",
-      "class": "사용중",
-      "seed": "필요",
-      "toggle": true,
-      "reason": "세션 인계",
-      "basis": "최근 7일 안에 사용(누적 15회, 마지막 2026.12.25)",
-      "review": false,
-      "uses": 15,
-      "last_used": "2026.12.25"
-    },
-    {
       "plugin": "anthropic-skills",
       "scope": "조직 카탈로그",
       "class": "필요",
@@ -47,6 +35,18 @@
       "review": false,
       "uses": 0,
       "last_used": ""
+    },
+    {
+      "plugin": "context-handoff",
+      "scope": "조직 카탈로그",
+      "class": "대기",
+      "seed": "필요",
+      "toggle": true,
+      "reason": "세션 인계",
+      "basis": "과거 사용 이력 있음(마지막 2026.12.25, 최근 7일 미사용)",
+      "review": false,
+      "uses": 15,
+      "last_used": "2026.12.25"
     },
     {
       "plugin": "kaa-report",
@@ -2344,7 +2344,7 @@
       "skill": "작업도구:ask",
       "category": "작업 도구(스크립트)",
       "count": 1059,
-      "recent7": 74,
+      "recent7": 2,
       "first_used": "2026.12.13",
       "last_used": "2026.12.27",
       "repos": [
@@ -2381,7 +2381,7 @@
       "skill": "작업도구:ai_test",
       "category": "작업 도구(스크립트)",
       "count": 264,
-      "recent7": 15,
+      "recent7": 0,
       "first_used": "2026.12.13",
       "last_used": "2026.12.26",
       "repos": [
@@ -2429,7 +2429,7 @@
       "skill": "mcp:claude-code-remote",
       "category": "연결 도구",
       "count": 180,
-      "recent7": 5,
+      "recent7": 4,
       "first_used": "2026.12.05",
       "last_used": "2026.12.27",
       "repos": [
@@ -2442,7 +2442,7 @@
       "skill": "작업도구:mt_check_ops",
       "category": "작업 도구(스크립트)",
       "count": 155,
-      "recent7": 27,
+      "recent7": 3,
       "first_used": "2026.12.21",
       "last_used": "2026.12.27",
       "repos": [
@@ -2478,7 +2478,7 @@
       "skill": "작업도구:ui_check",
       "category": "작업 도구(스크립트)",
       "count": 141,
-      "recent7": 7,
+      "recent7": 1,
       "first_used": "2026.12.13",
       "last_used": "2026.12.27",
       "repos": [
@@ -2539,7 +2539,7 @@
       "skill": "작업도구:gen_big",
       "category": "작업 도구(스크립트)",
       "count": 99,
-      "recent7": 4,
+      "recent7": 0,
       "first_used": "2026.12.13",
       "last_used": "2026.12.26",
       "repos": [
@@ -2563,7 +2563,7 @@
       "skill": "작업도구:bot_questions",
       "category": "작업 도구(스크립트)",
       "count": 85,
-      "recent7": 3,
+      "recent7": 0,
       "first_used": "2026.12.14",
       "last_used": "2026.12.26",
       "repos": [
@@ -2818,7 +2818,7 @@
       "skill": "작업도구:build",
       "category": "작업 도구(스크립트)",
       "count": 39,
-      "recent7": 5,
+      "recent7": 0,
       "first_used": "2026.12.05",
       "last_used": "2026.12.26",
       "repos": [
@@ -3434,7 +3434,7 @@
       "skill": "작업도구:build_kb",
       "category": "작업 도구(스크립트)",
       "count": 10,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.12",
       "last_used": "2026.12.26",
       "repos": [
@@ -7325,7 +7325,7 @@
       "skill": "작업도구:ask_dbg",
       "category": "작업 도구(스크립트)",
       "count": 2,
-      "recent7": 2,
+      "recent7": 0,
       "first_used": "2026.12.26",
       "last_used": "2026.12.26",
       "repos": [
@@ -11344,7 +11344,7 @@
       "skill": "작업도구:kb_add_market",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.26",
       "last_used": "2026.12.26",
       "repos": [
@@ -11356,7 +11356,7 @@
       "skill": "작업도구:kb_finish",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.26",
       "last_used": "2026.12.26",
       "repos": [
@@ -12256,7 +12256,7 @@
       "skill": "작업도구:n84",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.26",
       "last_used": "2026.12.26",
       "repos": [
@@ -14188,7 +14188,7 @@
       "skill": "작업도구:ui_dbg",
       "category": "작업 도구(스크립트)",
       "count": 1,
-      "recent7": 1,
+      "recent7": 0,
       "first_used": "2026.12.26",
       "last_used": "2026.12.26",
       "repos": [
@@ -14534,7 +14534,7 @@
     }
   ],
   "usage_updated": "2026.12.27 08:59",
-  "generated": "2027.01.01 11:07",
+  "generated": "2027.01.02 10:57",
   "repo": "cj323600-maker/report-plugin-dashboard",
   "items": [
     {
@@ -14690,7 +14690,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "",
-      "updated": "2026.12.12",
+      "updated": "2026.12.13",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/handoff.md",
       "uses": 1,
@@ -14827,7 +14827,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "대기 스킬 끄기(로컬)",
-      "updated": "2026.12.12",
+      "updated": "2026.12.13",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/skill-off.md",
       "uses": 0,
@@ -14892,7 +14892,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "사용 기록 집계 · 자동 재분류",
-      "updated": "2026.12.12",
+      "updated": "2026.12.13",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/commands/usage-sync.md",
       "uses": 0,
@@ -15048,7 +15048,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "스킬 이름 · 시각 · 저장소 폴더명만 기록",
-      "updated": "2026.12.12",
+      "updated": "2026.12.13",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/hooks/log_usage.py",
       "uses": 0,
@@ -15069,7 +15069,7 @@
       "next_review": "2027.03.05",
       "overdue": false,
       "memo": "claude plugin enable/disable --scope local 실행",
-      "updated": "2026.12.12",
+      "updated": "2026.12.13",
       "last_change": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)",
       "path": "plugins/kaa-report/scripts/skill_switch.py",
       "uses": 0,
@@ -15158,6 +15158,12 @@
   "history": [
     {
       "date": "2027.01.01",
+      "hash": "d42e840",
+      "author": "kaa-skill-dashboard[bot]",
+      "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
+    },
+    {
+      "date": "2027.01.01",
       "hash": "7fd6c73",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
@@ -15239,12 +15245,6 @@
       "hash": "49b46fe",
       "author": "kaa-skill-dashboard[bot]",
       "subject": "스킬 관리 대시보드 자동 갱신(사용 순위 · 분류 · 버전)"
-    },
-    {
-      "date": "2026.12.27",
-      "hash": "32a75a9",
-      "author": "Claude",
-      "subject": "kaa-report 1.5.0: 주보 · 월보 새 만드는 순서, 새해 기준, 원천 커밋 막기 보강"
     }
   ],
   "tests": {
